@@ -1,392 +1,40 @@
 [
   {
-    "id": "listening",
-    "title": "英文聽力測驗",
-    "subTitle": "TOEIC 多益聽力期中測驗題庫 (共 33 題)",
-    "description": "依據指定期中考題號（Part 1 ~ Part 4 共 33 題）完整收錄。附帶題目情境附圖、聽力對話／獨白完整英漢對照逐字稿、題目中英對照與精準詳解。",
-    "badge": "多益聽力",
-    "color": "sky",
-    "totalQuestions": 33,
-    "sections": [
-      {
-        "id": 1,
-        "name": "第一部分：Part 1 照片描述 (2題)",
-        "count": 2
-      },
-      {
-        "id": 2,
-        "name": "第二部分：Part 2 應答問題 (4題)",
-        "count": 4
-      },
-      {
-        "id": 3,
-        "name": "第三部分：Part 3 簡短對話 (15題)",
-        "count": 15
-      },
-      {
-        "id": 4,
-        "name": "第四部分：Part 4 簡短獨白 (12題)",
-        "count": 12
-      }
-    ],
-    "defaultTimeMinutes": 30,
-    "passRate": 70
-  },
-  {
-    "id": "dbms",
-    "title": "資料庫管理系統",
-    "subTitle": "期中線上測驗題庫 (共 74 題)",
-    "description": "涵蓋資料庫角色、系統架構、SQL Server 通訊協定、關聯式資料庫觀念、資料完整性限制、ER 模型圖示符號、正規化理論 (1NF/2NF/3NF) 與 SQL DDL 語法等核心考題。",
-    "badge": "資料庫期中考",
+    "id": "net_mgmt",
+    "title": "網路管理實務",
+    "subTitle": "1110112 完整題庫 (共 308 題)",
+    "description": "完整收錄「網路管理實務-1110112」全五大單元單選與複選題庫，涵蓋 OSI 模型與傳輸媒體、IP 位址與子網路遮罩、網路設備與無線應用、網路安全與防火牆、SNMP 管理與故障排除實務。",
+    "badge": "網路管理實務",
     "color": "cyan",
-    "totalQuestions": 74,
+    "totalQuestions": 308,
     "sections": [
       {
         "id": 1,
-        "name": "第一單元：資料庫角色、系統架構與通訊協定 (13題)",
-        "count": 13
+        "name": "第一部分：網路架構、OSI 模型與傳輸媒體 (70題)",
+        "count": 70
       },
       {
         "id": 2,
-        "name": "第二單元：關聯式資料庫原理與資料完整性限制 (36題)",
-        "count": 36
+        "name": "第二部分：IP 位址、子網路遮罩與路由技術 (69題)",
+        "count": 69
       },
       {
         "id": 3,
-        "name": "第三單元：實體關係模型 (ER Model) 與綱要轉換 (15題)",
-        "count": 15
+        "name": "第三部分：網路設備、無線網路與應用服務 (69題)",
+        "count": 69
       },
       {
         "id": 4,
-        "name": "第四單元：資料庫正規化理論與實戰 (1NF/2NF/3NF) (7題)",
-        "count": 7
+        "name": "第四部分：網路安全、加解密與防火牆防護 (45題)",
+        "count": 45
       },
       {
         "id": 5,
-        "name": "第五單元：SQL Server 資料庫架構與 DDL 語法 (3題)",
-        "count": 3
-      }
-    ],
-    "defaultTimeMinutes": 50,
-    "passRate": 70
-  },
-  {
-    "id": "sec",
-    "title": "資訊安全概論",
-    "subTitle": "基礎概念與期中/總複習題庫 (共 159 題)",
-    "description": "涵蓋系統架構 (SDLC/SSDLC)、CIA 三要素、安全服務與安全機制、密碼學、高階攻擊技術 (APT/DNS放大/供應鏈)、零信任架構、資安事件回應、AI 安全與雲端防護。",
-    "badge": "資安概論",
-    "color": "violet",
-    "totalQuestions": 159,
-    "sections": [
-      {
-        "id": 1,
-        "name": "基礎概念 (一)：資訊系統架構與 CIA 三要素 (20題)",
-        "count": 20
-      },
-      {
-        "id": 2,
-        "name": "基礎概念 (二)：安全服務、安全機制與密碼學 (10題)",
-        "count": 10
-      },
-      {
-        "id": 3,
-        "name": "基礎概念 (三)：綜合應用與實務案例 (19題)",
-        "count": 19
-      },
-      {
-        "id": 4,
-        "name": "總複習 (一)：高階攻擊技術、事件管理與威脅情報 (20題)",
-        "count": 20
-      },
-      {
-        "id": 5,
-        "name": "總複習 (二)：零信任架構、AI 安全與雲端行動防護 (20題)",
-        "count": 20
-      },
-      {
-        "id": 6,
-        "name": "總複習 (三)：滲透測試、紅隊演練與事件回應 (20題)",
-        "count": 20
-      },
-      {
-        "id": 7,
-        "name": "總複習 (四)：事件回應挑戰與合規標準 (20題)",
-        "count": 20
-      },
-      {
-        "id": 8,
-        "name": "總複習 (五)：新興技術安全挑戰 (AI/雲端/行動/工控) (30題)",
-        "count": 30
-      }
-    ],
-    "defaultTimeMinutes": 50,
-    "passRate": 70
-  },
-  {
-    "id": "nsm",
-    "title": "網路服務管理 (核心英文字彙)",
-    "subTitle": "核心英文字彙與專業術語 (共 71 題)",
-    "description": "收錄網路服務管理必考核心英文字彙與專業術語（Frame、Routing Table、Flow Control、Mask 等），支援真人語音朗讀、釋義背題與隨堂測驗！",
-    "badge": "網服單字",
-    "color": "teal",
-    "totalQuestions": 71,
-    "sections": [
-      {
-        "id": 1,
-        "name": "第一單元：基礎傳輸與資料結構 (24字)",
-        "count": 24
-      },
-      {
-        "id": 2,
-        "name": "第二單元：網路硬體、協定與位址 (24字)",
-        "count": 24
-      },
-      {
-        "id": 3,
-        "name": "第三單元：系統管理與網路操作 (23字)",
-        "count": 23
-      }
-    ],
-    "defaultTimeMinutes": 30,
-    "passRate": 70
-  },
-  {
-    "id": "nsm_hw4",
-    "title": "網路服務管理 (設備操作 - 作業四)",
-    "subTitle": "作業四 設備操作與 Cisco CLI 實務 (共 25 題)",
-    "description": "收錄作業四設備操作全題庫。涵蓋 Cisco 路由器與交換器 CLI 指令、running/startup-config、密碼加密、跳線與直線選擇、Trunk/VLAN 架構拓樸圖、SSH/Telnet 遠端登入與安全設定、Catalyst 2950 清除組態等核心考題。已完成正解校驗與詳解！",
-    "badge": "網服設備操作",
-    "color": "emerald",
-    "totalQuestions": 25,
-    "sections": [
-      {
-        "id": 1,
-        "name": "第一部分：Cisco 基礎操作、設定檔與密碼加密 (8題)",
-        "count": 8
-      },
-      {
-        "id": 2,
-        "name": "第二部分：網路連線、線材、Trunk 與 VLAN 實務 (9題)",
-        "count": 9
-      },
-      {
-        "id": 3,
-        "name": "第三部分：SSH 安全連線、Telnet 排錯與設備維護 (8題)",
-        "count": 8
-      }
-    ],
-    "defaultTimeMinutes": 30,
-    "passRate": 70
-  },
-  {
-    "id": "iot",
-    "title": "物聯網智慧應用及技術",
-    "subTitle": "期中/證照線上測驗題庫 (共 60 題)",
-    "description": "收錄物聯網三層架構（感知層/網路層/應用層）、發展戰略、智慧社區/醫療/電網/交通、感測器、ZigBee/藍芽/條碼技術，以及 LoRa、MQTT、CoAP、邊緣運算、IIoT 與 Matter 最新標準考題。",
-    "badge": "物聯網期中",
-    "color": "amber",
-    "totalQuestions": 60,
-    "sections": [
-      {
-        "id": 1,
-        "name": "第一單元：物聯網概念、政策與架構分層 (9題)",
-        "count": 9
-      },
-      {
-        "id": 2,
-        "name": "第二單元：物聯網智慧應用實務 (社區/電網/醫療/交通) (18題)",
-        "count": 18
-      },
-      {
-        "id": 3,
-        "name": "第三單元：感測裝置、短距通訊與識別技術 (手機/ZigBee/藍芽/條碼) (23題)",
-        "count": 23
-      },
-      {
-        "id": 4,
-        "name": "第四單元：進階物聯網協定、邊緣運算與資安 (LoRa/MQTT/CoAP/IIoT) (10題)",
-        "count": 10
-      }
-    ],
-    "defaultTimeMinutes": 50,
-    "passRate": 70
-  },
-  {
-    "id": "ictp",
-    "title": "ICTP 計算機程式語言國際認證",
-    "subTitle": "Python Essentials Level 題庫 (共 250 題)",
-    "description": "涵蓋 Python 語法、運算子、容器型態、控制結構、函式模組、例外處理與演算法等核心觀念，支援程式碼截圖展示。",
-    "badge": "Python 認證",
-    "color": "indigo",
-    "totalQuestions": 250,
-    "sections": [
-      {
-        "id": 1,
-        "name": "第一部分：Python 基礎語法與運算 (83題)",
-        "count": 83
-      },
-      {
-        "id": 2,
-        "name": "第二部分：資料型態、容器與控制結構 (58題)",
-        "count": 58
-      },
-      {
-        "id": 3,
-        "name": "第三部分：函式、模組與檔案處理 (67題)",
-        "count": 67
-      },
-      {
-        "id": 4,
-        "name": "第四部分：演算法、物件與進階應用 (42題)",
-        "count": 42
-      }
-    ],
-    "defaultTimeMinutes": 50,
-    "passRate": 70
-  },
-  {
-    "id": "ail",
-    "title": "AIL 人工智慧國際認證",
-    "subTitle": "最新人工智慧概論認證題庫 (共 229 題)",
-    "description": "包含單選題、是非題與複選精選題庫，深度考察機器學習、深度學習、大數據、電腦視覺與智慧應用領域。",
-    "badge": "AI 國際證照",
-    "color": "emerald",
-    "totalQuestions": 229,
-    "sections": [
-      {
-        "id": 1,
-        "name": "第一份：人工智慧基礎概論與應用 (單選 72題)",
-        "count": 72
-      },
-      {
-        "id": 2,
-        "name": "第二份：是非題 (36題) 與 複選題 (23題)",
-        "count": 59
-      },
-      {
-        "id": 3,
-        "name": "第三份：單選題 (63題) 與 複選題 (35題)",
-        "count": 98
-      }
-    ],
-    "defaultTimeMinutes": 50,
-    "passRate": 70
-  },
-  {
-    "id": "eec",
-    "title": "EEC 企業電子規劃師 - 網路行銷",
-    "subTitle": "電腦技能基金會 114/115 證照題庫 (共 250 題)",
-    "description": "完整 5 大單元題庫，包含 4P/4C 行銷概念、網路消費者行為、SEO 關鍵字、社群行銷與成效分析，支援附圖考題。",
-    "badge": "行銷專業證照",
-    "color": "amber",
-    "totalQuestions": 250,
-    "sections": [
-      {
-        "id": "單元一：行銷概念",
-        "name": "單元一：行銷概念 (40題)",
-        "count": 40
-      },
-      {
-        "id": "單元二：網路市場與消費者",
-        "name": "單元二：網路市場與消費者 (60題)",
-        "count": 60
-      },
-      {
-        "id": "單元三、網路行銷規劃",
-        "name": "單元三：網路行銷規劃 (90題)",
-        "count": 90
-      },
-      {
-        "id": "單元 4：網路行銷成效分析",
-        "name": "單元四：網路行銷成效分析 (35題)",
-        "count": 35
-      },
-      {
-        "id": "單元五：顧客模式分析與資料庫行銷",
-        "name": "單元五：顧客模式分析與資料庫行銷 (25題)",
-        "count": 25
+        "name": "第五部分：網路故障排除、SNMP 管理與維運實務 (55題)",
+        "count": 55
       }
     ],
     "defaultTimeMinutes": 60,
-    "passRate": 70
-  },
-  {
-    "id": "toeic",
-    "title": "TOEIC 多益核心必考單字與片語",
-    "subTitle": "13 大商務商用領域 (共 1,424 個單字片語)",
-    "description": "包含一般商務、金融預算、製造業、辦公室等 13 個分類。支援「英選中」、「中選英」、「例句克漏字填空」測驗與真人發音朗讀！",
-    "badge": "職場英語",
-    "color": "rose",
-    "totalQuestions": 1424,
-    "sections": [
-      {
-        "id": "一般商務",
-        "name": "一般商務 (113字)",
-        "count": 113
-      },
-      {
-        "id": "製造業",
-        "name": "製造業 (98字)",
-        "count": 98
-      },
-      {
-        "id": "金融＆預算",
-        "name": "金融＆預算 (107字)",
-        "count": 107
-      },
-      {
-        "id": "企業發展",
-        "name": "企業發展 (89字)",
-        "count": 89
-      },
-      {
-        "id": "辦公室",
-        "name": "辦公室 (144字)",
-        "count": 144
-      },
-      {
-        "id": "人事",
-        "name": "人事 (113字)",
-        "count": 113
-      },
-      {
-        "id": "採購",
-        "name": "採購 (113字)",
-        "count": 113
-      },
-      {
-        "id": "技術層面",
-        "name": "技術層面 (90字)",
-        "count": 90
-      },
-      {
-        "id": "房屋＆公司地產",
-        "name": "房屋＆公司地產 (96字)",
-        "count": 96
-      },
-      {
-        "id": "旅遊",
-        "name": "旅遊 (151字)",
-        "count": 151
-      },
-      {
-        "id": "外食",
-        "name": "外食 (97字)",
-        "count": 97
-      },
-      {
-        "id": "娛樂",
-        "name": "娛樂 (106字)",
-        "count": 106
-      },
-      {
-        "id": "保健",
-        "name": "保健 (107字)",
-        "count": 107
-      }
-    ],
-    "defaultTimeMinutes": 30,
     "passRate": 70
   }
 ]

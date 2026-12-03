@@ -90,7 +90,7 @@ export function App() {
   const [configDefaultMode, setConfigDefaultMode] = useState<QuizMode>('exam');
 
   // Study Browse State
-  const [browseExamId, setBrowseExamId] = useState<string>('dbms');
+  const [browseExamId, setBrowseExamId] = useState<string>('net_mgmt');
   const [previewImage, setPreviewImage] = useState<string | null>(null);
 
   // Refresh LocalStorage data in state
@@ -107,14 +107,18 @@ export function App() {
       try {
         reloadStorageData();
 
-        // Check if there was an in-progress session (keep as pending, do not auto-force redirect)
-        const existingSession = getActiveSession();
-        if (existingSession && !existingSession.isSubmitted) {
-          setPendingSession(existingSession);
-        }
-
         const metaRes: ExamMeta[] = await fetch(resolveAssetUrl('data/exams_meta.json')).then(r => r.json());
         setExams(metaRes);
+
+        // Check if there was an in-progress session for an active exam (keep as pending, do not auto-force redirect)
+        const existingSession = getActiveSession();
+        if (
+          existingSession &&
+          !existingSession.isSubmitted &&
+          metaRes.some(e => e.id === existingSession.examMeta?.id)
+        ) {
+          setPendingSession(existingSession);
+        }
 
         const questionEntries = await Promise.all(
           metaRes.map(async (exam) => {
@@ -470,7 +474,7 @@ export function App() {
           正在載入題庫與圖資...
         </h2>
         <p className="text-xs text-slate-400 mt-1">
-          多益聽力 ‧ 資料庫 ‧ 資安概論 ‧ 網路服管 ‧ ICTP ‧ AIL ‧ EEC ‧ TOEIC 共 2,490 題
+          網路管理實務 (1110112) ‧ 共 308 題
         </p>
       </div>
     );
@@ -773,8 +777,8 @@ export function App() {
       {/* Footer */}
       <footer className="border-t border-slate-200 dark:border-slate-800 bg-white/60 dark:bg-slate-900/60 backdrop-blur-sm py-6 text-center text-xs text-slate-400 mb-12 sm:mb-0">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <span>期中證照模擬測驗與刷題系統 ‧ 題庫由本機目錄 PDF/Excel 即時驅動</span>
-          <span>支援 資料庫管理 ‧ 資訊安全概論 ‧ 網路服務管理 ‧ ICTP Python ‧ AIL 人工智慧 ‧ EEC 網路行銷 ‧ TOEIC 多益</span>
+          <span>期中證照模擬測驗與刷題系統 ‧ 題庫由本機目錄 PDF 即時驅動</span>
+          <span>支援 網路管理實務 (1110112) 全五大單元單選與複選題庫</span>
         </div>
       </footer>
 

@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'node:fs'
 import path from 'node:path'
 
-const APP_VERSION = '2.1.0'
+const APP_VERSION = '2.2.0'
 const BUILD_TIME = Date.now()
 
 function versionPlugin() {
@@ -16,7 +16,7 @@ function versionPlugin() {
         buildTime: BUILD_TIME,
         buildDate: new Date().toLocaleString('zh-TW', { timeZone: 'Asia/Taipei' }),
         features: [
-          '新增物聯網與網路服務管理設備操作題庫',
+          '清除舊題庫並更新為網路管理實務 (1110112) 完整 308 題庫',
           '先看題目題號浮動目錄視窗',
           '向下滾動自動收合頂部導覽列',
           '開機與回到網頁自動檢查最新版本'
@@ -46,13 +46,12 @@ export default defineConfig({
         'pwa-192x192.png',
         'pwa-512x512.png',
         'pwa-512x512-maskable.png',
-        'data/*.json',
-        'images/**/*.{png,jpg,jpeg}'
+        'data/*.json'
       ],
       manifest: {
         name: 'MidtermAce | 期中證照模擬測驗與刷題系統',
         short_name: 'MidtermAce',
-        description: '支援 資料庫管理、資訊安全概論、網路服務管理、ICTP Python、AIL 人工智慧、EEC 網路行銷、TOEIC 多益核心單字之全功能離線模擬測驗與刷題系統',
+        description: '支援 網路管理實務 (1110112) 之全功能離線模擬測驗與刷題系統',
         theme_color: '#2563eb',
         background_color: '#f8fafc',
         display: 'standalone',

@@ -1,0 +1,9858 @@
+[
+  {
+    "id": "net_mgmt_1_1",
+    "globalIndex": 1,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 1,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於OSI 模型第四層傳輸層的功能說明，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "規劃或選擇資料封包的最佳傳輸路徑"
+      },
+      {
+        "key": "B",
+        "text": "根據連接的媒體對資料封包套用組成訊框資訊"
+      },
+      {
+        "key": "C",
+        "text": "將訊息切割成區段，並加上編號，以便接收端收到資料後，依編號順序重組"
+      },
+      {
+        "key": "D",
+        "text": "向使用者顯示資料，包括編碼和對話控制"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "net_mgmt_1_2",
+    "globalIndex": 2,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 2,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "邏輯位址會在下列OSI 模型中的哪一層進行封裝？",
+    "options": [
+      {
+        "key": "A",
+        "text": "實體層"
+      },
+      {
+        "key": "B",
+        "text": "資料連結層"
+      },
+      {
+        "key": "C",
+        "text": "傳輸層"
+      },
+      {
+        "key": "D",
+        "text": "網路層"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "net_mgmt_1_3",
+    "globalIndex": 3,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 3,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "光纖相比於銅纜的優勢，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "熔接和安裝比銅纜更容易"
+      },
+      {
+        "key": "B",
+        "text": "光纖可以在彎管附近安裝"
+      },
+      {
+        "key": "C",
+        "text": "光纖通常比銅纜成本低"
+      },
+      {
+        "key": "D",
+        "text": "光纖比銅纜傳送信號的速度快"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "net_mgmt_1_4",
+    "globalIndex": 4,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 4,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於IEEE10BASE5 的定義，下列敘述哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "10 表示傳輸速度為10Mbps"
+      },
+      {
+        "key": "B",
+        "text": "BASE 表示採用基頻信號來進行傳輸"
+      },
+      {
+        "key": "C",
+        "text": "5 表示每個網路節點之間最長可達500 公尺"
+      },
+      {
+        "key": "D",
+        "text": "5 表示每個網路節點之間最長可達5000 公尺"
+      }
+    ],
+    "answer": "ABC",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "net_mgmt_1_5",
+    "globalIndex": 5,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 5,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "會傳送「網際網路控制訊息通訊協定」（ICMP）回應封包給目的地，以確定到目的地所經的路徑，下列指令哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ping"
+      },
+      {
+        "key": "B",
+        "text": "tracert"
+      },
+      {
+        "key": "C",
+        "text": "telnet"
+      },
+      {
+        "key": "D",
+        "text": "ssh"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "net_mgmt_1_6",
+    "globalIndex": 6,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 6,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "乙太網路使用下列哪一種方法來檢測和處理碰撞，並管理通信的恢復？",
+    "options": [
+      {
+        "key": "A",
+        "text": "CSMA/CD"
+      },
+      {
+        "key": "B",
+        "text": "CSMA/CA"
+      },
+      {
+        "key": "C",
+        "text": "CSMA/CARP"
+      },
+      {
+        "key": "D",
+        "text": "CDMA"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "net_mgmt_1_7",
+    "globalIndex": 7,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 7,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項不是階層式網路設計的網路層級？",
+    "options": [
+      {
+        "key": "A",
+        "text": "存取層"
+      },
+      {
+        "key": "B",
+        "text": "分佈層"
+      },
+      {
+        "key": "C",
+        "text": "網路層"
+      },
+      {
+        "key": "D",
+        "text": "核心層"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "net_mgmt_1_8",
+    "globalIndex": 8,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 8,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "網路之間的廣域連接有多種形式，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "RJ-45"
+      },
+      {
+        "key": "B",
+        "text": "EIA/TIA-232"
+      },
+      {
+        "key": "C",
+        "text": "EIA/TIA-449"
+      },
+      {
+        "key": "D",
+        "text": "EIA-530"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "net_mgmt_1_9",
+    "globalIndex": 9,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 9,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列敘述哪一項不是協定必須考慮的要求？",
+    "options": [
+      {
+        "key": "A",
+        "text": "標識出發送者和接收者"
+      },
+      {
+        "key": "B",
+        "text": "不通用的語言和語法"
+      },
+      {
+        "key": "C",
+        "text": "傳遞的速度和時間"
+      },
+      {
+        "key": "D",
+        "text": "證實或確認要求"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "net_mgmt_1_10",
+    "globalIndex": 10,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 10,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於實體層標準管理的功能，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "實體元件"
+      },
+      {
+        "key": "B",
+        "text": "路由"
+      },
+      {
+        "key": "C",
+        "text": "編碼"
+      },
+      {
+        "key": "D",
+        "text": "訊號"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "net_mgmt_1_11",
+    "globalIndex": 11,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 11,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列敘述哪一項不應該使用跳線來連接？",
+    "options": [
+      {
+        "key": "A",
+        "text": "路由器到路由器乙太網連接埠"
+      },
+      {
+        "key": "B",
+        "text": "電腦到電腦"
+      },
+      {
+        "key": "C",
+        "text": "電腦到交換器"
+      },
+      {
+        "key": "D",
+        "text": "交換器到交換器"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "net_mgmt_1_12",
+    "globalIndex": 12,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 12,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "分配給網路中終端設備的位址名稱，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "主機位址"
+      },
+      {
+        "key": "B",
+        "text": "廣播位址"
+      },
+      {
+        "key": "C",
+        "text": "網路位址"
+      },
+      {
+        "key": "D",
+        "text": "連接埠位址"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "net_mgmt_1_13",
+    "globalIndex": 13,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 13,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項是光纖所傳輸的訊號？",
+    "options": [
+      {
+        "key": "A",
+        "text": "光"
+      },
+      {
+        "key": "B",
+        "text": "火"
+      },
+      {
+        "key": "C",
+        "text": "水"
+      },
+      {
+        "key": "D",
+        "text": "電"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "net_mgmt_1_14",
+    "globalIndex": 14,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 14,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在UTP 安裝中纜線總長度受限的長度，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "100 公尺"
+      },
+      {
+        "key": "B",
+        "text": "1 公里"
+      },
+      {
+        "key": "C",
+        "text": "10 公里"
+      },
+      {
+        "key": "D",
+        "text": "100 公里"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "net_mgmt_1_15",
+    "globalIndex": 15,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 15,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於OSI 模型，下列哪一層可以讓封包在不同的網路之間成功地進行傳遞，並規定了網路的定址方式及不同網路間資料的傳遞方式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "應用層"
+      },
+      {
+        "key": "B",
+        "text": "傳輸層"
+      },
+      {
+        "key": "C",
+        "text": "資料連結層"
+      },
+      {
+        "key": "D",
+        "text": "網路層"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "net_mgmt_1_16",
+    "globalIndex": 16,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 16,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv4 位址是由多少位元組成？",
+    "options": [
+      {
+        "key": "A",
+        "text": "128 位元"
+      },
+      {
+        "key": "B",
+        "text": "64 位元"
+      },
+      {
+        "key": "C",
+        "text": "32 位元"
+      },
+      {
+        "key": "D",
+        "text": "16 位元"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "net_mgmt_1_17",
+    "globalIndex": 17,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 17,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項不是網路中使用銅纜的三種主要類型之一？",
+    "options": [
+      {
+        "key": "A",
+        "text": "非遮蔽雙絞線"
+      },
+      {
+        "key": "B",
+        "text": "遮蔽雙絞線"
+      },
+      {
+        "key": "C",
+        "text": "光纖"
+      },
+      {
+        "key": "D",
+        "text": "同軸電纜"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "net_mgmt_1_18",
+    "globalIndex": 18,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 18,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於階層式網路設計中分佈層的敘述，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "提供基於政策管理的連通服務"
+      },
+      {
+        "key": "B",
+        "text": "提供作業群組或使用者的網路存取服務"
+      },
+      {
+        "key": "C",
+        "text": "提供分佈層交換設備間快速傳送服務"
+      },
+      {
+        "key": "D",
+        "text": "使用更快速而不是更多的設備來實現擴展"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "net_mgmt_1_19",
+    "globalIndex": 19,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 19,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於全雙工通訊的工作原理，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "兩個裝置均可同時透過媒體進行發送和接收"
+      },
+      {
+        "key": "B",
+        "text": "兩個裝置都可以透過媒體進行發送和接收，但不可同時進行"
+      },
+      {
+        "key": "C",
+        "text": "一個裝置只能透過媒體接收，另一個裝置只能透過媒體發送"
+      },
+      {
+        "key": "D",
+        "text": "兩個裝置隨機透過媒體進行發送和接收"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "net_mgmt_1_20",
+    "globalIndex": 20,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 20,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於網路基礎架構的類型，下列敘述哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "人際網路"
+      },
+      {
+        "key": "B",
+        "text": "區域網路"
+      },
+      {
+        "key": "C",
+        "text": "無線網路"
+      },
+      {
+        "key": "D",
+        "text": "廣域網路"
+      }
+    ],
+    "answer": "BCD",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "net_mgmt_1_21",
+    "globalIndex": 21,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 21,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列敘述哪一項說明何謂專有協定？",
+    "options": [
+      {
+        "key": "A",
+        "text": "可供所有組織或供應商自由使用的協定"
+      },
+      {
+        "key": "B",
+        "text": "由私人組織所開發且能在所有供應商硬體上執行的協定"
+      },
+      {
+        "key": "C",
+        "text": "由控制協定定義和操作的組織所開發的協定"
+      },
+      {
+        "key": "D",
+        "text": "稱為TCP/IP 協定套件的協定集合"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "net_mgmt_1_22",
+    "globalIndex": 22,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 22,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "最簡單的對等式網路，是由兩台使用有線或無線連線方式直接相連的電腦組成，下列敘述哪一項是對等式網路的優點？",
+    "options": [
+      {
+        "key": "A",
+        "text": "成本較高"
+      },
+      {
+        "key": "B",
+        "text": "不可延伸"
+      },
+      {
+        "key": "C",
+        "text": "無法集中管理"
+      },
+      {
+        "key": "D",
+        "text": "易於安裝"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "net_mgmt_1_23",
+    "globalIndex": 23,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 23,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "可向網路中所有主機發送資料的特殊位址，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "主機位址"
+      },
+      {
+        "key": "B",
+        "text": "廣播位址"
+      },
+      {
+        "key": "C",
+        "text": "網路位址"
+      },
+      {
+        "key": "D",
+        "text": "連接埠位址"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "net_mgmt_1_24",
+    "globalIndex": 24,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 24,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要進行網路監控和排除網路故障，下列哪一項是最有效的工具？",
+    "options": [
+      {
+        "key": "A",
+        "text": "建立網路基線"
+      },
+      {
+        "key": "B",
+        "text": "網路設計"
+      },
+      {
+        "key": "C",
+        "text": "IP 定址方案"
+      },
+      {
+        "key": "D",
+        "text": "標識網路"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "net_mgmt_1_25",
+    "globalIndex": 25,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 25,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要提供1.3Gb/s 的資料速率並且與較舊的裝置向後相容，下列哪一項是可以使用的無線網路標準？",
+    "options": [
+      {
+        "key": "A",
+        "text": "IEEE802.11a"
+      },
+      {
+        "key": "B",
+        "text": "IEEE802.11ac"
+      },
+      {
+        "key": "C",
+        "text": "IEEE802.11n"
+      },
+      {
+        "key": "D",
+        "text": "IEEE802.11g"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "net_mgmt_1_26",
+    "globalIndex": 26,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 26,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列敘述哪一項是指統合網路？",
+    "options": [
+      {
+        "key": "A",
+        "text": "一項服務-一個網路"
+      },
+      {
+        "key": "B",
+        "text": "一項服務-多個網路"
+      },
+      {
+        "key": "C",
+        "text": "多項服務-一個網路"
+      },
+      {
+        "key": "D",
+        "text": "多項服務-多個網路"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "net_mgmt_1_27",
+    "globalIndex": 27,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 27,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "將資料從一個給定點傳送到另一給定點所用的時間，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DeadTime"
+      },
+      {
+        "key": "B",
+        "text": "HelloTime"
+      },
+      {
+        "key": "C",
+        "text": "延遲時間"
+      },
+      {
+        "key": "D",
+        "text": "收斂時間"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "net_mgmt_1_28",
+    "globalIndex": 28,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 28,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些裝置是屬於終端裝置？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網路線"
+      },
+      {
+        "key": "B",
+        "text": "筆記型電腦"
+      },
+      {
+        "key": "C",
+        "text": "網路印表機"
+      },
+      {
+        "key": "D",
+        "text": "行動手持裝置"
+      }
+    ],
+    "answer": "BCD",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "net_mgmt_1_29",
+    "globalIndex": 29,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 29,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要增強UTP 纜線中的磁場串音抵消效果，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "減少用於傳輸資料的電線數"
+      },
+      {
+        "key": "B",
+        "text": "變化和增加每個線對中的絞合數量"
+      },
+      {
+        "key": "C",
+        "text": "增加銅線的厚度"
+      },
+      {
+        "key": "D",
+        "text": "增加包裹所有電線的PVC 護套厚度"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "net_mgmt_1_30",
+    "globalIndex": 30,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 30,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要描述網路模型的任何層的資料片段，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "訊框"
+      },
+      {
+        "key": "B",
+        "text": "協定資料單元"
+      },
+      {
+        "key": "C",
+        "text": "封包"
+      },
+      {
+        "key": "D",
+        "text": "位元"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "net_mgmt_1_31",
+    "globalIndex": 31,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 31,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項裝置，是用來將不同型式的網路連接起來的連接器，連接有許多區段的複雜網路？",
+    "options": [
+      {
+        "key": "A",
+        "text": "主機"
+      },
+      {
+        "key": "B",
+        "text": "Web 伺服器"
+      },
+      {
+        "key": "C",
+        "text": "DSL 數據機"
+      },
+      {
+        "key": "D",
+        "text": "路由器"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "net_mgmt_1_32",
+    "globalIndex": 32,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 32,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "無遮罩式雙絞線，是由幾對帶彩色標記的電線絞合在一起？",
+    "options": [
+      {
+        "key": "A",
+        "text": "8 對"
+      },
+      {
+        "key": "B",
+        "text": "6 對"
+      },
+      {
+        "key": "C",
+        "text": "2 對"
+      },
+      {
+        "key": "D",
+        "text": "4 對"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "net_mgmt_1_33",
+    "globalIndex": 33,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 33,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於MAC 位址的敘述，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "MAC 位址由作業系統直接指派"
+      },
+      {
+        "key": "B",
+        "text": "MAC 位址是OSI 第三層的位址"
+      },
+      {
+        "key": "C",
+        "text": "前三個位元組是用於廠商分配的OUI"
+      },
+      {
+        "key": "D",
+        "text": "MAC 位址長度為128 個位元"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "net_mgmt_1_34",
+    "globalIndex": 34,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 34,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項不是最常用的網路光纖連接器？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ST（Straight-Tip）"
+      },
+      {
+        "key": "B",
+        "text": "SC（SubscriberConnector）"
+      },
+      {
+        "key": "C",
+        "text": "LC（LucentConnector）"
+      },
+      {
+        "key": "D",
+        "text": "RJ-45"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "net_mgmt_1_35",
+    "globalIndex": 35,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 35,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項協定，負責控制伺服器和用戶端之間交換HTTP 訊息的大小和速率？",
+    "options": [
+      {
+        "key": "A",
+        "text": "TCP"
+      },
+      {
+        "key": "B",
+        "text": "UDP"
+      },
+      {
+        "key": "C",
+        "text": "ICMP"
+      },
+      {
+        "key": "D",
+        "text": "IP"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "net_mgmt_1_36",
+    "globalIndex": 36,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 36,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於TIA/EIA-568A 的蕊線排列順序，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "白綠、綠、白橘、藍、白藍、橘、白棕、棕"
+      },
+      {
+        "key": "B",
+        "text": "白橘、橘、白綠、藍、白藍、綠、白棕、棕"
+      },
+      {
+        "key": "C",
+        "text": "白綠、綠、白橘、橘、白藍、藍、白棕、棕"
+      },
+      {
+        "key": "D",
+        "text": "白橘、橘、白綠、綠、白藍、藍、白棕、棕"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "net_mgmt_1_37",
+    "globalIndex": 37,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 37,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "最簡單的對等式網路，是由兩台使用有線或無線連線方式直接相連的電腦組成，下列敘述哪一項是對等式網路的缺點？",
+    "options": [
+      {
+        "key": "A",
+        "text": "易於安裝"
+      },
+      {
+        "key": "B",
+        "text": "複雜性較低"
+      },
+      {
+        "key": "C",
+        "text": "無法集中管理"
+      },
+      {
+        "key": "D",
+        "text": "成本較低"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 7
+  },
+  {
+    "id": "net_mgmt_1_38",
+    "globalIndex": 38,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 38,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於實體拓樸圖的內容，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "標識中介裝置"
+      },
+      {
+        "key": "B",
+        "text": "連接埠設定"
+      },
+      {
+        "key": "C",
+        "text": "IP 定址方案"
+      },
+      {
+        "key": "D",
+        "text": "纜線安裝的實體位置"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 7
+  },
+  {
+    "id": "net_mgmt_1_39",
+    "globalIndex": 39,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 39,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "乙太網路的直通線，通常用於「電腦到交換器」和「交換器到路由器」的互連，下列敘述哪一項是直通線的標準？",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 端都是568A 或568B"
+      },
+      {
+        "key": "B",
+        "text": "1 端568A，另1 端是568B"
+      },
+      {
+        "key": "C",
+        "text": "2 端都不是568A 或568B"
+      },
+      {
+        "key": "D",
+        "text": "1 端568A 或568B，另1 端排列完全對調"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 7
+  },
+  {
+    "id": "net_mgmt_1_40",
+    "globalIndex": 40,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 40,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "網路基礎建設包含三類網路元件，下列敘述哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "裝置"
+      },
+      {
+        "key": "B",
+        "text": "檔案"
+      },
+      {
+        "key": "C",
+        "text": "媒體"
+      },
+      {
+        "key": "D",
+        "text": "服務"
+      }
+    ],
+    "answer": "ACD",
+    "images": [],
+    "page": 7
+  },
+  {
+    "id": "net_mgmt_1_41",
+    "globalIndex": 41,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 41,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於區域網路常用的實體拓樸，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網狀"
+      },
+      {
+        "key": "B",
+        "text": "星形"
+      },
+      {
+        "key": "C",
+        "text": "環狀"
+      },
+      {
+        "key": "D",
+        "text": "匯流排"
+      }
+    ],
+    "answer": "BCD",
+    "images": [],
+    "page": 7
+  },
+  {
+    "id": "net_mgmt_1_42",
+    "globalIndex": 42,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 42,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "主機若要確保資料封包可以轉送到正確的目的網路，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "主機不須具有自己的本地路由表，只要路由器具有遠端預設路由即可"
+      },
+      {
+        "key": "B",
+        "text": "主機必須具有自己的本地路由表，其中包含迴路介面的路由、本地網路路由和遠端預設路由"
+      },
+      {
+        "key": "C",
+        "text": "主機必須具有自己的迴路介面的路由，但不須具有本地網路路由和遠端預設路由"
+      },
+      {
+        "key": "D",
+        "text": "主機只需設定IP 位址即可，不須設定預設閘道"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "net_mgmt_1_43",
+    "globalIndex": 43,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 43,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "子網路遮罩255.255.255.240 的前置碼長度，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "/25"
+      },
+      {
+        "key": "B",
+        "text": "/26"
+      },
+      {
+        "key": "C",
+        "text": "/27"
+      },
+      {
+        "key": "D",
+        "text": "/28"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "net_mgmt_1_44",
+    "globalIndex": 44,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 44,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於單個光纖連接使用兩股光纖的敘述，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "兩股光纖可以使資料傳輸更長距離，並且不會影響性能"
+      },
+      {
+        "key": "B",
+        "text": "它們可以防止串音引起連接干擾"
+      },
+      {
+        "key": "C",
+        "text": "它們允許全雙工連接"
+      },
+      {
+        "key": "D",
+        "text": "它們可以提高資料傳輸速度"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "net_mgmt_1_45",
+    "globalIndex": 45,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 45,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一個是制定反轉線的組織？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ISO"
+      },
+      {
+        "key": "B",
+        "text": "IEEE"
+      },
+      {
+        "key": "C",
+        "text": "ITU"
+      },
+      {
+        "key": "D",
+        "text": "Cisco"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "net_mgmt_1_46",
+    "globalIndex": 46,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 46,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於使用開放標準協定的敘述，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "執行不同作業系統的用戶端主機和伺服器可以成功交換資料"
+      },
+      {
+        "key": "B",
+        "text": "競爭和創新僅限於具體的產品類型"
+      },
+      {
+        "key": "C",
+        "text": "Internet 存取可以由每個市場中的單個ISP 控制"
+      },
+      {
+        "key": "D",
+        "text": "網路通訊侷限於來自相同供應商的裝置之間的資料傳輸"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "net_mgmt_1_47",
+    "globalIndex": 47,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 47,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列敘述哪一項不是LAN 的具體功能？",
+    "options": [
+      {
+        "key": "A",
+        "text": "LAN 在有限區域內互連終端裝置"
+      },
+      {
+        "key": "B",
+        "text": "LAN 通常由一個組織或個人管理"
+      },
+      {
+        "key": "C",
+        "text": "LAN 通常由多個服務供應商管理"
+      },
+      {
+        "key": "D",
+        "text": "LAN 為內部終端裝置和中介裝置提供高速頻寬"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "net_mgmt_1_48",
+    "globalIndex": 48,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 48,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於乙太網路的標準，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "IEEE802.3"
+      },
+      {
+        "key": "B",
+        "text": "IEEE802.11"
+      },
+      {
+        "key": "C",
+        "text": "IEEE802.15"
+      },
+      {
+        "key": "D",
+        "text": "IEEE802.16"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "net_mgmt_1_49",
+    "globalIndex": 49,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 49,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於廣播位址的定義，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網路部分的各位元全部為1 的位址"
+      },
+      {
+        "key": "B",
+        "text": "主機部分的各位元全部為0 的位址"
+      },
+      {
+        "key": "C",
+        "text": "網路部分的各位元全部為0 的位址"
+      },
+      {
+        "key": "D",
+        "text": "主機部分的各位元全部為1 的位址"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "net_mgmt_1_50",
+    "globalIndex": 50,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 50,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項是銅纜所傳輸的訊號？",
+    "options": [
+      {
+        "key": "A",
+        "text": "光"
+      },
+      {
+        "key": "B",
+        "text": "火"
+      },
+      {
+        "key": "C",
+        "text": "水"
+      },
+      {
+        "key": "D",
+        "text": "電"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "net_mgmt_1_51",
+    "globalIndex": 51,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 51,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於IEEE802.11g 的敘述，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "工作頻率為2.4GHz"
+      },
+      {
+        "key": "B",
+        "text": "速度理論值為54Mbps"
+      },
+      {
+        "key": "C",
+        "text": "與IEEE802.11b 不相容"
+      },
+      {
+        "key": "D",
+        "text": "速度理論值與IEEE802.11a 一樣"
+      }
+    ],
+    "answer": "ABD",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "net_mgmt_1_52",
+    "globalIndex": 52,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 52,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在第二層交換器中，可使用下列哪一個位址將訊框轉送到目的地？",
+    "options": [
+      {
+        "key": "A",
+        "text": "目的IP 位址"
+      },
+      {
+        "key": "B",
+        "text": "目的MAC 位址"
+      },
+      {
+        "key": "C",
+        "text": "來源IP 位址"
+      },
+      {
+        "key": "D",
+        "text": "來源MAC 位址"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "net_mgmt_1_53",
+    "globalIndex": 53,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 53,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於實體拓樸和邏輯拓樸的敘述，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "實體拓樸顯示每個網路的IP 定址方案"
+      },
+      {
+        "key": "B",
+        "text": "實體拓樸是電纜、電腦和其他週邊裝置的實體位置"
+      },
+      {
+        "key": "C",
+        "text": "邏輯拓樸始終與實體拓樸相同"
+      },
+      {
+        "key": "D",
+        "text": "邏輯拓樸記錄資料透過網路的路徑以及網路功能（如路由）發生的位置"
+      }
+    ],
+    "answer": "BD",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "net_mgmt_1_54",
+    "globalIndex": 54,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 54,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於TCP/IP 和OSI 模型的敘述，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "TCP/IP 模型的網路存取層，與OSI 的第三層有類似的服務和功能"
+      },
+      {
+        "key": "B",
+        "text": "TCP/IP 模型的傳輸層，與OSI 模型的第四層有類似的服務和功能"
+      },
+      {
+        "key": "C",
+        "text": "TCP/IP 模型的應用層，只與OSI 模型的第七層有相同的服務和功能"
+      },
+      {
+        "key": "D",
+        "text": "TCP/IP 和OSI 模型的層數一模一樣"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 10
+  },
+  {
+    "id": "net_mgmt_1_55",
+    "globalIndex": 55,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 55,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要在Windows 電腦中檢視MAC 位址的指令及參數，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ipconfig/renew"
+      },
+      {
+        "key": "B",
+        "text": "ipconfig/release"
+      },
+      {
+        "key": "C",
+        "text": "ipconfig/all"
+      },
+      {
+        "key": "D",
+        "text": "ifconfig"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 10
+  },
+  {
+    "id": "net_mgmt_1_56",
+    "globalIndex": 56,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 56,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "負責路由與邏輯定址，是屬於下列OSI 模型中的哪一層？",
+    "options": [
+      {
+        "key": "A",
+        "text": "傳輸層"
+      },
+      {
+        "key": "B",
+        "text": "網路層"
+      },
+      {
+        "key": "C",
+        "text": "資料連結層"
+      },
+      {
+        "key": "D",
+        "text": "實體層"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 10
+  },
+  {
+    "id": "net_mgmt_1_57",
+    "globalIndex": 57,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 57,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "網路層將封包轉送到目的位址的程序名稱，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "封裝"
+      },
+      {
+        "key": "B",
+        "text": "解封裝"
+      },
+      {
+        "key": "C",
+        "text": "定址"
+      },
+      {
+        "key": "D",
+        "text": "路由"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 10
+  },
+  {
+    "id": "net_mgmt_1_58",
+    "globalIndex": 58,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 58,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項是OSI 模型的第一層？",
+    "options": [
+      {
+        "key": "A",
+        "text": "實體層"
+      },
+      {
+        "key": "B",
+        "text": "資料連結層"
+      },
+      {
+        "key": "C",
+        "text": "網路層"
+      },
+      {
+        "key": "D",
+        "text": "傳輸層"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 10
+  },
+  {
+    "id": "net_mgmt_1_59",
+    "globalIndex": 59,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 59,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "當電腦網路卡收到來自網路媒體的位元時，將使用下列哪一種PDU 格式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "封包"
+      },
+      {
+        "key": "B",
+        "text": "資料段"
+      },
+      {
+        "key": "C",
+        "text": "訊框"
+      },
+      {
+        "key": "D",
+        "text": "位元"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 10
+  },
+  {
+    "id": "net_mgmt_1_60",
+    "globalIndex": 60,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 60,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "頻寬是媒體承載資料的能力，下列哪些是屬於頻寬的單位？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kbps"
+      },
+      {
+        "key": "B",
+        "text": "Mbps"
+      },
+      {
+        "key": "C",
+        "text": "Lbps"
+      },
+      {
+        "key": "D",
+        "text": "Gbps"
+      }
+    ],
+    "answer": "ABD",
+    "images": [],
+    "page": 10
+  },
+  {
+    "id": "net_mgmt_1_61",
+    "globalIndex": 61,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 61,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於MAC 位址中的廣播位址數值，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "FF:FF:FF:FF:FF:FF"
+      },
+      {
+        "key": "B",
+        "text": "127.0.0.1"
+      },
+      {
+        "key": "C",
+        "text": "Fe80::1"
+      },
+      {
+        "key": "D",
+        "text": "80"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 11
+  },
+  {
+    "id": "net_mgmt_1_62",
+    "globalIndex": 62,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 62,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於IEEE1000BASE-T 的定義，下列敘述哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "1000 表示傳輸速度為1000Mbps"
+      },
+      {
+        "key": "B",
+        "text": "BASE 表示採用基頻信號來進行傳輸"
+      },
+      {
+        "key": "C",
+        "text": "T 表示每個網路節點之間最長可達500 公尺"
+      },
+      {
+        "key": "D",
+        "text": "T 表示每個網路節點之間最長可達100 公尺"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 11
+  },
+  {
+    "id": "net_mgmt_1_63",
+    "globalIndex": 63,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 63,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項裝置，是指所有連線到網路並直接參與網路通訊的電腦？",
+    "options": [
+      {
+        "key": "A",
+        "text": "VoIP 電話"
+      },
+      {
+        "key": "B",
+        "text": "行動手持裝置"
+      },
+      {
+        "key": "C",
+        "text": "網路印表機"
+      },
+      {
+        "key": "D",
+        "text": "主機"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 11
+  },
+  {
+    "id": "net_mgmt_1_64",
+    "globalIndex": 64,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 64,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項是關於CSMA/CD 存取方法的缺點？",
+    "options": [
+      {
+        "key": "A",
+        "text": "具有追蹤媒體存取次序的機制"
+      },
+      {
+        "key": "B",
+        "text": "所有設備都確保可以存取媒體"
+      },
+      {
+        "key": "C",
+        "text": "競爭方法具有確定性"
+      },
+      {
+        "key": "D",
+        "text": "碰撞會降低網路性能"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 11
+  },
+  {
+    "id": "net_mgmt_1_65",
+    "globalIndex": 65,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 65,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列敘述哪一項是Cat5e 網路線可以支援的最大網路傳輸速度？",
+    "options": [
+      {
+        "key": "A",
+        "text": "10Gbps"
+      },
+      {
+        "key": "B",
+        "text": "1000Mbps"
+      },
+      {
+        "key": "C",
+        "text": "100Gbps"
+      },
+      {
+        "key": "D",
+        "text": "1Tbps"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 11
+  },
+  {
+    "id": "net_mgmt_1_66",
+    "globalIndex": 66,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 66,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列敘述哪一項不是在設定靜態IP 時，所需要設定的IP 參數？",
+    "options": [
+      {
+        "key": "A",
+        "text": "IP 位址"
+      },
+      {
+        "key": "B",
+        "text": "子網路遮罩"
+      },
+      {
+        "key": "C",
+        "text": "MAC 位址"
+      },
+      {
+        "key": "D",
+        "text": "預設閘道位址"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 11
+  },
+  {
+    "id": "net_mgmt_1_67",
+    "globalIndex": 67,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 67,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於邏輯拓樸圖的內容，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "標識裝置"
+      },
+      {
+        "key": "B",
+        "text": "標識連接埠和IP 定址方案"
+      },
+      {
+        "key": "C",
+        "text": "標識中介裝置"
+      },
+      {
+        "key": "D",
+        "text": "IP 定址方案"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 12
+  },
+  {
+    "id": "net_mgmt_1_68",
+    "globalIndex": 68,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 68,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項仍使用同軸電纜來佈線？",
+    "options": [
+      {
+        "key": "A",
+        "text": "無線網路安裝"
+      },
+      {
+        "key": "B",
+        "text": "有線電視服務"
+      },
+      {
+        "key": "C",
+        "text": "交換器到路由器的互連"
+      },
+      {
+        "key": "D",
+        "text": "主機到交換器的互連"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 12
+  },
+  {
+    "id": "net_mgmt_1_69",
+    "globalIndex": 69,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 69,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "使用ping 命令是測試連通性的有效方法，下列哪一項是ping 指令所使用的協定？",
+    "options": [
+      {
+        "key": "A",
+        "text": "TCP"
+      },
+      {
+        "key": "B",
+        "text": "UDP"
+      },
+      {
+        "key": "C",
+        "text": "ARP"
+      },
+      {
+        "key": "D",
+        "text": "ICMP"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 12
+  },
+  {
+    "id": "net_mgmt_1_70",
+    "globalIndex": 70,
+    "examId": "net_mgmt",
+    "section": 1,
+    "sectionName": "第一部分：網路架構、OSI 模型與傳輸媒體",
+    "number": 70,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在IP 網路中，可使用下列哪一個位址將封包轉送到目的地？",
+    "options": [
+      {
+        "key": "A",
+        "text": "目的IP 位址"
+      },
+      {
+        "key": "B",
+        "text": "目的MAC 位址"
+      },
+      {
+        "key": "C",
+        "text": "來源IP 位址"
+      },
+      {
+        "key": "D",
+        "text": "來源MAC 位址"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 12
+  },
+  {
+    "id": "net_mgmt_2_71",
+    "globalIndex": 71,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 1,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在一般企業環境中，下列哪一個裝置較不適合採用靜態方式指定IP 位址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "位於配線間之機架式交換器"
+      },
+      {
+        "key": "B",
+        "text": "僅供內部使用之企業網站"
+      },
+      {
+        "key": "C",
+        "text": "連接ISP 之對外路由器"
+      },
+      {
+        "key": "D",
+        "text": "網管部門診斷用筆記型電腦"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 13
+  },
+  {
+    "id": "net_mgmt_2_72",
+    "globalIndex": 72,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 2,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "IPv6 支援的位址，自動取得機制包含下列哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "SLAAC"
+      },
+      {
+        "key": "B",
+        "text": "DHCPv6"
+      },
+      {
+        "key": "C",
+        "text": "SLAAC+DHCPv6"
+      },
+      {
+        "key": "D",
+        "text": "ICMPv6"
+      }
+    ],
+    "answer": "ABC",
+    "images": [],
+    "page": 13
+  },
+  {
+    "id": "net_mgmt_2_73",
+    "globalIndex": 73,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 3,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項IPv4 位址，不會出現在封包的來源位址欄位中？",
+    "options": [
+      {
+        "key": "A",
+        "text": "10.10.1.1"
+      },
+      {
+        "key": "B",
+        "text": "255.255.255.255"
+      },
+      {
+        "key": "C",
+        "text": "192.168.10.1"
+      },
+      {
+        "key": "D",
+        "text": "0.0.0.0"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 13
+  },
+  {
+    "id": "net_mgmt_2_74",
+    "globalIndex": 74,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 4,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "一般主機通常需要安裝下列哪一項介面卡，才能連接上網際網路？",
+    "options": [
+      {
+        "key": "A",
+        "text": "SCSI 介面卡"
+      },
+      {
+        "key": "B",
+        "text": "RAID 介面卡"
+      },
+      {
+        "key": "C",
+        "text": "VGA 介面卡"
+      },
+      {
+        "key": "D",
+        "text": "NIC 介面卡"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 13
+  },
+  {
+    "id": "net_mgmt_2_75",
+    "globalIndex": 75,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 5,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些IP 位址屬於172.16.10.0/23 網段範圍內？",
+    "options": [
+      {
+        "key": "A",
+        "text": "172.16.10.255"
+      },
+      {
+        "key": "B",
+        "text": "172.16.11.128"
+      },
+      {
+        "key": "C",
+        "text": "172.16.12.64"
+      },
+      {
+        "key": "D",
+        "text": "172.16.11.254"
+      }
+    ],
+    "answer": "ABD",
+    "images": [],
+    "page": 13
+  },
+  {
+    "id": "net_mgmt_2_76",
+    "globalIndex": 76,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 6,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於預設閘道的敘述，下列哪一項是錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "路由器單一介面下所連接的電腦設備，通常使用相同的預設閘道位址"
+      },
+      {
+        "key": "B",
+        "text": "家用無線路由器或IP 分享器，亦提供預設閘道服務給所連接的ISP"
+      },
+      {
+        "key": "C",
+        "text": "路由器介面與其所連接的電腦設備介面，通常使用相同的網路遮罩"
+      },
+      {
+        "key": "D",
+        "text": "家用無線路由器或IP 分享器可以透過DHCP 服務指定用戶端的預設閘道位址"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 13
+  },
+  {
+    "id": "net_mgmt_2_77",
+    "globalIndex": 77,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 7,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv4 位址11000000.10100010.01111110.01000101 的點分隔十進制表示法，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "192.168.126.73"
+      },
+      {
+        "key": "B",
+        "text": "192.164.126.71"
+      },
+      {
+        "key": "C",
+        "text": "192.162.126.69"
+      },
+      {
+        "key": "D",
+        "text": "196.168.126.67"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 13
+  },
+  {
+    "id": "net_mgmt_2_78",
+    "globalIndex": 78,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 8,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於家用無線路由器或IP 分享器的敘述，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "無線路由器或IP 分享器連接ISP 的介面，必須手動靜態設定IP 位址"
+      },
+      {
+        "key": "B",
+        "text": "無線路由器或IP 分享器所連接的內部無線網路，與有線網路為不同的IP 網段"
+      },
+      {
+        "key": "C",
+        "text": "內部網段可以透過無線路由器或IP 分享器的DHCP 伺服器功能配置IP 位址"
+      },
+      {
+        "key": "D",
+        "text": "無線網路服務不需要透過NAT 轉換位址，但內部有線網路則需要NAT 轉換位址"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 14
+  },
+  {
+    "id": "net_mgmt_2_79",
+    "globalIndex": 79,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 9,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "有了IPv6 位址，為何人們仍然繼續使用IPv4 位址，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "IPv4 位址多達42 億個，離配置用盡還需要非常久的時間"
+      },
+      {
+        "key": "B",
+        "text": "IPv6 位址太長了，轉成點分隔十進制很難記憶與使用"
+      },
+      {
+        "key": "C",
+        "text": "透過RFC1918 私有IP 及NAT 技術，IPv4 位址消耗獲得減緩"
+      },
+      {
+        "key": "D",
+        "text": "IPv6 目前還只是研發階段，尚未有產品支援IPv6"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 14
+  },
+  {
+    "id": "net_mgmt_2_80",
+    "globalIndex": 80,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 10,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "IPv6 位址2001:0DB8:0000:0000:00FF:0000:0000:00D1 可以改寫為下列哪些位址寫法？",
+    "options": [
+      {
+        "key": "A",
+        "text": "2001:DB8::FF:0:0:D1"
+      },
+      {
+        "key": "B",
+        "text": "2001:DB8:FF::D1"
+      },
+      {
+        "key": "C",
+        "text": "2001:DB8::FF::D1"
+      },
+      {
+        "key": "D",
+        "text": "2001:DB8:0:0:FF::D1"
+      }
+    ],
+    "answer": "AD",
+    "images": [],
+    "page": 14
+  },
+  {
+    "id": "net_mgmt_2_81",
+    "globalIndex": 81,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 11,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於IPv6 表示法的雙冒號「::」用法，下列敘述哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "雙冒號只能使用一次"
+      },
+      {
+        "key": "B",
+        "text": "雙冒號用來取代多個連續為0 的位址區塊"
+      },
+      {
+        "key": "C",
+        "text": "雙冒號不能出現在位址最前面"
+      },
+      {
+        "key": "D",
+        "text": "雙冒號不能出現在位址最後面"
+      }
+    ],
+    "answer": "AB",
+    "images": [],
+    "page": 14
+  },
+  {
+    "id": "net_mgmt_2_82",
+    "globalIndex": 82,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 12,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一個Windows 命令，可以查看透過DHCP 所取得的IP 位址及DHCP 伺服器位址等相關資訊？",
+    "options": [
+      {
+        "key": "A",
+        "text": "netstat-rn"
+      },
+      {
+        "key": "B",
+        "text": "ipconfig/all"
+      },
+      {
+        "key": "C",
+        "text": "netstat-pip"
+      },
+      {
+        "key": "D",
+        "text": "msconfig"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 15
+  },
+  {
+    "id": "net_mgmt_2_83",
+    "globalIndex": 83,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 13,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "IPv4 位址格式為點分隔十進制，下列哪些IP 位址是正確有效的位址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "10.123.256.10"
+      },
+      {
+        "key": "B",
+        "text": "192.199.23.5"
+      },
+      {
+        "key": "C",
+        "text": "198.FF.131.224"
+      },
+      {
+        "key": "D",
+        "text": "16.168.16.67"
+      }
+    ],
+    "answer": "BD",
+    "images": [],
+    "page": 15
+  },
+  {
+    "id": "net_mgmt_2_84",
+    "globalIndex": 84,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 14,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於有級別網路位址的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "A 級別的所有IP 位址數量最多"
+      },
+      {
+        "key": "B",
+        "text": "B 級別的所有IP 位址數量是C 級別的255 倍"
+      },
+      {
+        "key": "C",
+        "text": "C 級別的預設網路遮罩為255.255.255.0"
+      },
+      {
+        "key": "D",
+        "text": "D 級別用於多點傳送（Multicast）"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 15
+  },
+  {
+    "id": "net_mgmt_2_85",
+    "globalIndex": 85,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 15,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IP 位址與網路遮罩間，透過下列哪一項運算可以得到網路網址資訊？",
+    "options": [
+      {
+        "key": "A",
+        "text": "NOT"
+      },
+      {
+        "key": "B",
+        "text": "AND"
+      },
+      {
+        "key": "C",
+        "text": "OR"
+      },
+      {
+        "key": "D",
+        "text": "XOR"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 15
+  },
+  {
+    "id": "net_mgmt_2_86",
+    "globalIndex": 86,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 16,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "IPv6 位址除了將位元數由IPv4 的32 位元增加到128 位元外，還具有下列哪些特性？",
+    "options": [
+      {
+        "key": "A",
+        "text": "位址表示方法改為冒號區隔十六進位寫法"
+      },
+      {
+        "key": "B",
+        "text": "封包標頭長度增加四倍"
+      },
+      {
+        "key": "C",
+        "text": "更有效率（Efficiency），並且能夠支援移動性（Mobility）"
+      },
+      {
+        "key": "D",
+        "text": "僅位址位元數增加，標頭內容及欄位不變以便能與IPv4 相容"
+      }
+    ],
+    "answer": "AC",
+    "images": [],
+    "page": 15
+  },
+  {
+    "id": "net_mgmt_2_87",
+    "globalIndex": 87,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 17,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "電腦A 的IP 位址為172.16.1.121，電腦B 的IP 位址為172.16.2.0，兩部電腦採用相同的網路遮罩，則下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "若網路遮罩為255.255.255.0，則兩部電腦位於相同網路網段"
+      },
+      {
+        "key": "B",
+        "text": "若網路遮罩為255.255.254.0，則兩部電腦位於相同網路網段"
+      },
+      {
+        "key": "C",
+        "text": "若網路遮罩為255.255.252.0，則兩部電腦位於相同網路網段"
+      },
+      {
+        "key": "D",
+        "text": "兩部電腦不可能位於相同的網路網段，因為電腦B 的位址是錯誤的"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 15
+  },
+  {
+    "id": "net_mgmt_2_88",
+    "globalIndex": 88,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 18,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv4 位址總共有多少個位元組？",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "8"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "32"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 16
+  },
+  {
+    "id": "net_mgmt_2_89",
+    "globalIndex": 89,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 19,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "B 類的有級別網路位址，其預設網路遮罩下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "255.0.0.0"
+      },
+      {
+        "key": "B",
+        "text": "255.255.0.0"
+      },
+      {
+        "key": "C",
+        "text": "255.255.255.0"
+      },
+      {
+        "key": "D",
+        "text": "255.255.255.255"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 16
+  },
+  {
+    "id": "net_mgmt_2_90",
+    "globalIndex": 90,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 20,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於內部的私有IP 位址與外部的公用IP 位址之間的轉換技術，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "NAN"
+      },
+      {
+        "key": "B",
+        "text": "NTP"
+      },
+      {
+        "key": "C",
+        "text": "NAT"
+      },
+      {
+        "key": "D",
+        "text": "NTT"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 16
+  },
+  {
+    "id": "net_mgmt_2_91",
+    "globalIndex": 91,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 21,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於位址轉換NAT 技術的敘述，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "NAT 設備內兩部使用私有IP 位址的主機，仍須透過NAT 轉換才能互通"
+      },
+      {
+        "key": "B",
+        "text": "多少部主機連接在NAT 設備內部，就至少需要準備多少個合法的公用IP 位址，才足夠轉換"
+      },
+      {
+        "key": "C",
+        "text": "NAT 設備內部使用的私有IP 位址不能在網際網路上繞送，因此需要透過NAT轉換位址"
+      },
+      {
+        "key": "D",
+        "text": "IPv4 位址不需要NAT 技術，只有IPv6 才需要"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 16
+  },
+  {
+    "id": "net_mgmt_2_92",
+    "globalIndex": 92,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 22,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "Windows 主機手動設定IPv4 資料時，至少需要設定下列哪些欄位才能連接上網際網路？",
+    "options": [
+      {
+        "key": "A",
+        "text": "預設閘道"
+      },
+      {
+        "key": "B",
+        "text": "IP 位址"
+      },
+      {
+        "key": "C",
+        "text": "網卡MAC 位址"
+      },
+      {
+        "key": "D",
+        "text": "子網路遮罩"
+      }
+    ],
+    "answer": "ABD",
+    "images": [],
+    "page": 16
+  },
+  {
+    "id": "net_mgmt_2_93",
+    "globalIndex": 93,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 23,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv4 及IPv6 標準，是由下列哪一個單位所制訂的？",
+    "options": [
+      {
+        "key": "A",
+        "text": "電機電子工程師學會（IEEE）"
+      },
+      {
+        "key": "B",
+        "text": "網際網路研究專門工作組（IRTF）"
+      },
+      {
+        "key": "C",
+        "text": "網際網路工程任務小組（IETF）"
+      },
+      {
+        "key": "D",
+        "text": "網際網路號碼分配權威機構（IANA）"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 17
+  },
+  {
+    "id": "net_mgmt_2_94",
+    "globalIndex": 94,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 24,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些是可在電腦主機上設定的合法IPv4 位址，並且可以連接上網際網路？",
+    "options": [
+      {
+        "key": "A",
+        "text": "89.134.252.249"
+      },
+      {
+        "key": "B",
+        "text": "223.254.18.19"
+      },
+      {
+        "key": "C",
+        "text": "127.0.1.12"
+      },
+      {
+        "key": "D",
+        "text": "225.155.122.71"
+      }
+    ],
+    "answer": "AB",
+    "images": [],
+    "page": 17
+  },
+  {
+    "id": "net_mgmt_2_95",
+    "globalIndex": 95,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 25,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "使用DHCP 服務時，具有下列哪些特性？",
+    "options": [
+      {
+        "key": "A",
+        "text": "IP 位址是租用型態，租用期限到達可以收回，再改配給其他裝置"
+      },
+      {
+        "key": "B",
+        "text": "DHCP 伺服器只能架設在Windows 或Linux 主機上"
+      },
+      {
+        "key": "C",
+        "text": "IP 位址是動態分配，因此不一定都取到同一個IP 位址"
+      },
+      {
+        "key": "D",
+        "text": "除了可以動態提供IP 位址、網路遮罩、預設閘道資訊外，透過設定還可以提供DNS 伺服器或WINS 伺服器位址"
+      }
+    ],
+    "answer": "ACD",
+    "images": [],
+    "page": 17
+  },
+  {
+    "id": "net_mgmt_2_96",
+    "globalIndex": 96,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 26,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "有級別的IPv4 網路位址中，扣除多點傳送（Multicast）及實驗（Experimental）保留不使用的部分，剩下的總共分為幾個級別？",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 17
+  },
+  {
+    "id": "net_mgmt_2_97",
+    "globalIndex": 97,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 27,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "全球共有幾個IPv4 及IPv6 位址的分配管理單位的位址，註冊機構RIR（RegionalInternetRegistry）？",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "8"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 17
+  },
+  {
+    "id": "net_mgmt_2_98",
+    "globalIndex": 98,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 28,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv4 及IPv6 位址的最上層分配管理單位為IANA（InternetAssignedNumbersAuthority），IANA 底下有五個位址註冊機構RIR（RegionalInternetRegistry），下列哪一項不屬於RIR 之一？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARIN（AmericanRegistryforInternetNumbers）"
+      },
+      {
+        "key": "B",
+        "text": "LACNIC（LatinAmericaandCaribbeanNetworkInformationCentre）"
+      },
+      {
+        "key": "C",
+        "text": "RIPENCC"
+      },
+      {
+        "key": "D",
+        "text": "IETF（InternetEngineeringTaskForce）"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 18
+  },
+  {
+    "id": "net_mgmt_2_99",
+    "globalIndex": 99,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 29,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv6 位址表示法中，單一IPv6 位址最多會有多少個16 進位的字元？",
+    "options": [
+      {
+        "key": "A",
+        "text": "16"
+      },
+      {
+        "key": "B",
+        "text": "24"
+      },
+      {
+        "key": "C",
+        "text": "32"
+      },
+      {
+        "key": "D",
+        "text": "64"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 18
+  },
+  {
+    "id": "net_mgmt_2_100",
+    "globalIndex": 100,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 30,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IP 位址224.0.0.10 屬於下列有級別位址的哪一類？",
+    "options": [
+      {
+        "key": "A",
+        "text": "A"
+      },
+      {
+        "key": "B",
+        "text": "B"
+      },
+      {
+        "key": "C",
+        "text": "C"
+      },
+      {
+        "key": "D",
+        "text": "D"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 18
+  },
+  {
+    "id": "net_mgmt_2_101",
+    "globalIndex": 101,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 31,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一個IPv4 位址不屬於RFC1918 所規定的私有IP 範圍？",
+    "options": [
+      {
+        "key": "A",
+        "text": "10.224.232.128"
+      },
+      {
+        "key": "B",
+        "text": "192.168.22.21"
+      },
+      {
+        "key": "C",
+        "text": "172.64.21.10"
+      },
+      {
+        "key": "D",
+        "text": "172.31.192.168"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 18
+  },
+  {
+    "id": "net_mgmt_2_102",
+    "globalIndex": 102,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 32,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "如附圖所示，為無線路由器或IP 分享器設定，當電腦透過DHCP 取得的IP位址為192.168.0.121 並傳輸封包進入網際網路時，網際網路裡看到的來源IP位址，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "192.168.0.1"
+      },
+      {
+        "key": "B",
+        "text": "192.168.0.121"
+      },
+      {
+        "key": "C",
+        "text": "199.6.13.121"
+      },
+      {
+        "key": "D",
+        "text": "199.6.13.1"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 18
+  },
+  {
+    "id": "net_mgmt_2_103",
+    "globalIndex": 103,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 33,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "路由器介面所設定之IP 位址為172.16.1.254，且網路遮罩設定為255.255.255.224 時，則該路由器介面所連接網段的網路位址，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "172.16.1.0"
+      },
+      {
+        "key": "B",
+        "text": "172.16.1.128"
+      },
+      {
+        "key": "C",
+        "text": "172.16.1.192"
+      },
+      {
+        "key": "D",
+        "text": "172.16.1.224"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 19
+  },
+  {
+    "id": "net_mgmt_2_104",
+    "globalIndex": 104,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 34,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv6 位址表示方式中，用冒號區隔的每一個欄位共有多少位元？",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "16"
+      },
+      {
+        "key": "C",
+        "text": "24"
+      },
+      {
+        "key": "D",
+        "text": "32"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 19
+  },
+  {
+    "id": "net_mgmt_2_105",
+    "globalIndex": 105,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 35,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於IPv4 位址的敘述，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "私有IP 是免費的，也節省了IP 位址資源，適合在區域網使用"
+      },
+      {
+        "key": "B",
+        "text": "所有IPv4 的位址均可以使用，但是不同主機不能使用相同的IP 位址"
+      },
+      {
+        "key": "C",
+        "text": "標準交換器可以用於隔離廣播，避免廣播流量影響太大範圍"
+      },
+      {
+        "key": "D",
+        "text": "有限廣播（LimitedBroadcast）的位址為255.255.255.255"
+      }
+    ],
+    "answer": "AD",
+    "images": [],
+    "page": 19
+  },
+  {
+    "id": "net_mgmt_2_106",
+    "globalIndex": 106,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 36,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於IPv4 與IPv6 位址的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "IPv4 位址與IPv6 位址不能並存，因此目前全球仍繼續使用IPv4 位址"
+      },
+      {
+        "key": "B",
+        "text": "IPv6 位址因為位址足夠，可以免除網路位址轉換NAT 的需求"
+      },
+      {
+        "key": "C",
+        "text": "利用自動設定IP 位址技術，IPv6 可以簡化管理工作"
+      },
+      {
+        "key": "D",
+        "text": "IPv6 位址數量達340 澗（10 的36 次方）"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 19
+  },
+  {
+    "id": "net_mgmt_2_107",
+    "globalIndex": 107,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 37,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些是有效的IPv6 位址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "2001:FF10::FD01"
+      },
+      {
+        "key": "B",
+        "text": "2001:167:A09D:332F:21G4:2290:FD01:C1D1"
+      },
+      {
+        "key": "C",
+        "text": "FE80::1"
+      },
+      {
+        "key": "D",
+        "text": "2001:ACAD:0:5016:1400:F67A:3211"
+      }
+    ],
+    "answer": "AC",
+    "images": [],
+    "page": 19
+  },
+  {
+    "id": "net_mgmt_2_108",
+    "globalIndex": 108,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 38,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項是IPv6 位址表示法？",
+    "options": [
+      {
+        "key": "A",
+        "text": "2001.0db8.acad.0001.2302.0000.0000.0001"
+      },
+      {
+        "key": "B",
+        "text": "2001:0db8:acad:0001:2302:0000:0000:0001"
+      },
+      {
+        "key": "C",
+        "text": "2001-0db8-acad-0001-2302-0000-0000-0001"
+      },
+      {
+        "key": "D",
+        "text": "2001,0db8,acad,0001,2302,0000,0000,0001"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 19
+  },
+  {
+    "id": "net_mgmt_2_109",
+    "globalIndex": 109,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 39,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於預設閘道的敘述，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "預設閘道是路由器的網路介面，而目的電腦連接在該介面上"
+      },
+      {
+        "key": "B",
+        "text": "由交換器擔任預設閘道服務，不管多少介面只能設定一個IP 位址"
+      },
+      {
+        "key": "C",
+        "text": "當封包需要傳往另一個IP 網段時，該封包將交由預設閘道轉送"
+      },
+      {
+        "key": "D",
+        "text": "預設閘道的IP 必須與自己位於不同的IP 網段，方能傳輸資料"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 20
+  },
+  {
+    "id": "net_mgmt_2_110",
+    "globalIndex": 110,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 40,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IP 網段A 中的電腦主機，若要能跟另一個IP 網段B 的電腦主機通訊，需要倚靠下列哪一個網路裝置？",
+    "options": [
+      {
+        "key": "A",
+        "text": "路由器（Router）"
+      },
+      {
+        "key": "B",
+        "text": "集線器（HUB）"
+      },
+      {
+        "key": "C",
+        "text": "交換器（Switch）"
+      },
+      {
+        "key": "D",
+        "text": "橋接器（Bridge）"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 20
+  },
+  {
+    "id": "net_mgmt_2_111",
+    "globalIndex": 111,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 41,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於廣播位址，下列敘述哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "預設遮罩環境下，IPv4 位址192.168.100.255 為廣播位址"
+      },
+      {
+        "key": "B",
+        "text": "廣播可以區分為直接廣播（Directed）及有限（Limited）廣播兩種"
+      },
+      {
+        "key": "C",
+        "text": "當主機收到廣播封包時，其處理方式與單點傳送（Unicast）封包不同"
+      },
+      {
+        "key": "D",
+        "text": "直接廣播（Directed）是傳送給特定網段的所有設備接收"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 20
+  },
+  {
+    "id": "net_mgmt_2_112",
+    "globalIndex": 112,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 42,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv4 位址10001000.00101010.01111110.01010101 的點分隔十進制表示法，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "136.42.126.85"
+      },
+      {
+        "key": "B",
+        "text": "138.42.124.85"
+      },
+      {
+        "key": "C",
+        "text": "136.42.124.85"
+      },
+      {
+        "key": "D",
+        "text": "138.42.126.85"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 20
+  },
+  {
+    "id": "net_mgmt_2_113",
+    "globalIndex": 113,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 43,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv4 及IPv6 位址分別有多少個位元組？",
+    "options": [
+      {
+        "key": "A",
+        "text": "4 及16"
+      },
+      {
+        "key": "B",
+        "text": "4 及32"
+      },
+      {
+        "key": "C",
+        "text": "32 及64"
+      },
+      {
+        "key": "D",
+        "text": "32 及128"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 20
+  },
+  {
+    "id": "net_mgmt_2_114",
+    "globalIndex": 114,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 44,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv4 位址172.16.223.191，其中223 的二進制內容哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "11110111"
+      },
+      {
+        "key": "B",
+        "text": "11101111"
+      },
+      {
+        "key": "C",
+        "text": "11011111"
+      },
+      {
+        "key": "D",
+        "text": "10111111"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 20
+  },
+  {
+    "id": "net_mgmt_2_115",
+    "globalIndex": 115,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 45,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "在網際網路裡傳送的每個封包中，均會包含下列哪些資訊？",
+    "options": [
+      {
+        "key": "A",
+        "text": "來源IP 位址"
+      },
+      {
+        "key": "B",
+        "text": "目的主機名稱"
+      },
+      {
+        "key": "C",
+        "text": "目的IP 位址"
+      },
+      {
+        "key": "D",
+        "text": "路由器IP 位址"
+      }
+    ],
+    "answer": "AC",
+    "images": [],
+    "page": 21
+  },
+  {
+    "id": "net_mgmt_2_116",
+    "globalIndex": 116,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 47,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "如附圖所示，在網路連線資料中，若電腦A 與電腦B 能彼此正常通訊，則設備C 為下列哪一種裝置？",
+    "options": [
+      {
+        "key": "A",
+        "text": "防火牆（Firewall）"
+      },
+      {
+        "key": "B",
+        "text": "交換器（Switch）"
+      },
+      {
+        "key": "C",
+        "text": "路由器（Router）"
+      },
+      {
+        "key": "D",
+        "text": "集線器（HUB）"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 21
+  },
+  {
+    "id": "net_mgmt_2_117",
+    "globalIndex": 117,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 48,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "隨著上網設備急速增加，IPv4 位址逐漸耗盡，因此IETF 推出了下列哪一個新的IP 位址技術？",
+    "options": [
+      {
+        "key": "A",
+        "text": "IPv5"
+      },
+      {
+        "key": "B",
+        "text": "IPv6"
+      },
+      {
+        "key": "C",
+        "text": "IPv7"
+      },
+      {
+        "key": "D",
+        "text": "IPv8"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 21
+  },
+  {
+    "id": "net_mgmt_2_118",
+    "globalIndex": 118,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 49,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於IP 位址192.168.10.248 與網路遮罩關係，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網路遮罩為255.255.255.224 時，該IP 位址代表網路位址"
+      },
+      {
+        "key": "B",
+        "text": "網路遮罩為255.255.255.240 時，該IP 位址代表一般主機位址"
+      },
+      {
+        "key": "C",
+        "text": "網路遮罩為255.255.255.248 時，該IP 位址代表廣播位址"
+      },
+      {
+        "key": "D",
+        "text": "網路遮罩為255.255.255.252 時，該IP 位址代表一般主機位址"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 21
+  },
+  {
+    "id": "net_mgmt_2_119",
+    "globalIndex": 119,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 50,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IP 位址191.224.232.15 的預設網路遮罩，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "255.0.0.0"
+      },
+      {
+        "key": "B",
+        "text": "255.255.0.0"
+      },
+      {
+        "key": "C",
+        "text": "255.255.255.0"
+      },
+      {
+        "key": "D",
+        "text": "255.255.255.255"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 21
+  },
+  {
+    "id": "net_mgmt_2_120",
+    "globalIndex": 120,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 51,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "一般正常DHCP 自動取得IP 環境中，用戶端需要傳送出幾個DHCP 訊息？",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 22
+  },
+  {
+    "id": "net_mgmt_2_121",
+    "globalIndex": 121,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 52,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "路由協定RIP 第二版用於交換路由資料的傳送方式，屬於下列哪一種傳送型態？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Unicast"
+      },
+      {
+        "key": "B",
+        "text": "Broadcast"
+      },
+      {
+        "key": "C",
+        "text": "Multicast"
+      },
+      {
+        "key": "D",
+        "text": "Anycast"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 22
+  },
+  {
+    "id": "net_mgmt_2_122",
+    "globalIndex": 122,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 53,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "二進制的IPv4 位址並不方便人們解讀，因此IPv4 位址採用下列哪一種表示方式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "冒號分隔十六進制"
+      },
+      {
+        "key": "B",
+        "text": "冒號分隔十進制"
+      },
+      {
+        "key": "C",
+        "text": "點分隔十進制"
+      },
+      {
+        "key": "D",
+        "text": "點分隔十六進制"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 22
+  },
+  {
+    "id": "net_mgmt_2_123",
+    "globalIndex": 123,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 54,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "一般用於主從式（Client-Server）或同儕式（Peer-to-Peer）主機對主機的傳送型態，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Multicast"
+      },
+      {
+        "key": "B",
+        "text": "Broadcast"
+      },
+      {
+        "key": "C",
+        "text": "Anycast"
+      },
+      {
+        "key": "D",
+        "text": "Unicast"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 22
+  },
+  {
+    "id": "net_mgmt_2_124",
+    "globalIndex": 124,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 55,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於IP 位址設定方式的敘述，下列敘述哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "印表機、伺服器及網路設備適合使用靜態方式指定IP 位址"
+      },
+      {
+        "key": "B",
+        "text": "大型企業適合為所有員工配置靜態方式之IP 位址，以避免IP 衝突發生"
+      },
+      {
+        "key": "C",
+        "text": "動態配置IP 位址需要搭配DHCP 服務"
+      },
+      {
+        "key": "D",
+        "text": "筆記型電腦等行動裝置適合採用動態方式指定IP 位址"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 22
+  },
+  {
+    "id": "net_mgmt_2_125",
+    "globalIndex": 125,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 56,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv4 位址61.111.128.32 的32 位元二進制內容，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "00111001.01101101.10000000.00100000"
+      },
+      {
+        "key": "B",
+        "text": "00111001.01101111.10000000.00100000"
+      },
+      {
+        "key": "C",
+        "text": "00111101.01101101.10000000.00100000"
+      },
+      {
+        "key": "D",
+        "text": "00111101.01101111.10000000.00100000"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 22
+  },
+  {
+    "id": "net_mgmt_2_126",
+    "globalIndex": 126,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 57,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IP 位址10.172.193.33 搭配網路遮罩為255.255.254.0，則該IP 位址所屬的網段網路位址，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "10.172.191.0"
+      },
+      {
+        "key": "B",
+        "text": "10.172.192.0"
+      },
+      {
+        "key": "C",
+        "text": "10.172.193.0"
+      },
+      {
+        "key": "D",
+        "text": "10.172.194.0"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 23
+  },
+  {
+    "id": "net_mgmt_2_127",
+    "globalIndex": 127,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 58,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "當封包由無線路由器或IP 分享器傳往網際網路時，NAT 會更改該封包的哪一個欄位資料？",
+    "options": [
+      {
+        "key": "A",
+        "text": "來源IP"
+      },
+      {
+        "key": "B",
+        "text": "目的IP"
+      },
+      {
+        "key": "C",
+        "text": "通訊協定"
+      },
+      {
+        "key": "D",
+        "text": "標頭版本"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 23
+  },
+  {
+    "id": "net_mgmt_2_128",
+    "globalIndex": 128,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 59,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "IPv6 位址未如預期很快在2003 年取代IPv4，除了設備沒辦法全面支援外，還有下列哪一個原因？",
+    "options": [
+      {
+        "key": "A",
+        "text": "IPv6 尚無法與IPv4 設備互通，使用者普遍不願更換到IPv6"
+      },
+      {
+        "key": "B",
+        "text": "IP 位址的需求未如預期，十年內尚有足夠的IPv4 位址可供分配"
+      },
+      {
+        "key": "C",
+        "text": "無DHCP 伺服器協助，得手動設定IPv6 位址，使得使用者意願不高"
+      },
+      {
+        "key": "D",
+        "text": "私有IP 位址及NAT 技術，減緩IPv4 位址的消耗速度"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 23
+  },
+  {
+    "id": "net_mgmt_2_129",
+    "globalIndex": 129,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 60,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "32 位元的IPv4 位址結構可以分成網路與主機兩個部分，可依下列哪一項資訊判別位元屬於網路部分或主機部分？",
+    "options": [
+      {
+        "key": "A",
+        "text": "安裝的作業系統"
+      },
+      {
+        "key": "B",
+        "text": "設定的網路遮罩"
+      },
+      {
+        "key": "C",
+        "text": "網路設備品牌"
+      },
+      {
+        "key": "D",
+        "text": "採用的路由協定"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 23
+  },
+  {
+    "id": "net_mgmt_2_130",
+    "globalIndex": 130,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 61,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "如附圖所示，為家用無線路由器或IP 分享器的DHCP 伺服器設定畫面，當用戶端透過此DHCP 伺服器取得IP 位址資訊時，預設閘道的位址設定，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "192.168.1.1"
+      },
+      {
+        "key": "B",
+        "text": "192.168.1.20"
+      },
+      {
+        "key": "C",
+        "text": "192.168.1.69"
+      },
+      {
+        "key": "D",
+        "text": "192.168.1.100"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 23
+  },
+  {
+    "id": "net_mgmt_2_131",
+    "globalIndex": 131,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 62,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "當某部主機採用自動取得IP 之設定，這需要透過下列哪一種網路服務達成？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DNS"
+      },
+      {
+        "key": "B",
+        "text": "DHCP"
+      },
+      {
+        "key": "C",
+        "text": "HTTP"
+      },
+      {
+        "key": "D",
+        "text": "HTTPS"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 24
+  },
+  {
+    "id": "net_mgmt_2_132",
+    "globalIndex": 132,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 63,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "當DHCP 用戶端想透過DHCP 伺服器取得IP 位址，用戶端會先發出DHCPDISCOVER 訊息，該訊息所攜帶的目的地IP 位址及目的地MAC 位址，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "目的地IP 位址為255.255.255.255；目的地MAC 位址為00-00-00-00-00-00"
+      },
+      {
+        "key": "B",
+        "text": "目的地IP 位址為0.0.0.0；目的地MAC 位址為FF-FF-FF-FF-FF-FF"
+      },
+      {
+        "key": "C",
+        "text": "目的地IP 位址為0.0.0.0；目的地MAC 位址為00-00-00-00-00-00"
+      },
+      {
+        "key": "D",
+        "text": "目的地IP 位址為255.255.255.255；目的地MAC 位址為FF-FF-FF-FF-FF-FF"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 24
+  },
+  {
+    "id": "net_mgmt_2_133",
+    "globalIndex": 133,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 64,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "私有的IPv4 位址無法直接在網際網路上繞送，必須先透過下列哪一個技術轉換成公用IP 位址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "RIP"
+      },
+      {
+        "key": "B",
+        "text": "NAT"
+      },
+      {
+        "key": "C",
+        "text": "DHCP"
+      },
+      {
+        "key": "D",
+        "text": "NTP"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 24
+  },
+  {
+    "id": "net_mgmt_2_134",
+    "globalIndex": 134,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 65,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "如附圖所示，為家用無線路由器或IP 分享器的DHCP 伺服器設定畫面，設定資訊中的「MaximumnumberofUsers:50」，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "只能累計提供50 位用戶端的IP 租用服務"
+      },
+      {
+        "key": "B",
+        "text": "該無線路由器或IP 分享器最多僅能連接50 位使用者"
+      },
+      {
+        "key": "C",
+        "text": "使用者取得IP 之後最多可以使用50 分鐘"
+      },
+      {
+        "key": "D",
+        "text": "最多提供50 個IP 位址的租用服務"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 24
+  },
+  {
+    "id": "net_mgmt_2_135",
+    "globalIndex": 135,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 66,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一個位址是屬於B 級別的有效IP 位址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "191.128.254.256"
+      },
+      {
+        "key": "B",
+        "text": "127.0.0.1"
+      },
+      {
+        "key": "C",
+        "text": "177.255.21.56"
+      },
+      {
+        "key": "D",
+        "text": "192.1.10.192"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 24
+  },
+  {
+    "id": "net_mgmt_2_136",
+    "globalIndex": 136,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 67,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "電腦A 的IP 位址為192.168.2.101，電腦B 的IP 位址為192.168.2.224，當電腦A 有資料要傳送給電腦B 時，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "電腦A 將資料透過網卡直接傳送給電腦B"
+      },
+      {
+        "key": "B",
+        "text": "電腦A 需先檢查網路線的類型是否為直通電纜（Straigh-Through）才能傳送"
+      },
+      {
+        "key": "C",
+        "text": "電腦A 需要先透過網路遮罩判別電腦B 是否與自己位在相同網段"
+      },
+      {
+        "key": "D",
+        "text": "電腦A 需要透過路由器才能將資料傳送給電腦B"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 24
+  },
+  {
+    "id": "net_mgmt_2_137",
+    "globalIndex": 137,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 68,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些IP 位址屬於RFC1918 所規定的私有IP 範圍？",
+    "options": [
+      {
+        "key": "A",
+        "text": "10.192.10.128"
+      },
+      {
+        "key": "B",
+        "text": "172.32.128.192"
+      },
+      {
+        "key": "C",
+        "text": "198.168.100.251"
+      },
+      {
+        "key": "D",
+        "text": "172.19.224.252"
+      }
+    ],
+    "answer": "AD",
+    "images": [],
+    "page": 25
+  },
+  {
+    "id": "net_mgmt_2_138",
+    "globalIndex": 138,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 69,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "共用單一公用位址的無線路由器或IP 分享器，若收到來自網際網路的封包，需要哪一個欄位資訊才能判別該轉換成哪一個內部IP 位址？",
+    "options": [
+      {
+        "key": "A",
+        "text": "傳輸層Port 編號"
+      },
+      {
+        "key": "B",
+        "text": "交換器介面Port 編號"
+      },
+      {
+        "key": "C",
+        "text": "封包傳輸時間"
+      },
+      {
+        "key": "D",
+        "text": "封包ID 編號"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 25
+  },
+  {
+    "id": "net_mgmt_2_139",
+    "globalIndex": 139,
+    "examId": "net_mgmt",
+    "section": 2,
+    "sectionName": "第二部分：IP 位址、子網路遮罩與路由技術",
+    "number": 70,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "設定家用無線網路路由器或IP 分享器的DHCP 伺服器服務時，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "一般的無線路由器或IP 分享器只能擔任DHCP 伺服器，不能擔任用戶端"
+      },
+      {
+        "key": "B",
+        "text": "DHCP 內部使用的IP 範圍均為192.168.1.0/24 網段，無法變更"
+      },
+      {
+        "key": "C",
+        "text": "DHCP 伺服器提供了IP 位址、網路遮罩外，並且提供伺服器自己的IP 位址擔任預設閘道工作"
+      },
+      {
+        "key": "D",
+        "text": "DHCP 伺服器之IP 租用期限固定為24 小時"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 25
+  },
+  {
+    "id": "net_mgmt_3_140",
+    "globalIndex": 140,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 1,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "如果家裡同時需要桌機及行動裝置上網，採購下列哪一項單一設備最划算？",
+    "options": [
+      {
+        "key": "A",
+        "text": "交換器"
+      },
+      {
+        "key": "B",
+        "text": "無線整合型路由器"
+      },
+      {
+        "key": "C",
+        "text": "無線訊號延伸器"
+      },
+      {
+        "key": "D",
+        "text": "集線器"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 26
+  },
+  {
+    "id": "net_mgmt_3_141",
+    "globalIndex": 141,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 2,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於網路名稱（SSID）的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "字串不分大小寫"
+      },
+      {
+        "key": "B",
+        "text": "允許英數字混合"
+      },
+      {
+        "key": "C",
+        "text": "最多32 字元"
+      },
+      {
+        "key": "D",
+        "text": "用來區別自己所屬及可互通的無線網路（WLAN）"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 26
+  },
+  {
+    "id": "net_mgmt_3_142",
+    "globalIndex": 142,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 3,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若瀏覽器同時對一個網站開啟兩個網頁，下列敘述哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "瀏覽器將開啟兩條HTTP 連線，連向同一個網站"
+      },
+      {
+        "key": "B",
+        "text": "兩條HTTP 連線的來源IP 及目的地IP 相同"
+      },
+      {
+        "key": "C",
+        "text": "兩條HTTP 連線的來源埠相同"
+      },
+      {
+        "key": "D",
+        "text": "兩條HTTP 連線的目的地埠相同"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 26
+  },
+  {
+    "id": "net_mgmt_3_143",
+    "globalIndex": 143,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 4,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項是SSH 連線使用公認的TCP 埠號？",
+    "options": [
+      {
+        "key": "A",
+        "text": "23"
+      },
+      {
+        "key": "B",
+        "text": "22"
+      },
+      {
+        "key": "C",
+        "text": "21"
+      },
+      {
+        "key": "D",
+        "text": "20"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 26
+  },
+  {
+    "id": "net_mgmt_3_144",
+    "globalIndex": 144,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 5,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於從家裡電腦直接撥接數據機對外上網的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "直接利用數據機撥接取得的電腦網址為公有IP"
+      },
+      {
+        "key": "B",
+        "text": "直接連數據機容易讓電腦受到外部攻擊"
+      },
+      {
+        "key": "C",
+        "text": "外部網路可直接連線到家裡電腦"
+      },
+      {
+        "key": "D",
+        "text": "遇電腦想當伺服器供外部網路使用之場合此為最佳作法"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 26
+  },
+  {
+    "id": "net_mgmt_3_145",
+    "globalIndex": 145,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 6,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項不是手機常見的無線連線方式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Wi-Fi"
+      },
+      {
+        "key": "B",
+        "text": "WiMax"
+      },
+      {
+        "key": "C",
+        "text": "行動數據"
+      },
+      {
+        "key": "D",
+        "text": "藍牙"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 26
+  },
+  {
+    "id": "net_mgmt_3_146",
+    "globalIndex": 146,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 7,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要查詢網站的IP 住址或網域名稱供主機連線之用，下列哪一項服務正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHCP"
+      },
+      {
+        "key": "B",
+        "text": "DNS"
+      },
+      {
+        "key": "C",
+        "text": "SSH"
+      },
+      {
+        "key": "D",
+        "text": "SMTP"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 27
+  },
+  {
+    "id": "net_mgmt_3_147",
+    "globalIndex": 147,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 8,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "經由數據機（Modem）過來的纜線，要連接到下列無線路由器的哪一個接孔？",
+    "options": [
+      {
+        "key": "A",
+        "text": "標記INTERNET 的RJ-45 接孔"
+      },
+      {
+        "key": "B",
+        "text": "標記LAN 的RJ-45 接孔"
+      },
+      {
+        "key": "C",
+        "text": "標記DSL 的RJ-11 接孔"
+      },
+      {
+        "key": "D",
+        "text": "標記CABLE 的BNC 接孔"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 27
+  },
+  {
+    "id": "net_mgmt_3_148",
+    "globalIndex": 148,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 9,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於DNS 服務的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DNS 名稱有分階層"
+      },
+      {
+        "key": "B",
+        "text": "常見的高層網域名稱有.com、.edu、.net"
+      },
+      {
+        "key": "C",
+        "text": "DNS 利用網域名稱代替IP 住址方便記憶"
+      },
+      {
+        "key": "D",
+        "text": "一個IP 只能有一個DNS 名稱"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 27
+  },
+  {
+    "id": "net_mgmt_3_149",
+    "globalIndex": 149,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 10,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "無線主機（STA）需要使用網路時，會向存取點（AP）發出下列哪一種訊息？",
+    "options": [
+      {
+        "key": "A",
+        "text": "RTS"
+      },
+      {
+        "key": "B",
+        "text": "CTS"
+      },
+      {
+        "key": "C",
+        "text": "ACK"
+      },
+      {
+        "key": "D",
+        "text": "REQ"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 27
+  },
+  {
+    "id": "net_mgmt_3_150",
+    "globalIndex": 150,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 11,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於無線路由器的賓客模式（GuestMode），下列敘述哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "不是每一台無線路由器都有支援賓客模式"
+      },
+      {
+        "key": "B",
+        "text": "賓客模式一般採用開放式連線不須密碼驗證"
+      },
+      {
+        "key": "C",
+        "text": "賓客模式允許連線主機和內部區域網路相連"
+      },
+      {
+        "key": "D",
+        "text": "賓客模式允許連線主機和外部網際網路相連"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 27
+  },
+  {
+    "id": "net_mgmt_3_151",
+    "globalIndex": 151,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 12,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於註冊連接埠（RegisteredPort）的敘述，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "號碼範圍介於1024~49151"
+      },
+      {
+        "key": "B",
+        "text": "號碼範圍介於1~1023"
+      },
+      {
+        "key": "C",
+        "text": "可當成來源埠使用"
+      },
+      {
+        "key": "D",
+        "text": "使用在一般常見的Service 功能，如HTTP、FTP"
+      }
+    ],
+    "answer": "AC",
+    "images": [],
+    "page": 27
+  },
+  {
+    "id": "net_mgmt_3_152",
+    "globalIndex": 152,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 13,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於整合型無線路由器的特徵，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "可同時提供有線及無線裝置連網"
+      },
+      {
+        "key": "B",
+        "text": "有線及無線裝置一般分處兩個不同的網段"
+      },
+      {
+        "key": "C",
+        "text": "可提供DHCP 功能自動分發IP 等上網參數"
+      },
+      {
+        "key": "D",
+        "text": "一般允許內部網路對外連線，但不允許外部網路對內連線"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 28
+  },
+  {
+    "id": "net_mgmt_3_153",
+    "globalIndex": 153,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 14,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "家裡電腦欲連上ISP，下列哪一項是最基本的設備？",
+    "options": [
+      {
+        "key": "A",
+        "text": "數據機"
+      },
+      {
+        "key": "B",
+        "text": "路由器"
+      },
+      {
+        "key": "C",
+        "text": "交換器"
+      },
+      {
+        "key": "D",
+        "text": "集線器"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 28
+  },
+  {
+    "id": "net_mgmt_3_154",
+    "globalIndex": 154,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 15,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "提供辨識不同無線路由器的參數設定，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網路模式"
+      },
+      {
+        "key": "B",
+        "text": "網路名稱（SSID）"
+      },
+      {
+        "key": "C",
+        "text": "標準頻道"
+      },
+      {
+        "key": "D",
+        "text": "SSID 廣播"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 28
+  },
+  {
+    "id": "net_mgmt_3_155",
+    "globalIndex": 155,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 16,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "現在TELNET 逐漸由SSH 取代的原因，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "TELNET 只能傳輸文字，SSH 可以傳輸圖形"
+      },
+      {
+        "key": "B",
+        "text": "TELNET 採用明文傳輸，SSH 採用密文傳輸"
+      },
+      {
+        "key": "C",
+        "text": "SSH 的帳密驗證能力強於TELNET"
+      },
+      {
+        "key": "D",
+        "text": "SSH 的傳輸速度優於TELNET"
+      }
+    ],
+    "answer": "BC",
+    "images": [],
+    "page": 28
+  },
+  {
+    "id": "net_mgmt_3_156",
+    "globalIndex": 156,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 17,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "到線上購物網站，會用到下列哪些網際網路服務？",
+    "options": [
+      {
+        "key": "A",
+        "text": "SSH"
+      },
+      {
+        "key": "B",
+        "text": "HTTP"
+      },
+      {
+        "key": "C",
+        "text": "FTP"
+      },
+      {
+        "key": "D",
+        "text": "DNS"
+      }
+    ],
+    "answer": "BD",
+    "images": [],
+    "page": 28
+  },
+  {
+    "id": "net_mgmt_3_157",
+    "globalIndex": 157,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 18,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "用於擷取伺服器電子郵件到客戶端主機的協定，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "SMTP"
+      },
+      {
+        "key": "B",
+        "text": "IMAP"
+      },
+      {
+        "key": "C",
+        "text": "HTML"
+      },
+      {
+        "key": "D",
+        "text": "POP"
+      }
+    ],
+    "answer": "BD",
+    "images": [],
+    "page": 28
+  },
+  {
+    "id": "net_mgmt_3_158",
+    "globalIndex": 158,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 19,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於行動裝置預先設定好的上網方式，下列敘述哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "如果裝置有開啟Wi-Fi，則自動優先使用Wi-Fi 網路"
+      },
+      {
+        "key": "B",
+        "text": "如果沒有Wi-Fi 網路，但有設定方案則自動使用行動數據"
+      },
+      {
+        "key": "C",
+        "text": "行動數據從4G 自動轉換到3G 的過程原有連線會中斷"
+      },
+      {
+        "key": "D",
+        "text": "行動數據有頻寬限制及收費關係只在找不到Wi-Fi 時才使用"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 29
+  },
+  {
+    "id": "net_mgmt_3_159",
+    "globalIndex": 159,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 20,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要讓用戶不記IP，只需要填寫www.tqc.org.tw 即可連上電腦技能基金會網站，下列哪一種協定正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARP"
+      },
+      {
+        "key": "B",
+        "text": "DNS"
+      },
+      {
+        "key": "C",
+        "text": "HTTP"
+      },
+      {
+        "key": "D",
+        "text": "HTML"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 29
+  },
+  {
+    "id": "net_mgmt_3_160",
+    "globalIndex": 160,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 21,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於網際網路骨幹的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "猶如資訊高速公路提供快速資料傳輸"
+      },
+      {
+        "key": "B",
+        "text": "以平層（Flat）架構連結世界各服務供應商的網路"
+      },
+      {
+        "key": "C",
+        "text": "主要傳輸媒介採用光纖纜線"
+      },
+      {
+        "key": "D",
+        "text": "連結各城市或大陸的光纖纜線常走地底或海底"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 29
+  },
+  {
+    "id": "net_mgmt_3_161",
+    "globalIndex": 161,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 22,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "某無線路由器的網路模式只選用802.11n 的主因，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "只使用一種無線標準傳輸速度最快"
+      },
+      {
+        "key": "B",
+        "text": "不讓使用其他無線標準的裝置連上無線網路"
+      },
+      {
+        "key": "C",
+        "text": "可讓最多種裝置連上無線網路"
+      },
+      {
+        "key": "D",
+        "text": "有利於讓較舊的裝置連上無線網路"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 29
+  },
+  {
+    "id": "net_mgmt_3_162",
+    "globalIndex": 162,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 23,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於無線網路（WLAN）的CSMA/CA 技術和乙太網路（Ethernet）的CSMA/CD技術，下列敘述哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "兩種技術皆適用於媒介共享，傳輸容易產生碰撞的環境"
+      },
+      {
+        "key": "B",
+        "text": "無線網路利用預約頻道機制避免碰撞"
+      },
+      {
+        "key": "C",
+        "text": "乙太網路利用遇到碰撞停止傳輸一段時間的偵測機制減少碰撞"
+      },
+      {
+        "key": "D",
+        "text": "無線網路和乙太網路皆有清楚定義的傳輸邊界範圍"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 29
+  },
+  {
+    "id": "net_mgmt_3_163",
+    "globalIndex": 163,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 24,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "安全的HTTP 連線採用的公認連接埠號碼，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "25"
+      },
+      {
+        "key": "B",
+        "text": "80"
+      },
+      {
+        "key": "C",
+        "text": "110"
+      },
+      {
+        "key": "D",
+        "text": "443"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 29
+  },
+  {
+    "id": "net_mgmt_3_164",
+    "globalIndex": 164,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 25,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "為了讓更多的新舊設備可以一起上網，無線路由器的網路模式宜選用下列哪一種模式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "802.11b"
+      },
+      {
+        "key": "B",
+        "text": "802.11g"
+      },
+      {
+        "key": "C",
+        "text": "802.11n"
+      },
+      {
+        "key": "D",
+        "text": "混用模式"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 30
+  },
+  {
+    "id": "net_mgmt_3_165",
+    "globalIndex": 165,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 26,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於傳輸層公認連接埠（well-knownport）的號碼範圍，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "0~1023"
+      },
+      {
+        "key": "B",
+        "text": "1~1024"
+      },
+      {
+        "key": "C",
+        "text": "1~1023"
+      },
+      {
+        "key": "D",
+        "text": "0~1024"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 30
+  },
+  {
+    "id": "net_mgmt_3_166",
+    "globalIndex": 166,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 27,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請求網頁會用到的應用層協定，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "HTTP"
+      },
+      {
+        "key": "B",
+        "text": "HTML"
+      },
+      {
+        "key": "C",
+        "text": "TCP"
+      },
+      {
+        "key": "D",
+        "text": "IP"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 30
+  },
+  {
+    "id": "net_mgmt_3_167",
+    "globalIndex": 167,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 28,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於POP 及IMAP 兩項服務的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "兩者皆用於擷取伺服器電子郵件到客戶端主機"
+      },
+      {
+        "key": "B",
+        "text": "POP 預設伺服器郵件遭下載後，原郵件就不再保留"
+      },
+      {
+        "key": "C",
+        "text": "IMAP 一直保留伺服器郵件，除非用戶想刪除"
+      },
+      {
+        "key": "D",
+        "text": "同一台伺服器不能同時提供POP 及IMAP 兩種服務"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 30
+  },
+  {
+    "id": "net_mgmt_3_168",
+    "globalIndex": 168,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 29,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於私有連接埠（PrivatePort）的敘述，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "號碼範圍介於1024~65535"
+      },
+      {
+        "key": "B",
+        "text": "號碼範圍介於49152~65535"
+      },
+      {
+        "key": "C",
+        "text": "常當成來源埠使用"
+      },
+      {
+        "key": "D",
+        "text": "常當成目的地埠使用"
+      }
+    ],
+    "answer": "BC",
+    "images": [],
+    "page": 30
+  },
+  {
+    "id": "net_mgmt_3_169",
+    "globalIndex": 169,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 30,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "想租用有專人維護的網站空間放自己公司的網頁，可使用下列ISP 的哪一項服務？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網頁架站（WebHosting）"
+      },
+      {
+        "key": "B",
+        "text": "FTP 架站（FTPHosting）"
+      },
+      {
+        "key": "C",
+        "text": "設備託管（EquipmentColocation）"
+      },
+      {
+        "key": "D",
+        "text": "應用及媒體架站（ApplicationsandMediaHosting）"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 30
+  },
+  {
+    "id": "net_mgmt_3_170",
+    "globalIndex": 170,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 31,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "想將公司主機放在ISP 機房充分利用其頻寬，可使用下列ISP 的哪一項服務？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網頁架站（WebHosting）"
+      },
+      {
+        "key": "B",
+        "text": "FTP 架站（FTPHosting）"
+      },
+      {
+        "key": "C",
+        "text": "設備託管（EquipmentColocation）"
+      },
+      {
+        "key": "D",
+        "text": "應用及媒體架站（ApplicationsandMediaHosting）"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 30
+  },
+  {
+    "id": "net_mgmt_3_171",
+    "globalIndex": 171,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 32,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一種ISP 沒有獨立自己埋線或架基地台？",
+    "options": [
+      {
+        "key": "A",
+        "text": "本地有線電視供應商"
+      },
+      {
+        "key": "B",
+        "text": "有線電話服務供應商"
+      },
+      {
+        "key": "C",
+        "text": "智慧手機的蜂巢網路服務供應商"
+      },
+      {
+        "key": "D",
+        "text": "租用別家公司實體網路頻寬的獨立供應商"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 31
+  },
+  {
+    "id": "net_mgmt_3_172",
+    "globalIndex": 172,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 33,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於TCP 協定的敘述，下列哪些錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用回覆封包確認傳達"
+      },
+      {
+        "key": "B",
+        "text": "不再重送丟失的封包"
+      },
+      {
+        "key": "C",
+        "text": "適用於網頁內容之傳輸"
+      },
+      {
+        "key": "D",
+        "text": "適用於語音串流之傳輸"
+      }
+    ],
+    "answer": "BD",
+    "images": [],
+    "page": 31
+  },
+  {
+    "id": "net_mgmt_3_173",
+    "globalIndex": 173,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 34,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "當管理者想登入遠方主機進行命令列操控，如同登入本地主機一般時，會採用下列哪一項服務？",
+    "options": [
+      {
+        "key": "A",
+        "text": "SNMP"
+      },
+      {
+        "key": "B",
+        "text": "HTML"
+      },
+      {
+        "key": "C",
+        "text": "SSH"
+      },
+      {
+        "key": "D",
+        "text": "SMTP"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 31
+  },
+  {
+    "id": "net_mgmt_3_174",
+    "globalIndex": 174,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 35,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "存取點（AP）同意無線主機（STA）使用網路時，會回覆下列哪一種訊息？",
+    "options": [
+      {
+        "key": "A",
+        "text": "RTS"
+      },
+      {
+        "key": "B",
+        "text": "CTS"
+      },
+      {
+        "key": "C",
+        "text": "ACK"
+      },
+      {
+        "key": "D",
+        "text": "READY"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 31
+  },
+  {
+    "id": "net_mgmt_3_175",
+    "globalIndex": 175,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 36,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "支援虛擬終端機連線並允許使用遠方主機命令列介面的協定，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "HTTP"
+      },
+      {
+        "key": "B",
+        "text": "RDP"
+      },
+      {
+        "key": "C",
+        "text": "SSH"
+      },
+      {
+        "key": "D",
+        "text": "TELNET"
+      }
+    ],
+    "answer": "CD",
+    "images": [],
+    "page": 31
+  },
+  {
+    "id": "net_mgmt_3_176",
+    "globalIndex": 176,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 37,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "網際網路常見的網路層協定，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "TCP"
+      },
+      {
+        "key": "B",
+        "text": "UDP"
+      },
+      {
+        "key": "C",
+        "text": "IP"
+      },
+      {
+        "key": "D",
+        "text": "HTTP"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 31
+  },
+  {
+    "id": "net_mgmt_3_177",
+    "globalIndex": 177,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 38,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在公共圖書館最省錢又方便的手機上網方式，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Wi-Fi"
+      },
+      {
+        "key": "B",
+        "text": "藍牙"
+      },
+      {
+        "key": "C",
+        "text": "行動數據"
+      },
+      {
+        "key": "D",
+        "text": "連接網路插座"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 32
+  },
+  {
+    "id": "net_mgmt_3_178",
+    "globalIndex": 178,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 39,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "郵件主機和郵件主機之間傳遞信件時使用的協定，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "POP"
+      },
+      {
+        "key": "B",
+        "text": "HTTP"
+      },
+      {
+        "key": "C",
+        "text": "SMTP"
+      },
+      {
+        "key": "D",
+        "text": "IMAP"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 32
+  },
+  {
+    "id": "net_mgmt_3_179",
+    "globalIndex": 179,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 40,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "無線網路（WLAN）使用的媒介存取技術下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "CSMA/CA"
+      },
+      {
+        "key": "B",
+        "text": "CSMA/CB"
+      },
+      {
+        "key": "C",
+        "text": "CSMA/CD"
+      },
+      {
+        "key": "D",
+        "text": "CSMA/CE"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 32
+  },
+  {
+    "id": "net_mgmt_3_180",
+    "globalIndex": 180,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 41,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項是DNS 服務的公認連接埠號？",
+    "options": [
+      {
+        "key": "A",
+        "text": "21"
+      },
+      {
+        "key": "B",
+        "text": "22"
+      },
+      {
+        "key": "C",
+        "text": "53"
+      },
+      {
+        "key": "D",
+        "text": "110"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 32
+  },
+  {
+    "id": "net_mgmt_3_181",
+    "globalIndex": 181,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 42,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "家中主機上網建議透過整合型無線路由器的理由，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "主機取得的是私有IP"
+      },
+      {
+        "key": "B",
+        "text": "主機不會受到外部攻擊"
+      },
+      {
+        "key": "C",
+        "text": "家中伺服器可由內部有線和無線主機一起存取"
+      },
+      {
+        "key": "D",
+        "text": "家中伺服器將因無法提供外部網路使用而獲得保護"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 32
+  },
+  {
+    "id": "net_mgmt_3_182",
+    "globalIndex": 182,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 43,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "DNS 查詢主機IP 的過程採用UDP 協定的主因，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "查詢過程封包丟失也沒關係"
+      },
+      {
+        "key": "B",
+        "text": "查詢過程封包可走不同路徑"
+      },
+      {
+        "key": "C",
+        "text": "查詢內容用一個封包就裝得下"
+      },
+      {
+        "key": "D",
+        "text": "查詢內容不需講究可靠傳輸"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 33
+  },
+  {
+    "id": "net_mgmt_3_183",
+    "globalIndex": 183,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 44,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "電子郵件寄送採用SMTP 協定，其公認的TCP 連接埠下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "22"
+      },
+      {
+        "key": "B",
+        "text": "25"
+      },
+      {
+        "key": "C",
+        "text": "110"
+      },
+      {
+        "key": "D",
+        "text": "143"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 33
+  },
+  {
+    "id": "net_mgmt_3_184",
+    "globalIndex": 184,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 45,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於無線路由器MAC 過濾功能的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "提升無線網路安全又具備容易快速設定之彈性，方便所有人上網"
+      },
+      {
+        "key": "B",
+        "text": "只有設定在MAC 白名單中的無線主機才能順利連線"
+      },
+      {
+        "key": "C",
+        "text": "有新主機想連線，必須由管理者手動加入MAC 白名單中"
+      },
+      {
+        "key": "D",
+        "text": "大部分的無線路由器都有支援MAC 過濾功能"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 33
+  },
+  {
+    "id": "net_mgmt_3_185",
+    "globalIndex": 185,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 46,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "瀏覽器請求網頁的過程，會用到下列哪些協定？",
+    "options": [
+      {
+        "key": "A",
+        "text": "HTTP"
+      },
+      {
+        "key": "B",
+        "text": "TCP"
+      },
+      {
+        "key": "C",
+        "text": "UDP"
+      },
+      {
+        "key": "D",
+        "text": "IP"
+      }
+    ],
+    "answer": "ABD",
+    "images": [],
+    "page": 33
+  },
+  {
+    "id": "net_mgmt_3_186",
+    "globalIndex": 186,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 47,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於無線裝置採用藍牙連線的優點，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "擺脫纜線之糾纏"
+      },
+      {
+        "key": "B",
+        "text": "距離越近，傳輸速率越快"
+      },
+      {
+        "key": "C",
+        "text": "省電功能可延長電池壽命"
+      },
+      {
+        "key": "D",
+        "text": "可直接對連不需基地台之建置"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 33
+  },
+  {
+    "id": "net_mgmt_3_187",
+    "globalIndex": 187,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 48,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "從家裡電腦連上網際網路過程，若寫下訊號沿途經過的設備路徑，則下列哪些不安全？",
+    "options": [
+      {
+        "key": "A",
+        "text": "交換器、路由器、數據機"
+      },
+      {
+        "key": "B",
+        "text": "路由器、數據機"
+      },
+      {
+        "key": "C",
+        "text": "交換器、數據機"
+      },
+      {
+        "key": "D",
+        "text": "數據機"
+      }
+    ],
+    "answer": "CD",
+    "images": [],
+    "page": 33
+  },
+  {
+    "id": "net_mgmt_3_188",
+    "globalIndex": 188,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 49,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項不是虛擬終端機（VTY）連線的好處？",
+    "options": [
+      {
+        "key": "A",
+        "text": "對遠方主機下命令列指令就像在本地主機一般"
+      },
+      {
+        "key": "B",
+        "text": "若取得授權可以啟動或關閉遠方服務"
+      },
+      {
+        "key": "C",
+        "text": "若取得授權可以修改遠方主機組態，甚至關閉遠方主機"
+      },
+      {
+        "key": "D",
+        "text": "除了使用文字模式也可使用圖形模式存取遠方主機"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 34
+  },
+  {
+    "id": "net_mgmt_3_189",
+    "globalIndex": 189,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 50,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於HTTP 及HTML 的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "瀏覽網頁同時會用到HTTP 及HTML"
+      },
+      {
+        "key": "B",
+        "text": "HTTP 為傳輸層協定，負責網頁如何傳送"
+      },
+      {
+        "key": "C",
+        "text": "HTML 為網頁內容標準，負責網頁如何呈現"
+      },
+      {
+        "key": "D",
+        "text": "HTTP 以明文傳送，必須使用HTTPS 才會以密文傳送"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 34
+  },
+  {
+    "id": "net_mgmt_3_190",
+    "globalIndex": 190,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 51,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "無線路由器連接區域網路主機的接孔，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "標記INTERNET 的RJ-45 接孔"
+      },
+      {
+        "key": "B",
+        "text": "標記LAN 的RJ-45 接孔"
+      },
+      {
+        "key": "C",
+        "text": "標記DSL 的RJ-11 接孔"
+      },
+      {
+        "key": "D",
+        "text": "標記CABLE 的BNC 接孔"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 34
+  },
+  {
+    "id": "net_mgmt_3_191",
+    "globalIndex": 191,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 52,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於網路電話的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用VoIP 技術將聲音轉成數位資料放在網路傳送"
+      },
+      {
+        "key": "B",
+        "text": "網路電話和即時訊息服務一樣皆採用同儕對同儕技術"
+      },
+      {
+        "key": "C",
+        "text": "網路電話撥到普通電話須要經由閘道器連到公共交換電話網（PSTN）"
+      },
+      {
+        "key": "D",
+        "text": "所有網路電話軟體皆使用同一套協定及目的地埠號互通"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 34
+  },
+  {
+    "id": "net_mgmt_3_192",
+    "globalIndex": 192,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 53,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要向網站請求網頁內容，下列哪一項協定正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHCP"
+      },
+      {
+        "key": "B",
+        "text": "HTTP"
+      },
+      {
+        "key": "C",
+        "text": "VoIP"
+      },
+      {
+        "key": "D",
+        "text": "SMTP"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 34
+  },
+  {
+    "id": "net_mgmt_3_193",
+    "globalIndex": 193,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 54,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於CSMA/CA 技術的資料傳輸過程，下列敘述哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "無線主機（STA）發出RTS 訊息給存取點（AP），請其轉發訊息通知所有主機頻道淨空以便傳送資料"
+      },
+      {
+        "key": "B",
+        "text": "存取點確認頻道淨空後發出CTS 訊息給所有主機同意傳送資料"
+      },
+      {
+        "key": "C",
+        "text": "請求主機收到CTS 訊息後開始傳送資料"
+      },
+      {
+        "key": "D",
+        "text": "請求主機傳完資料後發出ACK 訊息給存取點，請其轉發訊息通知所有主機頻道已釋放"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 34
+  },
+  {
+    "id": "net_mgmt_3_194",
+    "globalIndex": 194,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 55,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於ISP 的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ISP 讓家用網路連上網際網路"
+      },
+      {
+        "key": "B",
+        "text": "許多ISP 還提供電子郵件帳號等附加服務給契約用戶"
+      },
+      {
+        "key": "C",
+        "text": "每家ISP 須連向其他ISP 形成一個連結網路供各地用戶互連"
+      },
+      {
+        "key": "D",
+        "text": "ISP 之間採平層（Flat）架構互連，以確保來源到目的地儘量走最短路徑"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 35
+  },
+  {
+    "id": "net_mgmt_3_195",
+    "globalIndex": 195,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 56,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些是FTP 伺服器使用公認的連接埠號碼？",
+    "options": [
+      {
+        "key": "A",
+        "text": "20"
+      },
+      {
+        "key": "B",
+        "text": "21"
+      },
+      {
+        "key": "C",
+        "text": "23"
+      },
+      {
+        "key": "D",
+        "text": "25"
+      }
+    ],
+    "answer": "AB",
+    "images": [],
+    "page": 35
+  },
+  {
+    "id": "net_mgmt_3_196",
+    "globalIndex": 196,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 57,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "無線主機（STA）結束資料傳送後，會送出下列哪一種訊息表示釋放頻道？",
+    "options": [
+      {
+        "key": "A",
+        "text": "RTS"
+      },
+      {
+        "key": "B",
+        "text": "CTS"
+      },
+      {
+        "key": "C",
+        "text": "ACK"
+      },
+      {
+        "key": "D",
+        "text": "FREE"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 35
+  },
+  {
+    "id": "net_mgmt_3_197",
+    "globalIndex": 197,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 58,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "除了HTTP 之外，常用的檔案傳輸協定還有下列哪一項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "TCP"
+      },
+      {
+        "key": "B",
+        "text": "FTP"
+      },
+      {
+        "key": "C",
+        "text": "DNS"
+      },
+      {
+        "key": "D",
+        "text": "SSH"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 35
+  },
+  {
+    "id": "net_mgmt_3_198",
+    "globalIndex": 198,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 59,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於DNS 伺服器如何答覆一般IP 詢問的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "伺服器內部有網域名稱及其IP 的對照表供查詢之用"
+      },
+      {
+        "key": "B",
+        "text": "伺服器若內建對照表查詢不到可代向網域內其他伺服器查詢"
+      },
+      {
+        "key": "C",
+        "text": "伺服器使用TCP 傳輸層的53 號連接埠接受請求"
+      },
+      {
+        "key": "D",
+        "text": "伺服器使用UDP 傳輸層的53 號連接埠接受請求"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 35
+  },
+  {
+    "id": "net_mgmt_3_199",
+    "globalIndex": 199,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 60,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於FTP 的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "FTP 伺服器利用連接埠21 號進行檔案管理及傳輸"
+      },
+      {
+        "key": "B",
+        "text": "FTP 伺服器允許檔案的上傳、下載、刪除、更名操作"
+      },
+      {
+        "key": "C",
+        "text": "FTP 客戶端功能常內建於作業系統及瀏覽器"
+      },
+      {
+        "key": "D",
+        "text": "獨立FTP 客戶端軟體常用圖形界面方便檔案拖拉操作"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 35
+  },
+  {
+    "id": "net_mgmt_3_200",
+    "globalIndex": 200,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 61,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項協定的伺服器，可以分發IP 住址、遮罩、預設閘道及其他上網參數給客戶端電腦？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DHCP"
+      },
+      {
+        "key": "B",
+        "text": "POP"
+      },
+      {
+        "key": "C",
+        "text": "FTP"
+      },
+      {
+        "key": "D",
+        "text": "SMTP"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 36
+  },
+  {
+    "id": "net_mgmt_3_201",
+    "globalIndex": 201,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 62,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "如果數據機或路由器提供的有線埠數不夠，則利用下列哪些設備能簡單增加有線埠數？",
+    "options": [
+      {
+        "key": "A",
+        "text": "IP 分享器"
+      },
+      {
+        "key": "B",
+        "text": "路由器"
+      },
+      {
+        "key": "C",
+        "text": "交換器"
+      },
+      {
+        "key": "D",
+        "text": "集線器"
+      }
+    ],
+    "answer": "CD",
+    "images": [],
+    "page": 36
+  },
+  {
+    "id": "net_mgmt_3_202",
+    "globalIndex": 202,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 63,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於藍牙配對的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "任何時間最多八部裝置可以連線在一起"
+      },
+      {
+        "key": "B",
+        "text": "裝置只要一開啟藍牙功能，就可讓其他裝置找到"
+      },
+      {
+        "key": "C",
+        "text": "掃瞄周邊藍牙裝置過程，可詢問其名稱及提供之服務等訊息"
+      },
+      {
+        "key": "D",
+        "text": "第一次點選新藍牙裝置時，需要輸入個人識別碼（PIN）才能連線成功"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 36
+  },
+  {
+    "id": "net_mgmt_3_203",
+    "globalIndex": 203,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 64,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於FTP 連線過程，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "FTP 客戶端和伺服端之間利用控制連線傳送檔案操作指令"
+      },
+      {
+        "key": "B",
+        "text": "FTP 客戶端和伺服端之間利用資料連線傳送檔案內容"
+      },
+      {
+        "key": "C",
+        "text": "控制連線用到伺服主機的21 號埠"
+      },
+      {
+        "key": "D",
+        "text": "資料連線用到伺服主機的22 號埠"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 36
+  },
+  {
+    "id": "net_mgmt_3_204",
+    "globalIndex": 204,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 65,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "藍牙適用下列哪些場合？",
+    "options": [
+      {
+        "key": "A",
+        "text": "車用喇叭麥克風可供撥打或接收電話"
+      },
+      {
+        "key": "B",
+        "text": "上網連線之分享"
+      },
+      {
+        "key": "C",
+        "text": "無線鍵盤、滑鼠"
+      },
+      {
+        "key": "D",
+        "text": "導遊廣播給全團遊客之講解器"
+      }
+    ],
+    "answer": "ABC",
+    "images": [],
+    "page": 36
+  },
+  {
+    "id": "net_mgmt_3_205",
+    "globalIndex": 205,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 66,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於Wi-Fi 無線區網標準IEEE802.11 用到的電波頻帶，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "840MHz"
+      },
+      {
+        "key": "B",
+        "text": "930MHz"
+      },
+      {
+        "key": "C",
+        "text": "2.4GHz"
+      },
+      {
+        "key": "D",
+        "text": "5GHz"
+      }
+    ],
+    "answer": "CD",
+    "images": [],
+    "page": 36
+  },
+  {
+    "id": "net_mgmt_3_206",
+    "globalIndex": 206,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 68,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項是TELNET 使用公認的TCP 埠號？",
+    "options": [
+      {
+        "key": "A",
+        "text": "23"
+      },
+      {
+        "key": "B",
+        "text": "22"
+      },
+      {
+        "key": "C",
+        "text": "21"
+      },
+      {
+        "key": "D",
+        "text": "20"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 37
+  },
+  {
+    "id": "net_mgmt_3_207",
+    "globalIndex": 207,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 69,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關閉SSID 廣播的效果，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "節省能源"
+      },
+      {
+        "key": "B",
+        "text": "讓裝置較難找到無線網路"
+      },
+      {
+        "key": "C",
+        "text": "能稍微預防未授權裝置連上無線網路"
+      },
+      {
+        "key": "D",
+        "text": "手動輸入SSID 仍能連上無線網路"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 37
+  },
+  {
+    "id": "net_mgmt_3_208",
+    "globalIndex": 208,
+    "examId": "net_mgmt",
+    "section": 3,
+    "sectionName": "第三部分：網路設備、無線網路與應用服務",
+    "number": 70,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "家裡電腦欲連上ISP，下列哪一項是安全必須的設備？",
+    "options": [
+      {
+        "key": "A",
+        "text": "數據機"
+      },
+      {
+        "key": "B",
+        "text": "路由器"
+      },
+      {
+        "key": "C",
+        "text": "交換器"
+      },
+      {
+        "key": "D",
+        "text": "集線器"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 37
+  },
+  {
+    "id": "net_mgmt_4_209",
+    "globalIndex": 209,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 1,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "使用加密演算法對某資料進行加密，是要確保該資料可以滿足下列哪一項安全之需求？",
+    "options": [
+      {
+        "key": "A",
+        "text": "鑑別性（Authenticity）"
+      },
+      {
+        "key": "B",
+        "text": "完整性（Integrity）"
+      },
+      {
+        "key": "C",
+        "text": "機密性（Confidentiality）"
+      },
+      {
+        "key": "D",
+        "text": "不可否認性（Non-Repudiation）"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 38
+  },
+  {
+    "id": "net_mgmt_4_210",
+    "globalIndex": 210,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 2,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "網站資料庫系統遭受資料隱碼入侵（SQLinjection）攻擊，下列哪一項是被攻擊的主要原因？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網站管理者採取短於8 字元長度的通行密碼"
+      },
+      {
+        "key": "B",
+        "text": "網站管理者並未定期更換通行密碼"
+      },
+      {
+        "key": "C",
+        "text": "網站設計者未對使用者輸入之資料進行完整查驗"
+      },
+      {
+        "key": "D",
+        "text": "網站設計者未對輸出給使用者的資料進行資料安全性查驗"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 38
+  },
+  {
+    "id": "net_mgmt_4_211",
+    "globalIndex": 211,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 3,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "萬一電腦被植入間諜軟體，下列處理方式哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "只要電腦裡沒有重要資料就沒關係"
+      },
+      {
+        "key": "B",
+        "text": "使用移除工具將間諜軟體移除"
+      },
+      {
+        "key": "C",
+        "text": "修補作業系統"
+      },
+      {
+        "key": "D",
+        "text": "做資料備份"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 38
+  },
+  {
+    "id": "net_mgmt_4_212",
+    "globalIndex": 212,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 4,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於資訊中心的安全防護措施，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "重要檔案每天備份三份以上，並分別存放"
+      },
+      {
+        "key": "B",
+        "text": "裝設穩壓電源供應器及不斷電系統"
+      },
+      {
+        "key": "C",
+        "text": "設置煙霧及溫度感測器等設備，以防止災害發生"
+      },
+      {
+        "key": "D",
+        "text": "不同部門，資料也可以相互交流，以便支援合作，順利完成工作"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 38
+  },
+  {
+    "id": "net_mgmt_4_213",
+    "globalIndex": 213,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 5,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "為了保護資料私密性，目前大部分都不採取單一DES，最主要的原因下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "密鑰長度太短容易受暴力攻擊"
+      },
+      {
+        "key": "B",
+        "text": "受專利保護應用成本相對偏高"
+      },
+      {
+        "key": "C",
+        "text": "核心技術不夠公開透明有疑慮"
+      },
+      {
+        "key": "D",
+        "text": "核心功能已被破解而不安全"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 38
+  },
+  {
+    "id": "net_mgmt_4_214",
+    "globalIndex": 214,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 6,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項並不是預防電腦感染病毒的方法？",
+    "options": [
+      {
+        "key": "A",
+        "text": "對所有可疑檔案加密"
+      },
+      {
+        "key": "B",
+        "text": "不開啟來路不明的檔案"
+      },
+      {
+        "key": "C",
+        "text": "設定較高的瀏覽器安全等級"
+      },
+      {
+        "key": "D",
+        "text": "安裝防毒軟體，並定時或自動更新病毒碼"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 38
+  },
+  {
+    "id": "net_mgmt_4_215",
+    "globalIndex": 215,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 7,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要隱藏內部網路伺服器的IP 位址（IPAddress）及連接埠（Port），應採用下列哪一種類型的防火牆技術？",
+    "options": [
+      {
+        "key": "A",
+        "text": "屏蔽路由器（ScreeningRouter）"
+      },
+      {
+        "key": "B",
+        "text": "動態封包過濾器（DynamicPacketFilter）"
+      },
+      {
+        "key": "C",
+        "text": "網路位址轉譯（NetworkAddressTranslation）"
+      },
+      {
+        "key": "D",
+        "text": "應用層閘道（ApplicationLevelGateway）"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 39
+  },
+  {
+    "id": "net_mgmt_4_216",
+    "globalIndex": 216,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 8,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "企業組織欲符合ISO27001 資訊安全管理系統標準的稽核要求，必須建立完整的四階文件。企業組織內相關資訊安全的管理程序文件是屬於第幾階文件？",
+    "options": [
+      {
+        "key": "A",
+        "text": "第一階文件"
+      },
+      {
+        "key": "B",
+        "text": "第二階文件"
+      },
+      {
+        "key": "C",
+        "text": "第三階文件"
+      },
+      {
+        "key": "D",
+        "text": "第四階文件"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 39
+  },
+  {
+    "id": "net_mgmt_4_217",
+    "globalIndex": 217,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 9,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "為避免ARPspoofing 攻擊而造成個人電腦之路由器設定錯誤，最簡易的方法就是利用netstat 網路工具來查詢電腦所連接的閘道器是否正確，下列哪一個是正確的指令？",
+    "options": [
+      {
+        "key": "A",
+        "text": "netstat-st"
+      },
+      {
+        "key": "B",
+        "text": "netstat-r"
+      },
+      {
+        "key": "C",
+        "text": "netstat-u"
+      },
+      {
+        "key": "D",
+        "text": "netstat-p"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 39
+  },
+  {
+    "id": "net_mgmt_4_218",
+    "globalIndex": 218,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 10,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於DMZ（DeMilitarizedZone）的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DMZ 泛指內部網路和外部網路之間的緩衝地帶"
+      },
+      {
+        "key": "B",
+        "text": "只要外部使用者可以直接接觸到的系統，原則上應該架設在DMZ 內"
+      },
+      {
+        "key": "C",
+        "text": "對外的服務，如WEB、FTP 等皆須建置在DMZ 內，避免被入侵時內部網路受到嚴重的威脅"
+      },
+      {
+        "key": "D",
+        "text": "放置在DMZ 內的對外服務，若要存取內部網路可以直接進行，沒有安全問題"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 39
+  },
+  {
+    "id": "net_mgmt_4_219",
+    "globalIndex": 219,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 11,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於數位簽章（DigitalSignature）的運作原理與應用特性，下列敘述哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "簽署者使用所持有的私鑰對欲簽署訊息進行簽署"
+      },
+      {
+        "key": "B",
+        "text": "驗證者必須獲得簽署者的公鑰後，才能進行簽章驗證"
+      },
+      {
+        "key": "C",
+        "text": "簽署者可重複使用某一訊息的合法簽章，做為另一不同訊息的合法簽章"
+      },
+      {
+        "key": "D",
+        "text": "簽署者、欲簽署訊息、簽章三者之間存在唯一的繫連關係，可用以達成簽署者對簽署訊息的不可否認性"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 39
+  },
+  {
+    "id": "net_mgmt_4_220",
+    "globalIndex": 220,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 12,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些網路安全工具可以檢測系統的弱點？",
+    "options": [
+      {
+        "key": "A",
+        "text": "nessus"
+      },
+      {
+        "key": "B",
+        "text": "MRTG"
+      },
+      {
+        "key": "C",
+        "text": "SNMP"
+      },
+      {
+        "key": "D",
+        "text": "nmap"
+      }
+    ],
+    "answer": "AD",
+    "images": [],
+    "page": 39
+  },
+  {
+    "id": "net_mgmt_4_221",
+    "globalIndex": 221,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 13,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列那一項不屬於防毒軟體之設計方式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "抽查式的防毒軟體"
+      },
+      {
+        "key": "B",
+        "text": "掃描式的防毒軟體"
+      },
+      {
+        "key": "C",
+        "text": "檢查碼式的防毒軟體"
+      },
+      {
+        "key": "D",
+        "text": "推測病毒行為模式的防毒軟體"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 40
+  },
+  {
+    "id": "net_mgmt_4_222",
+    "globalIndex": 222,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 14,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "經常自某個寄件人處收到一些電子郵件，內容也確實有趣或有用，日漸習慣開啟該類郵件並信賴該郵件的內容，然而有次收到的郵件中有一個連結，點選之後被導向惡意網站，致使電腦被植入病毒或是綁架，這種手法下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "跨站請求偽造（CrossSiteRequestForgery,CSRF）"
+      },
+      {
+        "key": "B",
+        "text": "社交工程（SocialEngineering）"
+      },
+      {
+        "key": "C",
+        "text": "跨站腳本（CrossSiteScripting,XSS）"
+      },
+      {
+        "key": "D",
+        "text": "阻斷服務攻擊（DenyofService,DoS）"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 40
+  },
+  {
+    "id": "net_mgmt_4_223",
+    "globalIndex": 223,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 15,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在通行密碼（Password）的安全威脅中，若攔截使用者的通行密碼，重新輸入到主機系統，以通過系統驗證，這種攻擊法下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "行騙法（Spoofing）"
+      },
+      {
+        "key": "B",
+        "text": "字典攻擊法（DictionaryAttack）"
+      },
+      {
+        "key": "C",
+        "text": "猜測攻擊法（GuessingAttack）"
+      },
+      {
+        "key": "D",
+        "text": "重送攻擊法（ReplayingAttack）"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 40
+  },
+  {
+    "id": "net_mgmt_4_224",
+    "globalIndex": 224,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 16,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "駭客通常是指擅長某領域程式語言的程式專家，其中一類駭客是以改善為目標，破解某個程式並加以改善、增強該程式的功能或修補該程式的漏洞，這屬於下列哪一類的駭客？",
+    "options": [
+      {
+        "key": "A",
+        "text": "灰帽駭客"
+      },
+      {
+        "key": "B",
+        "text": "白帽駭客"
+      },
+      {
+        "key": "C",
+        "text": "藍帽駭客"
+      },
+      {
+        "key": "D",
+        "text": "黑帽駭客"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 40
+  },
+  {
+    "id": "net_mgmt_4_225",
+    "globalIndex": 225,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 17,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "如附圖所示，下列敘述哪些是此DMZ（DeMilitarizedZone）架構的優點？",
+    "options": [
+      {
+        "key": "A",
+        "text": "建置費用極高"
+      },
+      {
+        "key": "B",
+        "text": "DMZ 和內部網路不會佔用彼此頻寬"
+      },
+      {
+        "key": "C",
+        "text": "內部網路、DMZ 及Internet 區隔容易"
+      },
+      {
+        "key": "D",
+        "text": "DMZ 與LAN 內之電腦可以不受限制互相存取"
+      }
+    ],
+    "answer": "BC",
+    "images": [],
+    "page": 41
+  },
+  {
+    "id": "net_mgmt_4_226",
+    "globalIndex": 226,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 18,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "為了防止天然災害對儲存資料所造成的毀損或遺失，單位應採取下列哪一項安全措施？",
+    "options": [
+      {
+        "key": "A",
+        "text": "人力備援"
+      },
+      {
+        "key": "B",
+        "text": "資料加密"
+      },
+      {
+        "key": "C",
+        "text": "存取控制"
+      },
+      {
+        "key": "D",
+        "text": "資料備份"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 41
+  },
+  {
+    "id": "net_mgmt_4_227",
+    "globalIndex": 227,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 19,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一個軟體不能偵測出病毒之存在？",
+    "options": [
+      {
+        "key": "A",
+        "text": "MEM.EXE"
+      },
+      {
+        "key": "B",
+        "text": "CHKDSK.EXE"
+      },
+      {
+        "key": "C",
+        "text": "DEBUG.COM"
+      },
+      {
+        "key": "D",
+        "text": "SCAN.COM"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 41
+  },
+  {
+    "id": "net_mgmt_4_228",
+    "globalIndex": 228,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 20,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "電腦如果出現下列哪一種現象時，可能是被植入間諜軟體？",
+    "options": [
+      {
+        "key": "A",
+        "text": "經常突然跳出來路不明的視窗"
+      },
+      {
+        "key": "B",
+        "text": "鍵盤或滑鼠無法操作"
+      },
+      {
+        "key": "C",
+        "text": "連結不到某些網站"
+      },
+      {
+        "key": "D",
+        "text": "無法連上無線網路"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 41
+  },
+  {
+    "id": "net_mgmt_4_229",
+    "globalIndex": 229,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 21,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "傳統的防火牆可達成下列那一項作業？",
+    "options": [
+      {
+        "key": "A",
+        "text": "防止病毒/蠕蟲入侵"
+      },
+      {
+        "key": "B",
+        "text": "驗證資料的完整性"
+      },
+      {
+        "key": "C",
+        "text": "封包過濾"
+      },
+      {
+        "key": "D",
+        "text": "阻擋後門程式"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 41
+  },
+  {
+    "id": "net_mgmt_4_230",
+    "globalIndex": 230,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 22,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於防火牆的限制，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "無法保護bypass 的攻擊"
+      },
+      {
+        "key": "B",
+        "text": "可以防止內部攻擊"
+      },
+      {
+        "key": "C",
+        "text": "防火牆管不到不經過他的連線"
+      },
+      {
+        "key": "D",
+        "text": "防火牆無法防範病毒爆發"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 41
+  },
+  {
+    "id": "net_mgmt_4_231",
+    "globalIndex": 231,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 23,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於防毒軟體的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "免費的防毒軟體就是沒有付費的軟體好"
+      },
+      {
+        "key": "B",
+        "text": "付費的防毒軟體不一定比免費的軟體差"
+      },
+      {
+        "key": "C",
+        "text": "免費的防毒軟體不一定比付費的軟體差"
+      },
+      {
+        "key": "D",
+        "text": "付費的防毒軟體不一定比免費的軟體好"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 42
+  },
+  {
+    "id": "net_mgmt_4_232",
+    "globalIndex": 232,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 24,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "數位憑證之應用，與下列哪一個資訊安全技術關聯性最直接？",
+    "options": [
+      {
+        "key": "A",
+        "text": "AES"
+      },
+      {
+        "key": "B",
+        "text": "TripleDES"
+      },
+      {
+        "key": "C",
+        "text": "Blowfish"
+      },
+      {
+        "key": "D",
+        "text": "RSA"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 42
+  },
+  {
+    "id": "net_mgmt_4_233",
+    "globalIndex": 233,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 25,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項不是網路轉址NAT 服務的優點？",
+    "options": [
+      {
+        "key": "A",
+        "text": "由於只使用少數IP 對應後端電腦，因此大幅減少實體IP 的使用量"
+      },
+      {
+        "key": "B",
+        "text": "外部網路IP 可重複在不同環境下使用"
+      },
+      {
+        "key": "C",
+        "text": "只有實體IP 才會被外部存取，因此在內部私有IP 網段內安全度大為提升"
+      },
+      {
+        "key": "D",
+        "text": "內部網路IP 可重複在不同環境下使用"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 42
+  },
+  {
+    "id": "net_mgmt_4_234",
+    "globalIndex": 234,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 26,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "如果一個僱員必須被停職，他的網路存取權限應該在下列哪一個時間點被終止？",
+    "options": [
+      {
+        "key": "A",
+        "text": "停職後一週"
+      },
+      {
+        "key": "B",
+        "text": "停職前一週"
+      },
+      {
+        "key": "C",
+        "text": "通知他停職前"
+      },
+      {
+        "key": "D",
+        "text": "不需關閉"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 42
+  },
+  {
+    "id": "net_mgmt_4_235",
+    "globalIndex": 235,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 27,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "當攻擊者透過網路通訊協定的漏洞，鎖定特定目標主機，大量重複傳送封包（Packets），企圖讓該主機的系統工作超過其負荷，造成系統癱瘓，這種攻擊方式是屬於下列哪一種類型？",
+    "options": [
+      {
+        "key": "A",
+        "text": "溢位（Overflow）攻擊"
+      },
+      {
+        "key": "B",
+        "text": "中間人（ManInTheMiddle）攻擊"
+      },
+      {
+        "key": "C",
+        "text": "阻斷服務（DenialOfServices）攻擊"
+      },
+      {
+        "key": "D",
+        "text": "釣魚（Phishing）攻擊"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 42
+  },
+  {
+    "id": "net_mgmt_4_236",
+    "globalIndex": 236,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 28,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "架設DMZ（DeMilitarizedZone）前，必須有下列哪些前置動作？",
+    "options": [
+      {
+        "key": "A",
+        "text": "災難復原與備份"
+      },
+      {
+        "key": "B",
+        "text": "建置在DMZ 內的服務"
+      },
+      {
+        "key": "C",
+        "text": "內部網路與DMZ 之間的網路架構"
+      },
+      {
+        "key": "D",
+        "text": "設定相關規則政策"
+      }
+    ],
+    "answer": "ABCD",
+    "images": [],
+    "page": 42
+  },
+  {
+    "id": "net_mgmt_4_237",
+    "globalIndex": 237,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 29,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "惡意程式就感染的途徑與目的可分成不同類別，有一類惡意程式可以中央控管許多電腦，任何時候都能用來散播垃圾郵件、進行網路釣魚攻擊或執行阻斷服務（DoS）攻擊，讓網站無法被連上，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "病毒程式（Virus）"
+      },
+      {
+        "key": "B",
+        "text": "木馬程式（TrojanHorse）"
+      },
+      {
+        "key": "C",
+        "text": "蠕蟲軟體（Worms）"
+      },
+      {
+        "key": "D",
+        "text": "殭屍程式（Bot）"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 43
+  },
+  {
+    "id": "net_mgmt_4_238",
+    "globalIndex": 238,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 30,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "惡意程式就感染的途徑與目的可分成不同類別，有一類惡意程式是透過執行某個程式或是開啟Word 或Excel 等文件檔來傳播，同時也會感染電腦中的其他執行檔或是前述文件檔，發作後通常會讓電腦運作變慢，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "病毒程式（Virus）"
+      },
+      {
+        "key": "B",
+        "text": "木馬程式（TrojanHorse）"
+      },
+      {
+        "key": "C",
+        "text": "蠕蟲軟體（Worms）"
+      },
+      {
+        "key": "D",
+        "text": "殭屍程式（Bot）"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 43
+  },
+  {
+    "id": "net_mgmt_4_239",
+    "globalIndex": 239,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 31,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "惡意程式就感染的途徑與目的可分成不同類別，有一類惡意程式不需要依附在其他程式就可以自行複製及傳播，主要是鑽作業系統或是特定網路服務程式的漏洞，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "病毒程式（Virus）"
+      },
+      {
+        "key": "B",
+        "text": "木馬程式（TrojanHorse）"
+      },
+      {
+        "key": "C",
+        "text": "蠕蟲軟體（Worms）"
+      },
+      {
+        "key": "D",
+        "text": "殭屍程式（Bot）"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 43
+  },
+  {
+    "id": "net_mgmt_4_240",
+    "globalIndex": 240,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 32,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "電腦遭駭客攻擊，最大原因為網路安全防護太脆弱，所以我們應該安裝下列哪一項基本的防護工具？",
+    "options": [
+      {
+        "key": "A",
+        "text": "防毒軟體與系統軟體"
+      },
+      {
+        "key": "B",
+        "text": "防火牆與防毒軟體"
+      },
+      {
+        "key": "C",
+        "text": "兩套不同廠牌的防毒軟體"
+      },
+      {
+        "key": "D",
+        "text": "防火牆與系統軟體"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 43
+  },
+  {
+    "id": "net_mgmt_4_241",
+    "globalIndex": 241,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 33,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "透過搜尋引擎尋找銀行的網址，並未注意連結的網址，點選進去後進行登入程序，結果第一次登入時系統跳出帳號密碼錯誤訊息，點選「確認」或類似按鈕後，畫面重新導向登入畫面，再次輸入帳號及密碼，這次就能正確登入，但隔幾天銀行帳號卻被盜用，上述狀況最有可能的原因是下列哪一項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "連結到釣魚網站"
+      },
+      {
+        "key": "B",
+        "text": "帳號密碼被側錄"
+      },
+      {
+        "key": "C",
+        "text": "跨網站腳本攻擊"
+      },
+      {
+        "key": "D",
+        "text": "會期（Session）綁架"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 44
+  },
+  {
+    "id": "net_mgmt_4_242",
+    "globalIndex": 242,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 34,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "一旦電腦被植入間諜程式如果想移除它，下列哪一種措施錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "上網查詢相關手動移除方式，但移除前先將重要資訊備份"
+      },
+      {
+        "key": "B",
+        "text": "上網下載間諜移除程式，直接安裝後就可以清除"
+      },
+      {
+        "key": "C",
+        "text": "至可靠的網站下載經認證過的清除軟體，備份重要資訊後再執行清除動作"
+      },
+      {
+        "key": "D",
+        "text": "洽詢專業廠商處理"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 44
+  },
+  {
+    "id": "net_mgmt_4_243",
+    "globalIndex": 243,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 35,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於防火牆的敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "防火牆可以檢查封包的內容防止病毒通過"
+      },
+      {
+        "key": "B",
+        "text": "防火牆可以檢查封包的埠號（Port），將不合乎預先設定之條件的封包丟棄"
+      },
+      {
+        "key": "C",
+        "text": "防火牆可以管制封包的來源與流向，將不合乎預先設定之條件的封包丟棄"
+      },
+      {
+        "key": "D",
+        "text": "封包過濾防火牆（Packet-filteringFirewall）的安全性比狀態檢視防火牆（StatefulInspectionFirewall）低"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 44
+  },
+  {
+    "id": "net_mgmt_4_244",
+    "globalIndex": 244,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 36,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "惡意程式就感染的途徑與目的可分成不同類別，有一類惡意程式會偽裝成有用的軟體引誘使用者去安裝，安裝後通常會在被感染的電腦開一道後門，讓遠端的駭客可以遙控這部電腦，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "病毒程式（Virus）"
+      },
+      {
+        "key": "B",
+        "text": "木馬程式（TrojanHorse）"
+      },
+      {
+        "key": "C",
+        "text": "蠕蟲軟體（Worms）"
+      },
+      {
+        "key": "D",
+        "text": "恐嚇軟體（Scareware）"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 44
+  },
+  {
+    "id": "net_mgmt_4_245",
+    "globalIndex": 245,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 37,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項是電腦蠕蟲傳播的管道或方式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "SQL 攻擊（SQLInjection）"
+      },
+      {
+        "key": "B",
+        "text": "跨站腳本（CrossSiteScripting,XSS）"
+      },
+      {
+        "key": "C",
+        "text": "緩衝區溢位（BufferOverflow）"
+      },
+      {
+        "key": "D",
+        "text": "跨站請求偽造（CrossSiteRequestForgery,CSRF）"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 44
+  },
+  {
+    "id": "net_mgmt_4_246",
+    "globalIndex": 246,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 38,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "防毒軟體安裝完成後是否還需要做更新動作，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "不需要，因為軟體已經可以阻擋所有的病毒"
+      },
+      {
+        "key": "B",
+        "text": "需要，因為防毒軟體等級可能不夠好"
+      },
+      {
+        "key": "C",
+        "text": "需要，因為軟體更新可以新增防毒樣本"
+      },
+      {
+        "key": "D",
+        "text": "需要，因為軟體更新可以讓電腦的執行速度更快"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 45
+  },
+  {
+    "id": "net_mgmt_4_247",
+    "globalIndex": 247,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 39,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "如附圖所示，為防火牆配置架構，下列哪些是此DMZ（DeMilitarizedZone）架構的缺點？",
+    "options": [
+      {
+        "key": "A",
+        "text": "如有大量的頻寬需求，外部防火牆必須有處理大量資料的能力"
+      },
+      {
+        "key": "B",
+        "text": "建置成本不高"
+      },
+      {
+        "key": "C",
+        "text": "內部網路與網際網路之間的傳輸會通過DMZ"
+      },
+      {
+        "key": "D",
+        "text": "內部網路對外需經過二層防火牆"
+      }
+    ],
+    "answer": "ACD",
+    "images": [],
+    "page": 45
+  },
+  {
+    "id": "net_mgmt_4_248",
+    "globalIndex": 248,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 40,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項軟體工具可協助電腦系統管理員，用來隱藏不讓一般使用者看到的檔案，可是也經常被攻擊者利用來取得系統管理員的權限，並對受害的電腦系統植入惡意程式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "根目錄工具包（Rootkits）"
+      },
+      {
+        "key": "B",
+        "text": "系統補丁更新（PatchUpdate）"
+      },
+      {
+        "key": "C",
+        "text": "鍵盤側錄（Keylogger）"
+      },
+      {
+        "key": "D",
+        "text": "封包過濾（PacketFilter）"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 45
+  },
+  {
+    "id": "net_mgmt_4_249",
+    "globalIndex": 249,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 41,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "駭客通常是指擅長某領域程式語言的程式專家，其中一類駭客是以利慾為目標，透過破解或入侵來獲取不法利益或者發洩負面情緒，這屬於下列哪一類的駭客？",
+    "options": [
+      {
+        "key": "A",
+        "text": "灰帽駭客"
+      },
+      {
+        "key": "B",
+        "text": "白帽駭客"
+      },
+      {
+        "key": "C",
+        "text": "藍帽駭客"
+      },
+      {
+        "key": "D",
+        "text": "黑帽駭客"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 45
+  },
+  {
+    "id": "net_mgmt_4_250",
+    "globalIndex": 250,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 42,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在公開金鑰密碼的系統中，如果A 希望他所送出之特定文件僅有B 可以讀取，其他人都不能讀取，請問A 應該對該份文件採用下列哪一項進行加密？",
+    "options": [
+      {
+        "key": "A",
+        "text": "A 的公開金鑰"
+      },
+      {
+        "key": "B",
+        "text": "A 的私密金鑰"
+      },
+      {
+        "key": "C",
+        "text": "B 的公開金鑰"
+      },
+      {
+        "key": "D",
+        "text": "B 的私密金鑰"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 45
+  },
+  {
+    "id": "net_mgmt_4_251",
+    "globalIndex": 251,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 43,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "電腦網路探測工具Traceroute，是利用下列ICMP 的哪一類別碼功能來搜尋路徑中的路由器？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ICMPEchoReply"
+      },
+      {
+        "key": "B",
+        "text": "ICMPEchoRequest"
+      },
+      {
+        "key": "C",
+        "text": "ICMPTimeExceeded"
+      },
+      {
+        "key": "D",
+        "text": "ICMPRedirection"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 46
+  },
+  {
+    "id": "net_mgmt_4_252",
+    "globalIndex": 252,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 44,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "企業組織欲導入ISO27001 資訊安全管理系統，在標準的執行步驟中，下列哪一項是第一個步驟？",
+    "options": [
+      {
+        "key": "A",
+        "text": "制訂資訊安全政策"
+      },
+      {
+        "key": "B",
+        "text": "制訂適用性聲明"
+      },
+      {
+        "key": "C",
+        "text": "定義資訊安全管理系統的適用範圍"
+      },
+      {
+        "key": "D",
+        "text": "制訂營運持續計畫"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 46
+  },
+  {
+    "id": "net_mgmt_4_253",
+    "globalIndex": 253,
+    "examId": "net_mgmt",
+    "section": 4,
+    "sectionName": "第四部分：網路安全、加解密與防火牆防護",
+    "number": 45,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "防毒軟體的功能不包含下列哪一項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "即時偵測電腦病毒"
+      },
+      {
+        "key": "B",
+        "text": "掃瞄檔案是否有電腦病毒"
+      },
+      {
+        "key": "C",
+        "text": "掃瞄電腦系統是否有安全漏洞"
+      },
+      {
+        "key": "D",
+        "text": "處理中電腦病毒的檔案"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 46
+  },
+  {
+    "id": "net_mgmt_5_254",
+    "globalIndex": 254,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 1,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項狀況會使整個區域網路造成癱瘓？",
+    "options": [
+      {
+        "key": "A",
+        "text": "Client 端電腦故障"
+      },
+      {
+        "key": "B",
+        "text": "網路迴圈（Loop）"
+      },
+      {
+        "key": "C",
+        "text": "無線網卡故障"
+      },
+      {
+        "key": "D",
+        "text": "有線網卡故障"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 47
+  },
+  {
+    "id": "net_mgmt_5_255",
+    "globalIndex": 255,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 2,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "主要可負責監聽網路封包，並依據預先設定的安全策略（SecurityPolicy），當網路發生異常時，可即時通報、有效的紀錄各項異常結果，是指下列哪一項有效作為？",
+    "options": [
+      {
+        "key": "A",
+        "text": "入侵防護（IntrusionPreventionSystem,IPS）"
+      },
+      {
+        "key": "B",
+        "text": "入侵偵測（IntrusionDetectionSystem,IDS）"
+      },
+      {
+        "key": "C",
+        "text": "病毒防護"
+      },
+      {
+        "key": "D",
+        "text": "系統更新"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 47
+  },
+  {
+    "id": "net_mgmt_5_256",
+    "globalIndex": 256,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 3,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "常見的無線網路安全機制，包含下列哪些項目？",
+    "options": [
+      {
+        "key": "A",
+        "text": "WEP"
+      },
+      {
+        "key": "B",
+        "text": "WPA"
+      },
+      {
+        "key": "C",
+        "text": "WPA2"
+      },
+      {
+        "key": "D",
+        "text": "SSID"
+      }
+    ],
+    "answer": "ABC",
+    "images": [],
+    "page": 47
+  },
+  {
+    "id": "net_mgmt_5_257",
+    "globalIndex": 257,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 4,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "電腦主機與網路設備進行網路實體連接，則網路線可使用下列哪些TIA/EIA標準的接法？",
+    "options": [
+      {
+        "key": "A",
+        "text": "568A/568A"
+      },
+      {
+        "key": "B",
+        "text": "568A/568B"
+      },
+      {
+        "key": "C",
+        "text": "568B/568A"
+      },
+      {
+        "key": "D",
+        "text": "568B/568B"
+      }
+    ],
+    "answer": "AD",
+    "images": [],
+    "page": 47
+  },
+  {
+    "id": "net_mgmt_5_258",
+    "globalIndex": 258,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 5,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "一般用來偵測光纖纜線常用的波長有下列哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "990nm"
+      },
+      {
+        "key": "B",
+        "text": "1,100nm"
+      },
+      {
+        "key": "C",
+        "text": "1,310nm"
+      },
+      {
+        "key": "D",
+        "text": "1,550nm"
+      }
+    ],
+    "answer": "CD",
+    "images": [],
+    "page": 47
+  },
+  {
+    "id": "net_mgmt_5_259",
+    "globalIndex": 259,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 6,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項是Windows 系統遠端連線預設連接埠（Port）號？",
+    "options": [
+      {
+        "key": "A",
+        "text": "3389"
+      },
+      {
+        "key": "B",
+        "text": "5800"
+      },
+      {
+        "key": "C",
+        "text": "5900"
+      },
+      {
+        "key": "D",
+        "text": "8080"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 47
+  },
+  {
+    "id": "net_mgmt_5_260",
+    "globalIndex": 260,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 7,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於無線網路的SSID 敘述，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "可自由設定名稱"
+      },
+      {
+        "key": "B",
+        "text": "最長可輸入32 個字元"
+      },
+      {
+        "key": "C",
+        "text": "無線網路的識別名稱"
+      },
+      {
+        "key": "D",
+        "text": "網路上的SSID 必須為隱藏"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 48
+  },
+  {
+    "id": "net_mgmt_5_261",
+    "globalIndex": 261,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 8,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於網路頻寬速度問題，應向下列哪一個單位洽詢？",
+    "options": [
+      {
+        "key": "A",
+        "text": "PC 製造商"
+      },
+      {
+        "key": "B",
+        "text": "Hub 製造商"
+      },
+      {
+        "key": "C",
+        "text": "Switch 製造商"
+      },
+      {
+        "key": "D",
+        "text": "網際網路服務供應商（ISP）"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 48
+  },
+  {
+    "id": "net_mgmt_5_262",
+    "globalIndex": 262,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 9,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "在網路的故障排除中，下列哪些是可能尋求的外部資源？",
+    "options": [
+      {
+        "key": "A",
+        "text": "先前維護文件"
+      },
+      {
+        "key": "B",
+        "text": "會計部門"
+      },
+      {
+        "key": "C",
+        "text": "系統建置廠商"
+      },
+      {
+        "key": "D",
+        "text": "相關網路專家"
+      }
+    ],
+    "answer": "ACD",
+    "images": [],
+    "page": 48
+  },
+  {
+    "id": "net_mgmt_5_263",
+    "globalIndex": 263,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 10,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些為電腦使用上正確的防護作為？",
+    "options": [
+      {
+        "key": "A",
+        "text": "關閉防火牆"
+      },
+      {
+        "key": "B",
+        "text": "即時更新電腦系統"
+      },
+      {
+        "key": "C",
+        "text": "安裝防毒軟體並定期更新"
+      },
+      {
+        "key": "D",
+        "text": "定期進行資料備份"
+      }
+    ],
+    "answer": "BCD",
+    "images": [],
+    "page": 48
+  },
+  {
+    "id": "net_mgmt_5_264",
+    "globalIndex": 264,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 11,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項可在公共網路架構上使用以加密的通道協議（TunnelingProtocol）建立一個私人且安全的網路？",
+    "options": [
+      {
+        "key": "A",
+        "text": "NMS（NetworkManagementSystem）"
+      },
+      {
+        "key": "B",
+        "text": "VPN（VirtualPrivateNetwork）"
+      },
+      {
+        "key": "C",
+        "text": "NOS（NetworkOperatingSystem）"
+      },
+      {
+        "key": "D",
+        "text": "VPC（VirtualPrivateCloud）"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 48
+  },
+  {
+    "id": "net_mgmt_5_265",
+    "globalIndex": 265,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 12,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "一般的網路測試器（CableTester）可測試的接頭形式，不包含下列哪一項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "RJ-11 接頭"
+      },
+      {
+        "key": "B",
+        "text": "RJ-12 接頭"
+      },
+      {
+        "key": "C",
+        "text": "RJ-45 接頭"
+      },
+      {
+        "key": "D",
+        "text": "SC 接頭"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 48
+  },
+  {
+    "id": "net_mgmt_5_266",
+    "globalIndex": 266,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 13,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "簡單網路管理協定（SimpleNetworkManagementProtocol,SNMP）在網路管理中，其功能不包含下列哪一項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "故障管理"
+      },
+      {
+        "key": "B",
+        "text": "組態管理"
+      },
+      {
+        "key": "C",
+        "text": "效能管理"
+      },
+      {
+        "key": "D",
+        "text": "帳戶管理"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 49
+  },
+  {
+    "id": "net_mgmt_5_267",
+    "globalIndex": 267,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 14,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "網路卡燈號（綠燈、橘燈）兩者燈號皆未顯示，下列哪些是可能發生的狀況？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網路卡未正常驅動"
+      },
+      {
+        "key": "B",
+        "text": "網路卡故障"
+      },
+      {
+        "key": "C",
+        "text": "ISP 未能提供服務"
+      },
+      {
+        "key": "D",
+        "text": "DHCP 未能正常發送IP"
+      }
+    ],
+    "answer": "AB",
+    "images": [],
+    "page": 49
+  },
+  {
+    "id": "net_mgmt_5_268",
+    "globalIndex": 268,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 15,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若使用網域名稱無法連上網頁，使用IP 位址可以連上網頁，下列哪一項是可能發生問題的伺服器？",
+    "options": [
+      {
+        "key": "A",
+        "text": "NAT"
+      },
+      {
+        "key": "B",
+        "text": "DHCP"
+      },
+      {
+        "key": "C",
+        "text": "DNS"
+      },
+      {
+        "key": "D",
+        "text": "WEB"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 49
+  },
+  {
+    "id": "net_mgmt_5_269",
+    "globalIndex": 269,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 16,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "面對日趨複雜的網路環境，下列哪一項可協助網管人員有效的管理複雜網路，並有助於尋找問題所在？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ARP"
+      },
+      {
+        "key": "B",
+        "text": "ICMP"
+      },
+      {
+        "key": "C",
+        "text": "SNMP"
+      },
+      {
+        "key": "D",
+        "text": "MIB"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 49
+  },
+  {
+    "id": "net_mgmt_5_270",
+    "globalIndex": 270,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 17,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "加入專業的網路專業技術社群，有下列哪些好處？",
+    "options": [
+      {
+        "key": "A",
+        "text": "吸取經驗"
+      },
+      {
+        "key": "B",
+        "text": "獲取新知"
+      },
+      {
+        "key": "C",
+        "text": "促進專業成長"
+      },
+      {
+        "key": "D",
+        "text": "結交專業同好"
+      }
+    ],
+    "answer": "ABCD",
+    "images": [],
+    "page": 49
+  },
+  {
+    "id": "net_mgmt_5_271",
+    "globalIndex": 271,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 18,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項設備可用來檢測光纖網路中事件點的位置？",
+    "options": [
+      {
+        "key": "A",
+        "text": "光時域反射器（OpticalTime-DomainReflectometer,OTDR）"
+      },
+      {
+        "key": "B",
+        "text": "光源（LightSource）"
+      },
+      {
+        "key": "C",
+        "text": "光功率計（PowerMeter）"
+      },
+      {
+        "key": "D",
+        "text": "網路測試器（CableTester）"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 50
+  },
+  {
+    "id": "net_mgmt_5_272",
+    "globalIndex": 272,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 19,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "光纖網路中，若單芯單模的光纜斷線，可採用的修復作為下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用光纖連接器與插座進行連接"
+      },
+      {
+        "key": "B",
+        "text": "更換RJ-45 接頭"
+      },
+      {
+        "key": "C",
+        "text": "採用熔接方式修復"
+      },
+      {
+        "key": "D",
+        "text": "更換Cat.6 網路線"
+      }
+    ],
+    "answer": "AC",
+    "images": [],
+    "page": 50
+  },
+  {
+    "id": "net_mgmt_5_273",
+    "globalIndex": 273,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 20,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些是建立VLAN 可以帶來的好處？",
+    "options": [
+      {
+        "key": "A",
+        "text": "降低網絡設計的自由度"
+      },
+      {
+        "key": "B",
+        "text": "增加安全性"
+      },
+      {
+        "key": "C",
+        "text": "增加管理成本"
+      },
+      {
+        "key": "D",
+        "text": "增加可管理性"
+      }
+    ],
+    "answer": "BD",
+    "images": [],
+    "page": 50
+  },
+  {
+    "id": "net_mgmt_5_274",
+    "globalIndex": 274,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 21,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要建立WDS（WirelessDistributionSystem）的條件，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "兩台AP 的連線模式需相同"
+      },
+      {
+        "key": "B",
+        "text": "兩台AP 設定相同SSID"
+      },
+      {
+        "key": "C",
+        "text": "AP-2 的DHCP 應設定Enable"
+      },
+      {
+        "key": "D",
+        "text": "兩台AP 須設定為同一網段且不同IP"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 50
+  },
+  {
+    "id": "net_mgmt_5_275",
+    "globalIndex": 275,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 22,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "使用一般的網路測試器（CableTester）進行網路線測試，其功能不包含下列哪一項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "導通"
+      },
+      {
+        "key": "B",
+        "text": "斷路"
+      },
+      {
+        "key": "C",
+        "text": "短路"
+      },
+      {
+        "key": "D",
+        "text": "網路速度"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 50
+  },
+  {
+    "id": "net_mgmt_5_276",
+    "globalIndex": 276,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 23,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "測試網路封包能否通過IP 協定到達特定主機，可使用下列哪一項公用程式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ping"
+      },
+      {
+        "key": "B",
+        "text": "ipconfig"
+      },
+      {
+        "key": "C",
+        "text": "netstat"
+      },
+      {
+        "key": "D",
+        "text": "tracert"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 50
+  },
+  {
+    "id": "net_mgmt_5_277",
+    "globalIndex": 277,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 24,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "區域網路中，動態IP 的管理與分配，是下列哪一項伺服器所能提供的功能？",
+    "options": [
+      {
+        "key": "A",
+        "text": "FTP"
+      },
+      {
+        "key": "B",
+        "text": "NAT"
+      },
+      {
+        "key": "C",
+        "text": "DHCP"
+      },
+      {
+        "key": "D",
+        "text": "DNS"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 50
+  },
+  {
+    "id": "net_mgmt_5_278",
+    "globalIndex": 278,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 25,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "檢測網路服務中DNS 可否正常進行網域名稱解析，可使用下列哪一項公用程式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "arp"
+      },
+      {
+        "key": "B",
+        "text": "traceroute"
+      },
+      {
+        "key": "C",
+        "text": "nbtstat"
+      },
+      {
+        "key": "D",
+        "text": "nslookup"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 51
+  },
+  {
+    "id": "net_mgmt_5_279",
+    "globalIndex": 279,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 26,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "對於公司員工離職，網管人員應採取的作為下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "正式離職前即可隨即停用其相關使用權限"
+      },
+      {
+        "key": "B",
+        "text": "運用公司網路私架FTP 以供資訊交流使用"
+      },
+      {
+        "key": "C",
+        "text": "離職後依然開放公司網路相關權限供其使用"
+      },
+      {
+        "key": "D",
+        "text": "依公司標準程序停用其網路相關使用權限"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 51
+  },
+  {
+    "id": "net_mgmt_5_280",
+    "globalIndex": 280,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 27,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於有線網路與無線網路之敘述，下列哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "有線網路無須考量佈線問題"
+      },
+      {
+        "key": "B",
+        "text": "有線網路無法使用光纖纜線"
+      },
+      {
+        "key": "C",
+        "text": "無線網路須考量無線射頻技術問題"
+      },
+      {
+        "key": "D",
+        "text": "無線網路比有線網路安全性較高"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 51
+  },
+  {
+    "id": "net_mgmt_5_281",
+    "globalIndex": 281,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 28,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些是屬於組態管理（ConfigurationManagement）內容，並應該記錄在網管文件資料之中？",
+    "options": [
+      {
+        "key": "A",
+        "text": "元件清單（Inventory）"
+      },
+      {
+        "key": "B",
+        "text": "流量負載（Trafficload）"
+      },
+      {
+        "key": "C",
+        "text": "組態（Configuration）"
+      },
+      {
+        "key": "D",
+        "text": "參數存參（Provision）"
+      }
+    ],
+    "answer": "ACD",
+    "images": [],
+    "page": 51
+  },
+  {
+    "id": "net_mgmt_5_282",
+    "globalIndex": 282,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 29,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "追蹤本機端電腦到目的電腦之間所經過的節點（Node），可使用下列哪一項公用程式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ping"
+      },
+      {
+        "key": "B",
+        "text": "ipconfig"
+      },
+      {
+        "key": "C",
+        "text": "netstat"
+      },
+      {
+        "key": "D",
+        "text": "tracert"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 52
+  },
+  {
+    "id": "net_mgmt_5_283",
+    "globalIndex": 283,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 30,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "由主機名稱查詢IP 的過程，一般稱之為下列哪一項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "正解（Forward）"
+      },
+      {
+        "key": "B",
+        "text": "反解（Reverse）"
+      },
+      {
+        "key": "C",
+        "text": "解析（Resolve）"
+      },
+      {
+        "key": "D",
+        "text": "分析（Analysis）"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 52
+  },
+  {
+    "id": "net_mgmt_5_284",
+    "globalIndex": 284,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 31,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若偵測到網路異常，經判定為Hub 故障，係屬於OSI 哪一層？",
+    "options": [
+      {
+        "key": "A",
+        "text": "應用層"
+      },
+      {
+        "key": "B",
+        "text": "網路層"
+      },
+      {
+        "key": "C",
+        "text": "實體層"
+      },
+      {
+        "key": "D",
+        "text": "資料鏈結層"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 52
+  },
+  {
+    "id": "net_mgmt_5_285",
+    "globalIndex": 285,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 32,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "固定IP 設定時，應設定相關內容包含下列哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "動態IP 位址"
+      },
+      {
+        "key": "B",
+        "text": "IP 位址"
+      },
+      {
+        "key": "C",
+        "text": "預設閘道"
+      },
+      {
+        "key": "D",
+        "text": "子網路遮罩"
+      }
+    ],
+    "answer": "BCD",
+    "images": [],
+    "page": 52
+  },
+  {
+    "id": "net_mgmt_5_286",
+    "globalIndex": 286,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 33,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "SNMP 管理模式主要透過下列哪些基本指令，以達成網路管理目的？",
+    "options": [
+      {
+        "key": "A",
+        "text": "clr"
+      },
+      {
+        "key": "B",
+        "text": "get"
+      },
+      {
+        "key": "C",
+        "text": "set"
+      },
+      {
+        "key": "D",
+        "text": "trap"
+      }
+    ],
+    "answer": "BCD",
+    "images": [],
+    "page": 52
+  },
+  {
+    "id": "net_mgmt_5_287",
+    "globalIndex": 287,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 34,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要防止電腦受到不明網路攻擊或中毒，可行的有效方法不包含下列哪一項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "任意下載不明檔案"
+      },
+      {
+        "key": "B",
+        "text": "安裝防火牆並即時更新"
+      },
+      {
+        "key": "C",
+        "text": "作業系統啟動即時更新"
+      },
+      {
+        "key": "D",
+        "text": "保持良好的電腦使用習慣"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 52
+  },
+  {
+    "id": "net_mgmt_5_288",
+    "globalIndex": 288,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 35,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "當網路發生異常封包或是相關行為時，可即時通報網管人員，並採取相對處置措施，是指下列哪一項作為？",
+    "options": [
+      {
+        "key": "A",
+        "text": "入侵防護（IntrusionPreventionSystem,IPS）"
+      },
+      {
+        "key": "B",
+        "text": "入侵偵測（IntrusionDetectionSystem,IDS）"
+      },
+      {
+        "key": "C",
+        "text": "病毒防護"
+      },
+      {
+        "key": "D",
+        "text": "系統更新"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 53
+  },
+  {
+    "id": "net_mgmt_5_289",
+    "globalIndex": 289,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 36,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些作為是企業網路防護的有效措施？",
+    "options": [
+      {
+        "key": "A",
+        "text": "建置光纖網路（OpticalNetwork）"
+      },
+      {
+        "key": "B",
+        "text": "進行入侵防護（IntrusionPreventionSystem,IDS）"
+      },
+      {
+        "key": "C",
+        "text": "進行入侵偵測（IntrusionDetectionSystem,IPS）"
+      },
+      {
+        "key": "D",
+        "text": "建立防火牆（Firewall）"
+      }
+    ],
+    "answer": "BCD",
+    "images": [],
+    "page": 53
+  },
+  {
+    "id": "net_mgmt_5_290",
+    "globalIndex": 290,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 37,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於網路機房管理，下列哪些是應有的積極作為？",
+    "options": [
+      {
+        "key": "A",
+        "text": "管制人員進出"
+      },
+      {
+        "key": "B",
+        "text": "建置不斷電UPS 系統"
+      },
+      {
+        "key": "C",
+        "text": "建立標準作業程序"
+      },
+      {
+        "key": "D",
+        "text": "機房無須消防設施"
+      }
+    ],
+    "answer": "ABC",
+    "images": [],
+    "page": 53
+  },
+  {
+    "id": "net_mgmt_5_291",
+    "globalIndex": 291,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 38,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "兩台電腦都設定相同IP，下列敘述哪一項正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "兩台電腦都可以上網"
+      },
+      {
+        "key": "B",
+        "text": "會造成兩台電腦IP 衝突，無法上網"
+      },
+      {
+        "key": "C",
+        "text": "會造成DHCP 伺服器當機"
+      },
+      {
+        "key": "D",
+        "text": "會形成廣播封包"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 53
+  },
+  {
+    "id": "net_mgmt_5_292",
+    "globalIndex": 292,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 39,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若Client 端電腦無法取得動態IP 位址，下列哪一項是可能發生問題的伺服器？",
+    "options": [
+      {
+        "key": "A",
+        "text": "NAT"
+      },
+      {
+        "key": "B",
+        "text": "DHCP"
+      },
+      {
+        "key": "C",
+        "text": "DNS"
+      },
+      {
+        "key": "D",
+        "text": "WEB"
+      }
+    ],
+    "answer": "B",
+    "images": [],
+    "page": 53
+  },
+  {
+    "id": "net_mgmt_5_293",
+    "globalIndex": 293,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 40,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "關於網路障礙管理（FaultManagement），一般大致區分為下列哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "故障定位"
+      },
+      {
+        "key": "B",
+        "text": "CPU 效能監視"
+      },
+      {
+        "key": "C",
+        "text": "安全問題"
+      },
+      {
+        "key": "D",
+        "text": "警示監視"
+      }
+    ],
+    "answer": "AD",
+    "images": [],
+    "page": 53
+  },
+  {
+    "id": "net_mgmt_5_294",
+    "globalIndex": 294,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 41,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "常用的無線網路頻段，包含下列哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "2.4GHz"
+      },
+      {
+        "key": "B",
+        "text": "3GHz"
+      },
+      {
+        "key": "C",
+        "text": "4GHz"
+      },
+      {
+        "key": "D",
+        "text": "5GHz"
+      }
+    ],
+    "answer": "AD",
+    "images": [],
+    "page": 54
+  },
+  {
+    "id": "net_mgmt_5_295",
+    "globalIndex": 295,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 42,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "SNMP 網路管理主要運作方式，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "堆疊（Stack）"
+      },
+      {
+        "key": "B",
+        "text": "輪詢（Polling）"
+      },
+      {
+        "key": "C",
+        "text": "警示（Trap）"
+      },
+      {
+        "key": "D",
+        "text": "設定（Set）"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 54
+  },
+  {
+    "id": "net_mgmt_5_296",
+    "globalIndex": 296,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 43,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "網路佈線實務中，應採用下列哪一項佈線作為較為適宜？",
+    "options": [
+      {
+        "key": "A",
+        "text": "挑選昂貴的網路線材"
+      },
+      {
+        "key": "B",
+        "text": "不必理會標準作業程序"
+      },
+      {
+        "key": "C",
+        "text": "可不依網路拓樸佈線"
+      },
+      {
+        "key": "D",
+        "text": "採用結構化網路佈線"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 54
+  },
+  {
+    "id": "net_mgmt_5_297",
+    "globalIndex": 297,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 44,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "網路守護控管軟體，一般可以控管的範圍包含下列哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "阻擋不當網站"
+      },
+      {
+        "key": "B",
+        "text": "阻擋網頁下載"
+      },
+      {
+        "key": "C",
+        "text": "上網時間控管"
+      },
+      {
+        "key": "D",
+        "text": "上網地點控管"
+      }
+    ],
+    "answer": "AC",
+    "images": [],
+    "page": 54
+  },
+  {
+    "id": "net_mgmt_5_298",
+    "globalIndex": 298,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 45,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "查詢路由表及新增或移除某個路由路徑，可使用下列哪一項公用程式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "arp"
+      },
+      {
+        "key": "B",
+        "text": "nbtstat"
+      },
+      {
+        "key": "C",
+        "text": "pathping"
+      },
+      {
+        "key": "D",
+        "text": "route"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 54
+  },
+  {
+    "id": "net_mgmt_5_299",
+    "globalIndex": 299,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 46,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在網路的故障排除中，若有關於設備問題，可洽詢的最直接外部資源協助為下列哪一個單位？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網路社群"
+      },
+      {
+        "key": "B",
+        "text": "網路搜尋"
+      },
+      {
+        "key": "C",
+        "text": "產品技術支援中心"
+      },
+      {
+        "key": "D",
+        "text": "軟體廠商"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 54
+  },
+  {
+    "id": "net_mgmt_5_300",
+    "globalIndex": 300,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 47,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "經查ADSL 數據機出現訊號異常，可行的解決方法為下列哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "將電腦重新開機"
+      },
+      {
+        "key": "B",
+        "text": "將數據機重置"
+      },
+      {
+        "key": "C",
+        "text": "向ISP 網路客服中心查詢"
+      },
+      {
+        "key": "D",
+        "text": "將集線器電源關閉重新啟動"
+      }
+    ],
+    "answer": "BC",
+    "images": [],
+    "page": 55
+  },
+  {
+    "id": "net_mgmt_5_301",
+    "globalIndex": 301,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 48,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些設備故障，可能會造成無線網路斷線無法使用？",
+    "options": [
+      {
+        "key": "A",
+        "text": "無線AP"
+      },
+      {
+        "key": "B",
+        "text": "無線滑鼠"
+      },
+      {
+        "key": "C",
+        "text": "防火牆"
+      },
+      {
+        "key": "D",
+        "text": "無線網卡"
+      }
+    ],
+    "answer": "AD",
+    "images": [],
+    "page": 55
+  },
+  {
+    "id": "net_mgmt_5_302",
+    "globalIndex": 302,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 49,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於網路故障排除的方法，下列哪一項錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "下而上的檢測"
+      },
+      {
+        "key": "B",
+        "text": "上而下的檢測"
+      },
+      {
+        "key": "C",
+        "text": "任意檢測"
+      },
+      {
+        "key": "D",
+        "text": "分區檢測"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 55
+  },
+  {
+    "id": "net_mgmt_5_303",
+    "globalIndex": 303,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 50,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "下列哪些是引起網路廣播風暴（BroadcastStorm）的可能原因？",
+    "options": [
+      {
+        "key": "A",
+        "text": "網路設備故障"
+      },
+      {
+        "key": "B",
+        "text": "網路卡故障"
+      },
+      {
+        "key": "C",
+        "text": "ARP 病毒"
+      },
+      {
+        "key": "D",
+        "text": "網路迴圈（Loop）"
+      }
+    ],
+    "answer": "ABCD",
+    "images": [],
+    "page": 55
+  },
+  {
+    "id": "net_mgmt_5_304",
+    "globalIndex": 304,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 51,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "當網路發生故障時，應採取的故障管理（FaultManagement）作為，下列哪些正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "偵測（Detect）"
+      },
+      {
+        "key": "B",
+        "text": "隔離（Isolate）"
+      },
+      {
+        "key": "C",
+        "text": "重設（Reconfigure）"
+      },
+      {
+        "key": "D",
+        "text": "編碼（Coding）"
+      }
+    ],
+    "answer": "ABC",
+    "images": [],
+    "page": 55
+  },
+  {
+    "id": "net_mgmt_5_305",
+    "globalIndex": 305,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 52,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要查看網路介面組態，可使用下列哪一項公用程式？",
+    "options": [
+      {
+        "key": "A",
+        "text": "ping"
+      },
+      {
+        "key": "B",
+        "text": "sysconfig"
+      },
+      {
+        "key": "C",
+        "text": "ipconfig"
+      },
+      {
+        "key": "D",
+        "text": "getmac"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 55
+  },
+  {
+    "id": "net_mgmt_5_306",
+    "globalIndex": 306,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 53,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一個IP 是被定義為LoopBackIPAddress，可做為TCP/IP 連線測試使用？",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.0.0.0"
+      },
+      {
+        "key": "B",
+        "text": "255.255.255.255"
+      },
+      {
+        "key": "C",
+        "text": "127.0.0.1"
+      },
+      {
+        "key": "D",
+        "text": "192.168.240.200"
+      }
+    ],
+    "answer": "C",
+    "images": [],
+    "page": 56
+  },
+  {
+    "id": "net_mgmt_5_307",
+    "globalIndex": 307,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 54,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "若兩台電腦主機須進行網路實體連接，則對接兩台主機網路卡網路線可使用下列哪些TIA/EIA 標準的接法？",
+    "options": [
+      {
+        "key": "A",
+        "text": "568A/568A"
+      },
+      {
+        "key": "B",
+        "text": "568A/568B"
+      },
+      {
+        "key": "C",
+        "text": "568B/568A"
+      },
+      {
+        "key": "D",
+        "text": "568B/568B"
+      }
+    ],
+    "answer": "BC",
+    "images": [],
+    "page": 56
+  },
+  {
+    "id": "net_mgmt_5_308",
+    "globalIndex": 308,
+    "examId": "net_mgmt",
+    "section": 5,
+    "sectionName": "第五部分：網路故障排除、SNMP 管理與維運實務",
+    "number": 55,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一項屬於實體層的故障問題？",
+    "options": [
+      {
+        "key": "A",
+        "text": "纜線短路"
+      },
+      {
+        "key": "B",
+        "text": "廣播風暴"
+      },
+      {
+        "key": "C",
+        "text": "路由器故障"
+      },
+      {
+        "key": "D",
+        "text": "IP 位置錯誤"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 56
+  }
+]
