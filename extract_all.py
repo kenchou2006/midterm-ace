@@ -147,7 +147,7 @@ def extract_network_management():
             'examId': 'net_mgmt',
             'section': sec_id,
             'sectionName': sec_name,
-            'number': q['num'],
+            'number': global_index,
             'type': 'multiple' if is_multi else 'single',
             'typeLabel': '複選題' if is_multi else '單選題',
             'question': q['stem'],

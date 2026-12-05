@@ -150,15 +150,23 @@ export const StudyBrowseView: React.FC<StudyBrowseViewProps> = ({
     setRevealedIds({});
   }, []);
 
+  // Attach 1-based sequential question numbers for the current filtered list
+  const numberedQuestions = useMemo(
+    () => filteredQuestions.map((question, idx) => ({ question, displayNumber: idx + 1 })),
+    [filteredQuestions]
+  );
+
   // Questions filtered within the floating directory
   const directoryQuestions = useMemo(() => {
-    if (!dirSearchQuery.trim()) return filteredQuestions;
+    if (!dirSearchQuery.trim()) return numberedQuestions;
     const qStr = dirSearchQuery.trim().toLowerCase();
-    return filteredQuestions.filter((q, idx) => {
-      const numStr = String(q.number || idx + 1);
-      return numStr.includes(qStr) || q.question.toLowerCase().includes(qStr);
+    return numberedQuestions.filter(({ question, displayNumber }) => {
+      return (
+        String(displayNumber).includes(qStr) ||
+        question.question.toLowerCase().includes(qStr)
+      );
     });
-  }, [filteredQuestions, dirSearchQuery]);
+  }, [numberedQuestions, dirSearchQuery]);
 
   // Scroll to question
   const scrollToQuestion = useCallback((qId: string) => {
@@ -433,7 +441,7 @@ export const StudyBrowseView: React.FC<StudyBrowseViewProps> = ({
         </div>
       ) : (
         <div className="space-y-6">
-          {filteredQuestions.map((q, idx) => {
+          {numberedQuestions.map(({ question: q, displayNumber }) => {
             const isBookmarked = Boolean(bookmarks[q.id]);
             const isRevealed = revealMode === 'always_show' || Boolean(revealedIds[q.id]);
             const ansKeySet = new Set(normalizeAnswer(q.answer).split(''));
@@ -449,7 +457,7 @@ export const StudyBrowseView: React.FC<StudyBrowseViewProps> = ({
                 <div className="flex items-center justify-between gap-3 mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="text-xs font-black px-2.5 py-1 rounded-xl bg-slate-900 text-white dark:bg-white dark:text-slate-900">
-                      Q {q.number || idx + 1}
+                      Q {displayNumber}
                     </span>
                     <span className={`text-xs font-bold px-2.5 py-1 rounded-xl ${
                       q.type === 'multiple'
@@ -764,10 +772,9 @@ export const StudyBrowseView: React.FC<StudyBrowseViewProps> = ({
             {/* Questions Grid */}
             <div className="flex-1 overflow-y-auto p-3 sm:p-3.5">
               <div className="grid grid-cols-5 gap-1.5 sm:gap-2">
-                {directoryQuestions.map((q, idx) => {
+                {directoryQuestions.map(({ question: q, displayNumber }) => {
                   const isBookmarked = Boolean(bookmarks[q.id]);
                   const isActive = activeQuestionId === q.id;
-                  const qNum = q.number || idx + 1;
 
                   return (
                     <button
@@ -781,7 +788,7 @@ export const StudyBrowseView: React.FC<StudyBrowseViewProps> = ({
                           : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:border-cyan-500 hover:bg-cyan-50 dark:hover:bg-slate-700'
                       }`}
                     >
-                      <span>Q {qNum}</span>
+                      <span>Q {displayNumber}</span>
                       {isBookmarked && (
                         <Bookmark className={`w-2 h-2 mt-0.5 ${isActive ? 'fill-white text-white' : 'fill-amber-500 text-amber-500'}`} />
                       )}
