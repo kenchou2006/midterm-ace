@@ -4,6 +4,7 @@ import { Bookmark, Play, Volume2, Trash2, Layers, CheckCircle2 } from 'lucide-re
 import { playSpeech } from '../utils/toeicGenerator';
 import { resolveAssetUrl } from '../utils/asset';
 import { ImageModal } from './ImageModal';
+import { FormattedText } from './FormattedText';
 import { isOptionInAnswer, formatDisplayAnswer, deduplicateOptions } from '../utils/answerHelper';
 
 interface BookmarksViewProps {
@@ -154,9 +155,9 @@ export const BookmarksView: React.FC<BookmarksViewProps> = ({
                   </div>
                 )}
 
-                <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white mb-3 whitespace-pre-wrap leading-relaxed">
-                  {q.question}
-                </h4>
+                <div className="text-sm sm:text-base font-bold text-slate-900 dark:text-white mb-3 leading-relaxed">
+                  <FormattedText text={q.question} />
+                </div>
 
                 {q.images && q.images.length > 0 && (
                   <div className="mb-3 space-y-2">
@@ -182,9 +183,11 @@ export const BookmarksView: React.FC<BookmarksViewProps> = ({
                           : 'border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400'
                       }`}
                     >
-                      <div className="flex items-center gap-2">
-                        <span className="font-bold">{opt.key}.</span>
-                        <span className="whitespace-pre-wrap">{opt.text || '(見圖)'}</span>
+                      <div className="flex items-start gap-2">
+                        <span className="font-bold shrink-0">{opt.key}.</span>
+                        <div className="flex-1 min-w-0">
+                          {opt.text ? <FormattedText text={opt.text} /> : <span>(見圖)</span>}
+                        </div>
                       </div>
                       {opt.image && (
                         <img src={resolveAssetUrl(opt.image)} alt="選項圖" className="mt-1 max-h-20 object-contain rounded border border-slate-200 dark:border-slate-700 bg-white" />

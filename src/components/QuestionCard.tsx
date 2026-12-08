@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { playSpeech } from '../utils/toeicGenerator';
 import { resolveAssetUrl } from '../utils/asset';
+import { FormattedText } from './FormattedText';
 import { 
   isAnswerCorrect, 
   isOptionInAnswer, 
@@ -157,9 +158,9 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
 
       {/* Question Text */}
       <div className="mb-6">
-        <h4 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-relaxed whitespace-pre-wrap">
-          {question.question}
-        </h4>
+        <div className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-relaxed">
+          <FormattedText text={question.question} />
+        </div>
       </div>
 
       {/* Question Images (if any) */}
@@ -271,8 +272,8 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
 
                 {/* Option Text & Image */}
                 <div className="flex-1 min-w-0 pt-0.5">
-                  <div className="text-sm sm:text-base font-medium leading-relaxed whitespace-pre-wrap">
-                    {opt.text || <span className="italic text-slate-400">見附圖</span>}
+                  <div className="text-sm sm:text-base font-medium leading-relaxed">
+                    {opt.text ? <FormattedText text={opt.text} /> : <span className="italic text-slate-400">見附圖</span>}
                   </div>
                   {opt.image && (
                     <img 

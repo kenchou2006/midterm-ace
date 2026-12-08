@@ -15,6 +15,7 @@ import {
 import { playSpeech } from '../utils/toeicGenerator';
 import { resolveAssetUrl } from '../utils/asset';
 import { ImageModal } from './ImageModal';
+import { FormattedText } from './FormattedText';
 import { isOptionInAnswer, formatDisplayAnswer, deduplicateOptions } from '../utils/answerHelper';
 
 interface MistakeBankViewProps {
@@ -239,9 +240,9 @@ export const MistakeBankView: React.FC<MistakeBankViewProps> = ({
                 )}
 
                 {/* Question Stem */}
-                <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white mb-3 whitespace-pre-wrap leading-relaxed">
-                  {q.question}
-                </h4>
+                <div className="text-sm sm:text-base font-bold text-slate-900 dark:text-white mb-3 leading-relaxed">
+                  <FormattedText text={q.question} />
+                </div>
 
                 {/* Images */}
                 {q.images && q.images.length > 0 && (
@@ -273,9 +274,11 @@ export const MistakeBankView: React.FC<MistakeBankViewProps> = ({
 
                     return (
                       <div key={opt.key} className={`p-2 rounded-xl border text-xs flex flex-col gap-1 ${style}`}>
-                        <div className="flex items-center gap-2">
-                          <span className="font-bold">{opt.key}.</span>
-                          <span className="whitespace-pre-wrap">{opt.text || '(見圖)'}</span>
+                        <div className="flex items-start gap-2">
+                          <span className="font-bold shrink-0">{opt.key}.</span>
+                          <div className="flex-1 min-w-0">
+                            {opt.text ? <FormattedText text={opt.text} /> : <span>(見圖)</span>}
+                          </div>
                         </div>
                         {opt.image && (
                           <img src={resolveAssetUrl(opt.image)} alt="選項圖" className="mt-1 max-h-20 object-contain rounded border border-slate-200 dark:border-slate-700 bg-white" />

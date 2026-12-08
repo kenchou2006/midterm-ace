@@ -18,6 +18,7 @@ import confetti from 'canvas-confetti';
 import { playSpeech } from '../utils/toeicGenerator';
 import { resolveAssetUrl } from '../utils/asset';
 import { ImageModal } from './ImageModal';
+import { FormattedText } from './FormattedText';
 import { 
   isAnswerCorrect, 
   isOptionInAnswer, 
@@ -308,9 +309,9 @@ export const ResultView: React.FC<ResultViewProps> = ({
                 )}
 
                 {/* Question Stem */}
-                <p className="text-sm sm:text-base font-semibold text-slate-900 dark:text-white mb-4 whitespace-pre-wrap leading-relaxed">
-                  {q.question}
-                </p>
+                <div className="text-sm sm:text-base font-semibold text-slate-900 dark:text-white mb-4 leading-relaxed">
+                  <FormattedText text={q.question} />
+                </div>
 
                 {/* Question Images */}
                 {q.images && q.images.length > 0 && (
@@ -346,8 +347,8 @@ export const ResultView: React.FC<ResultViewProps> = ({
                         className={`p-2.5 rounded-xl border text-xs flex items-start gap-2 ${boxStyle}`}
                       >
                         <span className="font-bold shrink-0">{opt.key}.</span>
-                        <div className="flex-1">
-                          <span>{opt.text || '(見圖)'}</span>
+                        <div className="flex-1 min-w-0">
+                          {opt.text ? <FormattedText text={opt.text} /> : <span>(見圖)</span>}
                           {opt.image && (
                             <img src={resolveAssetUrl(opt.image)} alt="選項圖" className="mt-1 max-h-24 object-contain" />
                           )}

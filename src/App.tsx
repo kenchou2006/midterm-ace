@@ -474,7 +474,7 @@ export function App() {
           正在載入題庫與圖資...
         </h2>
         <p className="text-xs text-slate-400 mt-1">
-          網路管理實務 (1110112) ‧ 共 308 題
+          網路管理實務 ‧ 進階Python程式設計
         </p>
       </div>
     );
@@ -778,7 +778,7 @@ export function App() {
       <footer className="border-t border-slate-200 dark:border-slate-800 bg-white/60 dark:bg-slate-900/60 backdrop-blur-sm py-6 text-center text-xs text-slate-400 mb-12 sm:mb-0">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
           <span>期中證照模擬測驗與刷題系統 ‧ 題庫由本機目錄 PDF 即時驅動</span>
-          <span>支援 網路管理實務 (1110112) 全五大單元單選與複選題庫</span>
+          <span>支援 網路管理實務 (308題) 與 進階Python程式設計 (87題) 完整題庫</span>
         </div>
       </footer>
 

@@ -1,0 +1,2811 @@
+[
+  {
+    "id": "adv_python_1_1",
+    "globalIndex": 1,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 1,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nprint(5.0*2.0)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "10.0"
+      },
+      {
+        "key": "B",
+        "text": "10.00"
+      },
+      {
+        "key": "C",
+        "text": "10.000000"
+      },
+      {
+        "key": "D",
+        "text": "5.0*2.0"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_1_2",
+    "globalIndex": 2,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 2,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "你正在編寫使用 randint 函數的應用程式，這個程式必須使用名稱 rd 引用該函數，你需要導入該函數，你應該使用哪個程式碼片段？",
+    "options": [
+      {
+        "key": "A",
+        "text": "from random import randint as rd"
+      },
+      {
+        "key": "B",
+        "text": "import randint from random as rd"
+      },
+      {
+        "key": "C",
+        "text": "from random.randint rd"
+      },
+      {
+        "key": "D",
+        "text": "import random.randint as s rd"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_1_3",
+    "globalIndex": 3,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 3,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一個方法用來尋找指定字元，回傳第一個出現該字元或字串的索引編號？",
+    "options": [
+      {
+        "key": "A",
+        "text": "find()"
+      },
+      {
+        "key": "B",
+        "text": "strip()"
+      },
+      {
+        "key": "C",
+        "text": "replace"
+      },
+      {
+        "key": "D",
+        "text": "count()"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_1_4",
+    "globalIndex": 4,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 4,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nprint(5//2)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "2.5"
+      },
+      {
+        "key": "D",
+        "text": "2.50000"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_1_5",
+    "globalIndex": 5,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 5,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪一個函數可以回傳 ASCII 碼對應的字？",
+    "options": [
+      {
+        "key": "A",
+        "text": "chr()函數"
+      },
+      {
+        "key": "B",
+        "text": "ord()函數"
+      },
+      {
+        "key": "C",
+        "text": "strip()函數"
+      },
+      {
+        "key": "D",
+        "text": "split()函數"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_1_6",
+    "globalIndex": 6,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 6,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "當運算所得到數值超出該型別所能表示的範圍，系統會丟出何種例外？",
+    "options": [
+      {
+        "key": "A",
+        "text": "OverflowError"
+      },
+      {
+        "key": "B",
+        "text": "IndexError"
+      },
+      {
+        "key": "C",
+        "text": "TypeError"
+      },
+      {
+        "key": "D",
+        "text": "SystemError"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_1_7",
+    "globalIndex": 7,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 7,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nprint(1.0+2.0)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "3.0"
+      },
+      {
+        "key": "B",
+        "text": "3.000000"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "3e0"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_1_8",
+    "globalIndex": 8,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 8,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\na='Hello, World!'\nprint(a[1])\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "e"
+      },
+      {
+        "key": "B",
+        "text": "H"
+      },
+      {
+        "key": "C",
+        "text": "l"
+      },
+      {
+        "key": "D",
+        "text": "!"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_1_9",
+    "globalIndex": 9,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 9,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "你需要產生隨機浮點數 n，0.0<n<1.0，你應該使用哪個語法？",
+    "options": [
+      {
+        "key": "A",
+        "text": "random.random()"
+      },
+      {
+        "key": "B",
+        "text": "random.randrange(0.0,1.0)"
+      },
+      {
+        "key": "C",
+        "text": "random.randrange()"
+      },
+      {
+        "key": "D",
+        "text": "random.randint(0,1)"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_1_10",
+    "globalIndex": 10,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 10,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "當資料的型態輸入錯誤時，系統會丟出底下何種例外？",
+    "options": [
+      {
+        "key": "A",
+        "text": "TypeError"
+      },
+      {
+        "key": "B",
+        "text": "IndexError"
+      },
+      {
+        "key": "C",
+        "text": "OverflowError"
+      },
+      {
+        "key": "D",
+        "text": "SystemError"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "adv_python_1_11",
+    "globalIndex": 11,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 11,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx=5.00\nprint(x%2.00)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.0"
+      },
+      {
+        "key": "B",
+        "text": "1.00"
+      },
+      {
+        "key": "C",
+        "text": "2.5"
+      },
+      {
+        "key": "D",
+        "text": "2.500000"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "adv_python_1_12",
+    "globalIndex": 12,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 12,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "Python 程式裡的區塊，可以透過哪一種方式來區分出程式碼層級，讓程式更具有可讀性？",
+    "options": [
+      {
+        "key": "A",
+        "text": "縮排"
+      },
+      {
+        "key": "B",
+        "text": "註解"
+      },
+      {
+        "key": "C",
+        "text": "跳行"
+      },
+      {
+        "key": "D",
+        "text": "留白"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "adv_python_1_13",
+    "globalIndex": 13,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 13,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nprint(1.0+2)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "3.0"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "3.000000"
+      },
+      {
+        "key": "D",
+        "text": "error"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "adv_python_1_14",
+    "globalIndex": 14,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 14,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx=8\nprint(x**(1/3))\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "2.0"
+      },
+      {
+        "key": "B",
+        "text": "2.7"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "64"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "adv_python_1_15",
+    "globalIndex": 15,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 15,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nprint(5/2)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "2.5"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "2.0"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "adv_python_1_16",
+    "globalIndex": 16,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 16,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於字串的描述，下列何者有誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "輸出字串時想要分行顯示，可以在要斷行的地方加入「b」"
+      },
+      {
+        "key": "B",
+        "text": "利用三重單或雙引號把多行字串，固定其輸出的模式"
+      },
+      {
+        "key": "C",
+        "text": "當程式碼太長時只要在該行末端加一個反斜線可以換行繼續撰寫"
+      },
+      {
+        "key": "D",
+        "text": "字串物件一旦被配置，它的內容是不可變的"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2,
+    "explanation": "換行跳脫字元應為「\\n」，而非「b」（「\\b」為退格鍵 Backspace）。"
+  },
+  {
+    "id": "adv_python_1_17",
+    "globalIndex": 17,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 17,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx=5\nprint(x**3)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "125"
+      },
+      {
+        "key": "B",
+        "text": "15"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "1"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "adv_python_1_18",
+    "globalIndex": 18,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 18,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "有關邏輯運算子的描述，何者有誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "result = (48 % 6 == 0) and (24 % 4 == 0) 運算後的 result 回傳 False"
+      },
+      {
+        "key": "B",
+        "text": "運算結果僅有「真（True）」與「假（False）」兩種值"
+      },
+      {
+        "key": "C",
+        "text": "包括 and、or、not 等運算子"
+      },
+      {
+        "key": "D",
+        "text": "使用 and、or 運算子做邏輯運算時，會採用快捷運算"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3,
+    "explanation": "48 % 6 == 0 為 True，24 % 4 == 0 也為 True，兩者 and 運算後應回傳 True。"
+  },
+  {
+    "id": "adv_python_1_19",
+    "globalIndex": 19,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 19,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於函數與參數傳遞的說明下列何者有誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "河內塔問題使用遞迴式與佇列觀念來解決問題"
+      },
+      {
+        "key": "B",
+        "text": "可變物件（Mutable Object）（如串列），傳遞引數時以「傳址」處理"
+      },
+      {
+        "key": "C",
+        "text": "區域變數適用於所宣告的函數或流程控制的程式區塊"
+      },
+      {
+        "key": "D",
+        "text": "一個函數或副程式，是由自身所定義或呼叫的，就稱為遞迴"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3,
+    "explanation": "河內塔問題主要使用遞迴（以及堆疊概念）解決，而非佇列（Queue）。"
+  },
+  {
+    "id": "adv_python_1_20",
+    "globalIndex": 20,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 20,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "計算以下的 Python 數學運算式(3 * (1 + 2) ** 3 - (2 ** 3) * 2)結果為何？",
+    "options": [
+      {
+        "key": "A",
+        "text": "65"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "13"
+      },
+      {
+        "key": "D",
+        "text": "15"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3,
+    "explanation": "3 * (3 ** 3) - 8 * 2 = 3 * 27 - 16 = 81 - 16 = 65。"
+  },
+  {
+    "id": "adv_python_1_21",
+    "globalIndex": 21,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 21,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列有關運算子與運算式的描述，何者有誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "「/」與「%」都是除法運算子，「/」會有浮點數；「%」會將除法結果的小數部分去掉"
+      },
+      {
+        "key": "B",
+        "text": "運算式是由運算子（Operator）與運算元（Operand）所組成"
+      },
+      {
+        "key": "C",
+        "text": "運算子如果只有一個運算元則稱為「一元運算子」"
+      },
+      {
+        "key": "D",
+        "text": "運算式運算結果的資料型態將以運算元中資料型態最大的變數為主"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3,
+    "explanation": "「%」為取餘數運算子；將除法結果小數部分去掉（取整數商）的運算子是「//」。"
+  },
+  {
+    "id": "adv_python_1_22",
+    "globalIndex": 22,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 22,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx=5.0\nx**=2\nprint(x)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "25.0"
+      },
+      {
+        "key": "B",
+        "text": "5.0"
+      },
+      {
+        "key": "C",
+        "text": "2.5"
+      },
+      {
+        "key": "D",
+        "text": "0.25"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "adv_python_1_23",
+    "globalIndex": 23,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 23,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx=5\nx&=2\nprint(x)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3,
+    "explanation": "5 的二進位為 101，2 的二進位為 010，按位元 AND (101 & 010) 結果為 0。"
+  },
+  {
+    "id": "adv_python_1_24",
+    "globalIndex": 24,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 24,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "有關 Python 資料型態的說明，下列何者正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "動態型別、強型別"
+      },
+      {
+        "key": "B",
+        "text": "靜態型別、弱型別"
+      },
+      {
+        "key": "C",
+        "text": "動態型別、弱型別"
+      },
+      {
+        "key": "D",
+        "text": "靜態型別、強型別"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "adv_python_1_25",
+    "globalIndex": 25,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 25,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nb='Hello, World!'\nprint(b[-5:-2])\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "orl"
+      },
+      {
+        "key": "B",
+        "text": "rld"
+      },
+      {
+        "key": "C",
+        "text": "Wor"
+      },
+      {
+        "key": "D",
+        "text": "ld!"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "adv_python_1_26",
+    "globalIndex": 26,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 26,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx=9\nprint(x**0.5)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "3.0"
+      },
+      {
+        "key": "B",
+        "text": "9.0"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4.500000"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "adv_python_1_27",
+    "globalIndex": 27,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 27,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nif 5 > 2.0:\n    print('True')\nelse:\n    print('False')\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "True"
+      },
+      {
+        "key": "B",
+        "text": "False"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "0"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "adv_python_1_28",
+    "globalIndex": 28,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 28,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nb='hello, world!'\nprint(b.upper())\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "HELLO, WORLD!"
+      },
+      {
+        "key": "B",
+        "text": "Hello, world!"
+      },
+      {
+        "key": "C",
+        "text": "Hello, WORLD!"
+      },
+      {
+        "key": "D",
+        "text": "Hello, world!"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "adv_python_1_29",
+    "globalIndex": 29,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 29,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於 Python 程式語言的註解，下列何者才是正確的作法？",
+    "options": [
+      {
+        "key": "A",
+        "text": "將註解放在任何一行的 # 符號之後"
+      },
+      {
+        "key": "B",
+        "text": "將註解放在第一行程式碼之前，用空白行隔開"
+      },
+      {
+        "key": "C",
+        "text": "將註解放在任何一行的 /* 和 */ 符號之間"
+      },
+      {
+        "key": "D",
+        "text": "將註解放在任何一行的 // 符號之後"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "adv_python_1_30",
+    "globalIndex": 30,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 30,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx=5\nprint(x*2)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "2x"
+      },
+      {
+        "key": "C",
+        "text": "5"
+      },
+      {
+        "key": "D",
+        "text": "error"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "adv_python_1_31",
+    "globalIndex": 31,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 31,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "當所要求開啟或寫入的檔案不存在時，系統會丟出底下何種例外？",
+    "options": [
+      {
+        "key": "A",
+        "text": "FileNotFoundError"
+      },
+      {
+        "key": "B",
+        "text": "TypeError"
+      },
+      {
+        "key": "C",
+        "text": "OverflowError"
+      },
+      {
+        "key": "D",
+        "text": "SystemError"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "adv_python_1_32",
+    "globalIndex": 32,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 32,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請寫出底下程式碼的輸出結果：\n```python\nd3={\"name\":\"Axel\",\"weight\":'80KG'}\nd4={\"weight\":\"75KG\", \"height\":'185cm'}\nd3.update(d4)\nprint(d3)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "{'name': 'Axel', 'weight': '75KG', 'height': '185cm'}"
+      },
+      {
+        "key": "B",
+        "text": "{'name': 'Axel', 'weight': '80KG' }"
+      },
+      {
+        "key": "C",
+        "text": "{'name': 'Axel', 'height': '185cm'}"
+      },
+      {
+        "key": "D",
+        "text": "{'name': 'Axel', 'weight': '80KG', 'height': '185cm'}"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "adv_python_1_33",
+    "globalIndex": 33,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 33,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "對於 try/except 的描述，何者正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "try 敘述是用來捕捉例外"
+      },
+      {
+        "key": "B",
+        "text": "無論有無例外，皆會將程式執行完畢"
+      },
+      {
+        "key": "C",
+        "text": "except 指令只能指定一個例外型別"
+      },
+      {
+        "key": "D",
+        "text": "無論有無例外引發，else 指令所形成的區段一定會被執行"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "adv_python_1_34",
+    "globalIndex": 34,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 34,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx=5.0\nx-=1\nprint(x)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "4.0"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "41"
+      },
+      {
+        "key": "D",
+        "text": "error"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "adv_python_1_35",
+    "globalIndex": 35,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 35,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nprint(5.0/2)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "2.5"
+      },
+      {
+        "key": "B",
+        "text": "2.500000"
+      },
+      {
+        "key": "C",
+        "text": "2.0"
+      },
+      {
+        "key": "D",
+        "text": "3.0"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "adv_python_1_36",
+    "globalIndex": 36,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 36,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nprint(5*2)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "5*2"
+      },
+      {
+        "key": "C",
+        "text": "10.0"
+      },
+      {
+        "key": "D",
+        "text": "error"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "adv_python_1_37",
+    "globalIndex": 37,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 37,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "有關 Python 變數命名與指派，下列何者有誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用變數時要事先宣告其資料型態"
+      },
+      {
+        "key": "B",
+        "text": "每個變數有其資料型態"
+      },
+      {
+        "key": "C",
+        "text": "變數的值是使用等號（=）來指派"
+      },
+      {
+        "key": "D",
+        "text": "Python 是區分大小寫的語言"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "adv_python_1_38",
+    "globalIndex": 38,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 38,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nprint(5.000000//2.000000)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "2.0"
+      },
+      {
+        "key": "B",
+        "text": "2.5"
+      },
+      {
+        "key": "C",
+        "text": "2.500000"
+      },
+      {
+        "key": "D",
+        "text": "3.0"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "adv_python_1_39",
+    "globalIndex": 39,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 39,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "第一科技軟體公司聘請你成為在程式開發團隊中程式設計部門的實習生，你必須撰寫一支程式要求使用者提供一個值，即使使用者輸入了小數，該值也必須轉換為整數來進行計算，你需要編寫程式碼以符合要求，你應該使用哪個程式碼片段？",
+    "options": [
+      {
+        "key": "A",
+        "text": "totalItemS = int(input(\" 請輸入一個數值 ? \"))"
+      },
+      {
+        "key": "B",
+        "text": "totalItemS = input(\" 請輸入一個數值 ? \")"
+      },
+      {
+        "key": "C",
+        "text": "totalItemS = float(input(\" 請輸入一個數值 ? \"))"
+      },
+      {
+        "key": "D",
+        "text": "totalItemS = Str(input(\" 請輸入一個數值 ? \"))"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "adv_python_1_40",
+    "globalIndex": 40,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 40,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "要新建二進位檔案，就是把 open()方法的 mode 參數加入哪一個參數？",
+    "options": [
+      {
+        "key": "A",
+        "text": "b"
+      },
+      {
+        "key": "B",
+        "text": "t"
+      },
+      {
+        "key": "C",
+        "text": "m"
+      },
+      {
+        "key": "D",
+        "text": "h"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "adv_python_1_41",
+    "globalIndex": 41,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 41,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nprint(5.0*'abc')\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "error"
+      },
+      {
+        "key": "B",
+        "text": "abcabcabcabcabc"
+      },
+      {
+        "key": "C",
+        "text": "5.0*'abc'"
+      },
+      {
+        "key": "D",
+        "text": "5.0abc"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6,
+    "explanation": "字串只能與整數 (int) 相乘重複，與浮點數 (float) 相乘會引發 TypeError。"
+  },
+  {
+    "id": "adv_python_1_42",
+    "globalIndex": 42,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 42,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問以下程式會輸出什麼結果？\n```python\nprint('1.0'+'2.0')\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.02.0"
+      },
+      {
+        "key": "B",
+        "text": "3.0"
+      },
+      {
+        "key": "C",
+        "text": "3.000000"
+      },
+      {
+        "key": "D",
+        "text": "error"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "adv_python_1_43",
+    "globalIndex": 43,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 43,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx=5\nprint(x*2.0)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "10.0"
+      },
+      {
+        "key": "B",
+        "text": "10.000000"
+      },
+      {
+        "key": "C",
+        "text": "x*2.0"
+      },
+      {
+        "key": "D",
+        "text": "2.0"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "adv_python_1_44",
+    "globalIndex": 44,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 44,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx='A'\nprint(x=='A')\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "True"
+      },
+      {
+        "key": "B",
+        "text": "False"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "0"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "adv_python_1_45",
+    "globalIndex": 45,
+    "examId": "adv_python",
+    "section": 1,
+    "sectionName": "第一份練習卷",
+    "number": 45,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx=5\nx|=2\nprint(x)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "7"
+      },
+      {
+        "key": "B",
+        "text": "6"
+      },
+      {
+        "key": "C",
+        "text": "5"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6,
+    "explanation": "5 (101) 與 2 (010) 做位元 OR 運算後為 111，即十進位的 7。"
+  },
+  {
+    "id": "adv_python_2_46",
+    "globalIndex": 46,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 46,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "你編寫了以下的程式碼：\n```python\nimport datetime\nd=datetime.datetime(2018,12,7)\nprint('{:%B-%d-%y}'.format(d))\nnum = 1854567.536\nprint('{:,.4f}'.format(num))\n```\n你執行程式。輸出的結果會是什麼？",
+    "options": [
+      {
+        "key": "A",
+        "text": "December-07-18\n1,854,567.5360"
+      },
+      {
+        "key": "B",
+        "text": "12-07-18\n1,854,567.5360"
+      },
+      {
+        "key": "C",
+        "text": "December-07-18\n1,854,567.536"
+      },
+      {
+        "key": "D",
+        "text": "December-07-2018\n1,854,567.5360"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_2_47",
+    "globalIndex": 47,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 47,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\ndef s(n):\n    p=1\n    for x in range(n,1,-1):\n        p=p*x\n    print(p)\ns(5)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "120"
+      },
+      {
+        "key": "B",
+        "text": "24"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "以上皆非"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1,
+    "explanation": "5 * 4 * 3 * 2 = 120。"
+  },
+  {
+    "id": "adv_python_2_48",
+    "globalIndex": 48,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 48,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "執行底下程式碼，輸出第一筆的資料內容為？\n```python\nlist = [5, 3, 7, 1, 6, 2 ,4]\nfor i in range(0,len(list)-1):\n    for j in range(0,len(list)-1-i):\n        if list[j] > list[j+1]:\n            list[j], list[j+1]=list[j+1],list[j]\n    print(list)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "[3, 5, 1, 6, 2, 4, 7]"
+      },
+      {
+        "key": "B",
+        "text": "[3, 1, 5, 2, 4, 6, 7]"
+      },
+      {
+        "key": "C",
+        "text": "[1, 3, 2, 4, 5, 6, 7]"
+      },
+      {
+        "key": "D",
+        "text": "[1, 2, 3, 4, 5, 6, 7]"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1,
+    "explanation": "氣泡排序第一輪 (i=0) 結束後，最大值 7 會移動到最後一位，串列變成 [3, 5, 1, 6, 2, 4, 7]。"
+  },
+  {
+    "id": "adv_python_2_49",
+    "globalIndex": 49,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 49,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nprint ( 'b' > 'a')\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "True"
+      },
+      {
+        "key": "B",
+        "text": "False"
+      },
+      {
+        "key": "C",
+        "text": "0"
+      },
+      {
+        "key": "D",
+        "text": "1"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "adv_python_2_50",
+    "globalIndex": 50,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 50,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\ndef add_numbers(a, b):\n    if not (isinstance(a, int) and isinstance(b, int)):\n        raise TypeError('輸入必需為數字')\n    return a + b\nprint(add_numbers(10, 20))\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "30"
+      },
+      {
+        "key": "B",
+        "text": "20"
+      },
+      {
+        "key": "C",
+        "text": "10"
+      },
+      {
+        "key": "D",
+        "text": "輸入必需為數字"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "adv_python_2_51",
+    "globalIndex": 51,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 51,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請寫出底下程式碼的執行結果：\n```python\na='Thanks to the flexibility of Python'\nprint(sorted(a.split(),key=str.upper))\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "['flexibility', 'of', 'Python', 'Thanks', 'the', 'to']"
+      },
+      {
+        "key": "B",
+        "text": "['Python', 'Thanks', 'flexibility', 'of', 'the', 'to']"
+      },
+      {
+        "key": "C",
+        "text": "顯示執行錯誤"
+      },
+      {
+        "key": "D",
+        "text": "以上皆非"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2,
+    "explanation": "指定 key=str.upper 後會忽略大小寫依字母順序排列，故為 flexibility, of, Python, Thanks, the, to。"
+  },
+  {
+    "id": "adv_python_2_52",
+    "globalIndex": 52,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 52,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\ndef s(n):\n    p=1\n    for x in range(n,0,-1):\n        p=p*x\n    print(p)\ns(5)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "120"
+      },
+      {
+        "key": "B",
+        "text": "24"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "以上皆非"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "adv_python_2_53",
+    "globalIndex": 53,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 53,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nlst=['apple','banana','cherry']\nlst.pop()\nprint(lst[0])\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "apple"
+      },
+      {
+        "key": "B",
+        "text": "banana"
+      },
+      {
+        "key": "C",
+        "text": "cherry"
+      },
+      {
+        "key": "D",
+        "text": "''"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "adv_python_2_54",
+    "globalIndex": 54,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 54,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nlst=['apple', 'banana', 'cherry']\nprint('apple' in lst)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "True"
+      },
+      {
+        "key": "B",
+        "text": "False"
+      },
+      {
+        "key": "C",
+        "text": "0"
+      },
+      {
+        "key": "D",
+        "text": "1"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "adv_python_2_55",
+    "globalIndex": 55,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 55,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nlst=['apple','banana','cherry']\nlst.append('tomato')\nlst.remove('apple')\nprint(len(lst))\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "adv_python_2_56",
+    "globalIndex": 56,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 56,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於 tuple 序對資料型態的陳述，下列何者不正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "序對內的元素可以用 [] 運算子來改變元素的值"
+      },
+      {
+        "key": "B",
+        "text": "序對可以存放不同資料型態的元素"
+      },
+      {
+        "key": "C",
+        "text": "tuple 是有序物件"
+      },
+      {
+        "key": "D",
+        "text": "「*」運算子可以複製序對的元素成多個"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3,
+    "explanation": "tuple 為不可變 (immutable) 物件，無法透過 [] 指定修改其元素值。"
+  },
+  {
+    "id": "adv_python_2_57",
+    "globalIndex": 57,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 57,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要查詢 Python 版本或作業系統平台，則需先匯入底下哪個模組？",
+    "options": [
+      {
+        "key": "A",
+        "text": "import sys"
+      },
+      {
+        "key": "B",
+        "text": "import os"
+      },
+      {
+        "key": "C",
+        "text": "import random"
+      },
+      {
+        "key": "D",
+        "text": "import math"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "adv_python_2_58",
+    "globalIndex": 58,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 58,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\nfor x in range(1,9):\n    if x%3==0:\n        continue\n    print(x,end=\"\")\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "9"
+      },
+      {
+        "key": "D",
+        "text": "124578"
+      }
+    ],
+    "answer": "D",
+    "images": [],
+    "page": 3,
+    "explanation": "程式於 1~8 迴圈中跳過 3 的倍數 (3、6) 並連續不換行輸出，實際執行結果為 124578（選項 D）。註：原練習卷 PDF 題號旁誤植為【 A 】。"
+  },
+  {
+    "id": "adv_python_2_59",
+    "globalIndex": 59,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 59,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "你為你的公司開發了 Python 應用程式，一個名為 books 的清單包含 1000 種書籍，你需要分割這個清單，顯示由第二本書開始到最後，中間間隔 1 本書籍，你應該使用哪個程式碼？",
+    "options": [
+      {
+        "key": "A",
+        "text": "books [1::2]"
+      },
+      {
+        "key": "B",
+        "text": "books [2:2]"
+      },
+      {
+        "key": "C",
+        "text": "books [::2]"
+      },
+      {
+        "key": "D",
+        "text": "books [1:2]"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "adv_python_2_60",
+    "globalIndex": 60,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 60,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nlst=['apple','banana','cherry']\ndel lst[:]\nprint(lst)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "[]"
+      },
+      {
+        "key": "B",
+        "text": "'apple'"
+      },
+      {
+        "key": "C",
+        "text": "'banana'"
+      },
+      {
+        "key": "D",
+        "text": "[' ']"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "adv_python_2_61",
+    "globalIndex": 61,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 61,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\nsum=0\nx=3\nwhile x<10:\n    sum=sum+x\n    x=x+2\nprint(sum)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "24"
+      },
+      {
+        "key": "B",
+        "text": "25"
+      },
+      {
+        "key": "C",
+        "text": "20"
+      },
+      {
+        "key": "D",
+        "text": "26"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4,
+    "explanation": "x 依序為 3、5、7、9，總和 3 + 5 + 7 + 9 = 24。"
+  },
+  {
+    "id": "adv_python_2_62",
+    "globalIndex": 62,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 62,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\nfor x in range(1, 10):\n    for y in range(1, 10):\n        x += y\nprint(x)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "54"
+      },
+      {
+        "key": "B",
+        "text": "55"
+      },
+      {
+        "key": "C",
+        "text": "99"
+      },
+      {
+        "key": "D",
+        "text": "100"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4,
+    "explanation": "最後一輪外層迴圈 x 從 9 開始，內層 y 由 1 加到 9 (總和 45)，故最終 x = 9 + 45 = 54。"
+  },
+  {
+    "id": "adv_python_2_63",
+    "globalIndex": 63,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 63,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\ndef fun(a,b):\n    for c in range(a,2,-1):\n        if (a%c==0 and b%c==0):\n            break\n    print(c)\nfun(10, 15)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "5"
+      },
+      {
+        "key": "B",
+        "text": "10"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "30"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4,
+    "explanation": "尋找 10 與 15 的最大公因數，c 由 10 遞減至 5 時同時整除 10 與 15 並跳出迴圈，印出 5。"
+  },
+  {
+    "id": "adv_python_2_64",
+    "globalIndex": 64,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 64,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，最後 k 值會為多少？\n```python\nk=10\nwhile k<=13:\n    k+=1\nprint(k)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "14"
+      },
+      {
+        "key": "B",
+        "text": "12"
+      },
+      {
+        "key": "C",
+        "text": "13"
+      },
+      {
+        "key": "D",
+        "text": "10"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "adv_python_2_65",
+    "globalIndex": 65,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 65,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於模組與套件的說明，下列何者有誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "如果要一次匯入多個套件，則必須以分號（;）隔開不同的套件名稱"
+      },
+      {
+        "key": "B",
+        "text": "模組是一個「*.py」檔案"
+      },
+      {
+        "key": "C",
+        "text": "多個模組組合在一起還能產生套件"
+      },
+      {
+        "key": "D",
+        "text": "擁有「__init__.py」檔案的目錄就會被視為一個套件"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5,
+    "explanation": "一次匯入多個模組/套件時應以逗號（,）分隔，而非分號（;）。"
+  },
+  {
+    "id": "adv_python_2_66",
+    "globalIndex": 66,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 66,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nx, y = 4, 3\nresult = x * x + 2 * x * y + y * y\nprint('({} + {}) ^ 2) = {}'.format(x, y, result))\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "(4 + 3) ^ 2) = 49"
+      },
+      {
+        "key": "B",
+        "text": "({4} + {3}) ^ 2) = {49}"
+      },
+      {
+        "key": "C",
+        "text": "(3.0 + 4.0) ^ 2.0) = 49.0"
+      },
+      {
+        "key": "D",
+        "text": "({3} + {4}) ^ 2) = {49}"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "adv_python_2_67",
+    "globalIndex": 67,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 67,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nlst=['apple', 'banana', 'cherry']\nprint('apple' in lst[1:2])\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "False"
+      },
+      {
+        "key": "B",
+        "text": "True"
+      },
+      {
+        "key": "C",
+        "text": "0"
+      },
+      {
+        "key": "D",
+        "text": "1"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5,
+    "explanation": "lst[1:2] 為 ['banana']，其中不包含 'apple'，故輸出 False。"
+  },
+  {
+    "id": "adv_python_2_68",
+    "globalIndex": 68,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 68,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\nfor x in range(1,6):\n    for y in range(1,x):\n        print(\"*\",end=\"\")\n    print(\"\")\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "```text\n(首行空白)\n*\n**\n***\n****\n```"
+      },
+      {
+        "key": "B",
+        "text": "```text\n*\n**\n***\n****\n```"
+      },
+      {
+        "key": "C",
+        "text": "```text\n*\n**\n***\n****\n*****\n```"
+      },
+      {
+        "key": "D",
+        "text": "```text\n*\n**\n***\n****\n*****\n```"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5,
+    "explanation": "當 x=1 時，range(1, 1) 為空，只執行 print(\"\") 產生首行空白，接著 x=2~5 分別印出 1 到 4 顆星。"
+  },
+  {
+    "id": "adv_python_2_69",
+    "globalIndex": 69,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 69,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，哪個選項不可能輸出？\n```python\nfor x in range(1,9):\n    if x%3==0:\n        continue\n    print(x)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "6"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "8"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "adv_python_2_70",
+    "globalIndex": 70,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 70,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果若為『現在日期與時間 : Sun Dec 15 09:22:41 2019』，第二行空格應填入哪一個字元？\n```python\nimport time\nprint(\"現在日期與時間:\", time.strftime(\"%   \"))\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "c"
+      },
+      {
+        "key": "B",
+        "text": "C"
+      },
+      {
+        "key": "C",
+        "text": "n"
+      },
+      {
+        "key": "D",
+        "text": "N"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "adv_python_2_71",
+    "globalIndex": 71,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 71,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\nfor x in range(1,6):\n    for y in range(0,x):\n        print(\"*\",end=\"\")\n    print(\"\")\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "```text\n*\n**\n***\n****\n*****\n```"
+      },
+      {
+        "key": "B",
+        "text": "```text\n*\n**\n***\n****\n```"
+      },
+      {
+        "key": "C",
+        "text": "```text\n(首行空白)\n*\n**\n***\n****\n```"
+      },
+      {
+        "key": "D",
+        "text": "```text\n*\n**\n***\n****\n*****\n```"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6,
+    "explanation": "內層迴圈 range(0, x) 在 x=1~5 時依序印出 1 到 5 顆星。"
+  },
+  {
+    "id": "adv_python_2_72",
+    "globalIndex": 72,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 72,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "下列哪個選項不是底下程式碼的執行結果：\n```python\nimport random\nfor x in range(10):\n    a = random.randint(1,99)\n    print(a,end=\" \")\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "以上皆非"
+      },
+      {
+        "key": "B",
+        "text": "25 50 55 75 42 32 58 93 83 99"
+      },
+      {
+        "key": "C",
+        "text": "49 92 83 30 51 19 13 15 52 51"
+      },
+      {
+        "key": "D",
+        "text": "19 84 92 90 64 61 57 88 73 73"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 6,
+    "explanation": "random.randint(1, 99) 每次產生 1~99 的整數（可重複），(B)、(C)、(D) 三組共 10 個數字皆在 1~99 範圍內，故皆為可能執行結果。"
+  },
+  {
+    "id": "adv_python_2_73",
+    "globalIndex": 73,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 73,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於 dict 字典資料型態的陳述，下列何者不正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "dict 字典中的 value 必須是不可變的資料型態"
+      },
+      {
+        "key": "B",
+        "text": "資料放置於大括號{}內"
+      },
+      {
+        "key": "C",
+        "text": "每一筆資料是一對 key:value"
+      },
+      {
+        "key": "D",
+        "text": "適用於序列型別的「切片」運算，在字典中就無法使用"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 7,
+    "explanation": "字典的 key 必須是不可變（可雜湊）的資料型態，而 value 可以是任何資料型態（包含可變的 list、dict 等）。"
+  },
+  {
+    "id": "adv_python_2_74",
+    "globalIndex": 74,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 74,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\nfor a in range(2, 5, -2):\n    print(a)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "不顯示任何內容"
+      },
+      {
+        "key": "B",
+        "text": "顯示錯誤"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 7
+  },
+  {
+    "id": "adv_python_2_75",
+    "globalIndex": 75,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 75,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請寫出底下程式碼的執行結果：\n```python\ndef fib(n): # 定義函數fib()\n    if n==0:\n        return 0 # 如果n=0 則傳回0\n    elif n==1 or n==2:\n        return 1\n    else: # 否則傳回fib(n-1)+fib(n-2)\n        return (fib(n-1)+fib(n-2))\nprint(fib(10))\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "55"
+      },
+      {
+        "key": "B",
+        "text": "45"
+      },
+      {
+        "key": "C",
+        "text": "50"
+      },
+      {
+        "key": "D",
+        "text": "66"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 7
+  },
+  {
+    "id": "adv_python_2_76",
+    "globalIndex": 76,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 76,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nlst=['apple', 'banana', 'cherry']\nprint(lst)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "['apple', 'banana', 'cherry']"
+      },
+      {
+        "key": "B",
+        "text": "'apple', 'banana', 'cherry'"
+      },
+      {
+        "key": "C",
+        "text": "lst"
+      },
+      {
+        "key": "D",
+        "text": "error"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 7
+  },
+  {
+    "id": "adv_python_2_77",
+    "globalIndex": 77,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 77,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\na=0\nwhile a<6:\n    a=a*2\nprint(a)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "無窮迴圈，不顯示任何內容"
+      },
+      {
+        "key": "B",
+        "text": "8"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "6"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 7,
+    "explanation": "a 初始為 0，0 * 2 永遠為 0，條件 a < 6 恆成立，造成無窮迴圈。"
+  },
+  {
+    "id": "adv_python_2_78",
+    "globalIndex": 78,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 78,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\nx=y=0\nwhile x<9:\n    x=x+2\n    while y<9:\n        y=y+3\nprint(y)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "9"
+      },
+      {
+        "key": "B",
+        "text": "10"
+      },
+      {
+        "key": "C",
+        "text": "11"
+      },
+      {
+        "key": "D",
+        "text": "以上皆非"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "adv_python_2_79",
+    "globalIndex": 79,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 79,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請寫出底下程式碼的執行結果：\n```python\ndef fun(n):\n    if(n==1):\n        return 1\n    else:\n        return n*fun(n-1)\nprint(fun(5))\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "120"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "1"
+      },
+      {
+        "key": "D",
+        "text": "以上皆非"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "adv_python_2_80",
+    "globalIndex": 80,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 80,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nlst=['apple','banana','cherry']\nprint(lst[-1])\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "cherry"
+      },
+      {
+        "key": "B",
+        "text": "''"
+      },
+      {
+        "key": "C",
+        "text": "'apple'"
+      },
+      {
+        "key": "D",
+        "text": "'banana'"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "adv_python_2_81",
+    "globalIndex": 81,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 81,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nlst=['apple','banana','cherry']\nlst.append('tomato')\nprint(len(lst))\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "1"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "adv_python_2_82",
+    "globalIndex": 82,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 82,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "試問下列程式碼中，輸出結果為？\n```python\nfor a in range(3):\n    print(a, end=\"\")\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "012"
+      },
+      {
+        "key": "B",
+        "text": "0123"
+      },
+      {
+        "key": "C",
+        "text": "```text\n0\n1\n2\n```"
+      },
+      {
+        "key": "D",
+        "text": "```text\n0\n1\n2\n3\n```"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "adv_python_2_83",
+    "globalIndex": 83,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 83,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nlst=['apple', 'banana', 'cherry']\nprint(lst[:1])\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "['apple']"
+      },
+      {
+        "key": "B",
+        "text": "'apple'"
+      },
+      {
+        "key": "C",
+        "text": "['cherry']"
+      },
+      {
+        "key": "D",
+        "text": "'cherry'"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "adv_python_2_84",
+    "globalIndex": 84,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 84,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "對於 for/in 迴圈的描述，何者不正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "遞增值預設加 2"
+      },
+      {
+        "key": "B",
+        "text": "巢狀迴圈架構，迴圈間不可交錯"
+      },
+      {
+        "key": "C",
+        "text": "計數器要有起始值和終止值"
+      },
+      {
+        "key": "D",
+        "text": "for 迴圈可以走訪任何序列項目"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 9,
+    "explanation": "range() 的遞增值（step）預設為 1，而非 2。"
+  },
+  {
+    "id": "adv_python_2_85",
+    "globalIndex": 85,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 85,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若要查詢目前工作資料夾路徑，或是取得文件大小，則需先匯入底下哪個模組？",
+    "options": [
+      {
+        "key": "A",
+        "text": "import os"
+      },
+      {
+        "key": "B",
+        "text": "import sys"
+      },
+      {
+        "key": "C",
+        "text": "import random"
+      },
+      {
+        "key": "D",
+        "text": "import math"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "adv_python_2_86",
+    "globalIndex": 86,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 86,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nprint ( '5' > 'a')\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "False"
+      },
+      {
+        "key": "B",
+        "text": "True"
+      },
+      {
+        "key": "C",
+        "text": "0"
+      },
+      {
+        "key": "D",
+        "text": "1"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 9,
+    "explanation": "字元比較依 ASCII 編碼，'5' 的 ASCII 碼為 53，'a' 為 97，故 '5' > 'a' 為 False。"
+  },
+  {
+    "id": "adv_python_2_87",
+    "globalIndex": 87,
+    "examId": "adv_python",
+    "section": 2,
+    "sectionName": "第二份練習卷",
+    "number": 87,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "以下程式會印出什麼結果？\n```python\nlst=['apple', 'banana', 'cherry']\nlst[0]='tomato'\nprint('apple' in lst)\n```",
+    "options": [
+      {
+        "key": "A",
+        "text": "False"
+      },
+      {
+        "key": "B",
+        "text": "True"
+      },
+      {
+        "key": "C",
+        "text": "0"
+      },
+      {
+        "key": "D",
+        "text": "1"
+      }
+    ],
+    "answer": "A",
+    "images": [],
+    "page": 9
+  }
+]

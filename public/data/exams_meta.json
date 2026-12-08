@@ -36,5 +36,28 @@
     ],
     "defaultTimeMinutes": 60,
     "passRate": 70
+  },
+  {
+    "id": "adv_python",
+    "title": "進階Python程式設計",
+    "subTitle": "第一、二份練習卷完整題庫 (共 87 題)",
+    "description": "完整收錄「進階Python程式設計」第一份與第二份練習卷單選題庫，涵蓋基本型別與運算子、字串與串列切片、字典與序對、迴圈與遞迴函式、模組套件與例外處理實務。",
+    "badge": "進階Python",
+    "color": "amber",
+    "totalQuestions": 87,
+    "sections": [
+      {
+        "id": 1,
+        "name": "第一份練習卷 (45題)",
+        "count": 45
+      },
+      {
+        "id": 2,
+        "name": "第二份練習卷 (42題)",
+        "count": 42
+      }
+    ],
+    "defaultTimeMinutes": 50,
+    "passRate": 70
   }
 ]

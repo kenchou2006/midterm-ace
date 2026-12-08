@@ -9,6 +9,7 @@ import {
 import { RawToeicWord, generateToeicQuestions, playSpeech } from '../utils/toeicGenerator';
 import { resolveAssetUrl } from '../utils/asset';
 import { normalizeAnswer, formatDisplayAnswer, deduplicateOptions } from '../utils/answerHelper';
+import { FormattedText } from './FormattedText';
 import { 
   Eye, 
   EyeOff, 
@@ -525,9 +526,9 @@ export const StudyBrowseView: React.FC<StudyBrowseViewProps> = ({
 
                 {/* Question Text */}
                 <div className="mb-5">
-                  <h4 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white leading-relaxed whitespace-pre-wrap font-sans">
-                    {q.question}
-                  </h4>
+                  <div className="text-sm sm:text-base font-bold text-slate-900 dark:text-white leading-relaxed font-sans">
+                    <FormattedText text={q.question} />
+                  </div>
                 </div>
 
                 {/* Question Images */}
@@ -581,8 +582,8 @@ export const StudyBrowseView: React.FC<StudyBrowseViewProps> = ({
                         </div>
 
                         {/* Option Text */}
-                        <div className="flex-1 pt-0.5 whitespace-pre-wrap leading-relaxed">
-                          {opt.text}
+                        <div className="flex-1 min-w-0 pt-0.5 leading-relaxed">
+                          <FormattedText text={opt.text} />
                         </div>
 
                         {/* Correct badge */}
@@ -607,11 +608,14 @@ export const StudyBrowseView: React.FC<StudyBrowseViewProps> = ({
                         <span className="font-mono font-black text-sm text-emerald-700 dark:text-emerald-300 bg-emerald-100 dark:bg-emerald-900 px-2 py-0.5 rounded-md">
                           【 {formatDisplayAnswer(q.answer)} 】
                         </span>
-                        {safeOptions.filter(o => ansKeySet.has(o.key)).map(o => (
-                          <span key={o.key} className="hidden sm:inline text-xs text-emerald-800 dark:text-emerald-300">
-                            {o.text.length > 30 ? o.text.substring(0, 30) + '...' : o.text}
-                          </span>
-                        ))}
+                        {safeOptions.filter(o => ansKeySet.has(o.key)).map(o => {
+                          const compactText = o.text.replace(/\s+/g, ' ').trim();
+                          return (
+                            <span key={o.key} className="hidden sm:inline text-xs text-emerald-800 dark:text-emerald-300">
+                              {compactText.length > 30 ? compactText.substring(0, 30) + '...' : compactText}
+                            </span>
+                          );
+                        })}
                       </div>
                     ) : (
                       <button

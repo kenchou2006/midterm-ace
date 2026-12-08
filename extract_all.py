@@ -11,9 +11,10 @@ except ImportError:
     except ImportError:
         meta_path = os.path.join('public', 'data', 'exams_meta.json')
         data_path = os.path.join('public', 'data', 'net_mgmt.json')
-        if os.path.exists(meta_path) and os.path.exists(data_path):
+        py_data_path = os.path.join('public', 'data', 'adv_python.json')
+        if os.path.exists(meta_path) and os.path.exists(data_path) and os.path.exists(py_data_path):
             print("[Notice] Missing Python dependency: pymupdf")
-            print("[Notice] Using existing pre-compiled question bank in public/data/. Skipping re-extraction.")
+            print("[Notice] Using existing pre-compiled question banks in public/data/. Skipping re-extraction.")
             sys.exit(0)
         else:
             print("[Error] Missing required Python package: pymupdf", file=sys.stderr)
@@ -191,6 +192,35 @@ def main():
             'passRate': 70,
         }
     ]
+
+    adv_python_path = os.path.join('public', 'data', 'adv_python.json')
+    if os.path.exists(adv_python_path):
+        with open(adv_python_path, 'r', encoding='utf-8') as f:
+            py_questions = json.load(f)
+        py_sec_defs = {
+            1: '第一份練習卷',
+            2: '第二份練習卷',
+        }
+        py_sections_meta = []
+        for sec_id, sec_name in py_sec_defs.items():
+            count = len([q for q in py_questions if q.get('section') == sec_id])
+            py_sections_meta.append({
+                'id': sec_id,
+                'name': f'{sec_name} ({count}題)',
+                'count': count,
+            })
+        exams_meta.append({
+            'id': 'adv_python',
+            'title': '進階Python程式設計',
+            'subTitle': f'第一、二份練習卷完整題庫 (共 {len(py_questions)} 題)',
+            'description': '完整收錄「進階Python程式設計」第一份與第二份練習卷單選題庫，涵蓋基本型別與運算子、字串與串列切片、字典與序對、迴圈與遞迴函式、模組套件與例外處理實務。',
+            'badge': '進階Python',
+            'color': 'amber',
+            'totalQuestions': len(py_questions),
+            'sections': py_sections_meta,
+            'defaultTimeMinutes': 50,
+            'passRate': 70,
+        })
 
     with open(os.path.join('public', 'data', 'exams_meta.json'), 'w', encoding='utf-8') as f:
         json.dump(exams_meta, f, ensure_ascii=False, indent=2)

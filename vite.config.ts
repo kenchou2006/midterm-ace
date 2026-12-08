@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'node:fs'
 import path from 'node:path'
 
-const APP_VERSION = '2.2.0'
+const APP_VERSION = '2.3.0'
 const BUILD_TIME = Date.now()
 
 function versionPlugin() {
@@ -16,10 +16,10 @@ function versionPlugin() {
         buildTime: BUILD_TIME,
         buildDate: new Date().toLocaleString('zh-TW', { timeZone: 'Asia/Taipei' }),
         features: [
-          '清除舊題庫並更新為網路管理實務 (1110112) 完整 308 題庫',
-          '先看題目題號浮動目錄視窗',
-          '向下滾動自動收合頂部導覽列',
-          '開機與回到網頁自動檢查最新版本'
+          '新增「進階Python程式設計」第一、二份練習卷共 87 題完整題庫',
+          '題目與選項支援 Python 程式碼區塊高亮排版顯示',
+          '收錄「網路管理實務 (1110112)」完整 308 題庫',
+          '先看題目題號浮動目錄視窗與自動版本更新檢查'
         ]
       }
       const versionFile = path.resolve(__dirname, 'public/version.json')
@@ -51,7 +51,7 @@ export default defineConfig({
       manifest: {
         name: 'MidtermAce | 期中證照模擬測驗與刷題系統',
         short_name: 'MidtermAce',
-        description: '支援 網路管理實務 (1110112) 之全功能離線模擬測驗與刷題系統',
+        description: '支援 網路管理實務 與 進階Python程式設計 之全功能離線模擬測驗與刷題系統',
         theme_color: '#2563eb',
         background_color: '#f8fafc',
         display: 'standalone',
