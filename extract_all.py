@@ -2,6 +2,8 @@ import sys
 import os
 import re
 import json
+import zipfile
+import xml.etree.ElementTree as ET
 
 try:
     import pymupdf as fitz
@@ -9,20 +11,11 @@ except ImportError:
     try:
         import fitz
     except ImportError:
-        meta_path = os.path.join('public', 'data', 'exams_meta.json')
-        data_path = os.path.join('public', 'data', 'net_mgmt.json')
-        py_data_path = os.path.join('public', 'data', 'adv_python.json')
-        if os.path.exists(meta_path) and os.path.exists(data_path) and os.path.exists(py_data_path):
-            print("[Notice] Missing Python dependency: pymupdf")
-            print("[Notice] Using existing pre-compiled question banks in public/data/. Skipping re-extraction.")
-            sys.exit(0)
-        else:
-            print("[Error] Missing required Python package: pymupdf", file=sys.stderr)
-            print("Please install it with: pip install -r requirements.txt", file=sys.stderr)
-            sys.exit(1)
+        fitz = None
 
 RAW_DIR = '題庫原檔'
 PDF_FILENAME = '網路管理實務-1110112.pdf'
+IOT_PPTX_FILENAME = '物聯網智慧應用及技術｜進階 100 題案例詳解.pptx'
 
 SECTION_DEFS = {
     1: '第一部分：網路架構、OSI 模型與傳輸媒體',
@@ -30,6 +23,22 @@ SECTION_DEFS = {
     3: '第三部分：網路設備、無線網路與應用服務',
     4: '第四部分：網路安全、加解密與防火牆防護',
     5: '第五部分：網路故障排除、SNMP 管理與維運實務',
+}
+
+IOT_SECTION_DEFS = {
+    1: '第一部分：感測與控制',
+    2: '第二部分：資料與通訊',
+    3: '第三部分：網路與識別',
+    4: '第四部分：能源與交通',
+    5: '第五部分：營運與決策',
+}
+
+IOT_DOMAIN_TO_SEC = {
+    '感測與控制': 1,
+    '資料與通訊': 2,
+    '網路與識別': 3,
+    '能源與交通': 4,
+    '營運與決策': 5,
 }
 
 
@@ -161,13 +170,156 @@ def extract_network_management():
     return questions
 
 
+def join_slide_lines(text: str) -> str:
+    """Join wrapped PPTX lines cleanly without inserting unwanted spaces in CJK text."""
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    result = ''
+    for line in lines:
+        result = smart_join(result, line)
+    return result
+
+
+def extract_iot_adv():
+    pptx_path = os.path.join(RAW_DIR, IOT_PPTX_FILENAME)
+    if not os.path.exists(pptx_path):
+        print(f"[Notice] Source PPTX not found: {pptx_path}. Skipping IoT advanced extraction.")
+        return None
+
+    print(f"--- Processing {IOT_PPTX_FILENAME} ---")
+    ns = {
+        'a': 'http://schemas.openxmlformats.org/drawingml/2006/main',
+        'p': 'http://schemas.openxmlformats.org/presentationml/2006/main',
+    }
+
+    questions = []
+    with zipfile.ZipFile(pptx_path) as z:
+        slides = sorted(
+            [n for n in z.namelist() if re.match(r'^ppt/slides/slide\d+\.xml$', n)],
+            key=lambda x: int(re.search(r'(\d+)', x).group(1)),
+        )
+
+        for idx, slide_name in enumerate(slides, 1):
+            root = ET.fromstring(z.read(slide_name))
+            sps = root.findall('./p:cSld/p:spTree/p:sp', ns)
+            if len(sps) < 18:
+                raise ValueError(f"Unexpected shape count ({len(sps)}) on slide {idx}")
+
+            def get_shape_text(sp_idx: int) -> str:
+                tx_body = sps[sp_idx].find('p:txBody', ns)
+                if tx_body is None:
+                    return ''
+                paras = [
+                    ''.join(t.text or '' for t in p.findall('.//a:t', ns))
+                    for p in tx_body.findall('a:p', ns)
+                ]
+                return '\n'.join(paras).strip()
+
+            case_header = get_shape_text(0)
+            m_case = re.match(r'^(案例\s*\d+)[\s\u3000]+(.+)$', case_header)
+            if not m_case:
+                raise ValueError(f"Unexpected case header on slide {idx}: {case_header!r}")
+            case_label = re.sub(r'\s+', ' ', m_case.group(1)).strip()
+            domain = m_case.group(2).strip()
+            if domain not in IOT_DOMAIN_TO_SEC:
+                raise ValueError(f"Unknown domain on slide {idx}: {domain!r}")
+            sec_id = IOT_DOMAIN_TO_SEC[domain]
+            sec_name = IOT_SECTION_DEFS[sec_id]
+
+            case_title = join_slide_lines(get_shape_text(1))
+            case_ctx = join_slide_lines(get_shape_text(2))
+
+            q_header = get_shape_text(3)
+            m_qh = re.match(r'^第\s*(\d+)\s*題[\s\u3000]+(單選|複選)$', q_header)
+            if not m_qh:
+                raise ValueError(f"Unexpected question header on slide {idx}: {q_header!r}")
+            q_type_raw = m_qh.group(2)
+            is_multi = q_type_raw == '複選'
+
+            topic_tag = join_slide_lines(get_shape_text(4))
+            stem = join_slide_lines(get_shape_text(5))
+
+            options = []
+            for label_idx, text_idx in ((6, 7), (8, 9), (10, 11), (12, 13)):
+                key = get_shape_text(label_idx).rstrip('.．').strip().upper()
+                opt_text = join_slide_lines(get_shape_text(text_idx))
+                if not key or not opt_text:
+                    raise ValueError(f"Missing option on slide {idx} (shapes {label_idx}/{text_idx})")
+                options.append({'key': key, 'text': opt_text})
+
+            ans_raw = get_shape_text(15)
+            ans_letters = sorted(set(re.findall(r'[A-E]', ans_raw.upper())))
+            if not ans_letters:
+                raise ValueError(f"Missing answer on slide {idx}: {ans_raw!r}")
+            if is_multi and len(ans_letters) < 2:
+                raise ValueError(f"Multiple-choice slide {idx} has fewer than 2 answers: {ans_raw!r}")
+            if not is_multi and len(ans_letters) != 1:
+                raise ValueError(f"Single-choice slide {idx} has !=1 answer: {ans_raw!r}")
+            ans_str = ''.join(ans_letters)
+
+            explanation = join_slide_lines(get_shape_text(17))
+
+            # Extract embedded table as Markdown table
+            tbl_md = ''
+            tbls = root.findall('.//a:tbl', ns)
+            if tbls:
+                rows = []
+                for tr in tbls[0].findall('a:tr', ns):
+                    cells = [
+                        re.sub(r'\s+', ' ', ''.join(t.text or '' for t in tc.findall('.//a:t', ns)).strip()).replace('|', '｜')
+                        for tc in tr.findall('a:tc', ns)
+                    ]
+                    if any(cells):
+                        rows.append(cells)
+                if len(rows) >= 2:
+                    header_line = '| ' + ' | '.join(rows[0]) + ' |'
+                    sep_line = '| ' + ' | '.join(['---'] * len(rows[0])) + ' |'
+                    body_lines = ['| ' + ' | '.join(r) + ' |' for r in rows[1:]]
+                    tbl_md = '\n'.join([header_line, sep_line, *body_lines])
+
+            parts = [f'【{case_label}｜{case_title}】（{topic_tag}）\n{case_ctx}']
+            if tbl_md:
+                parts.append(tbl_md)
+            parts.append(stem)
+            full_question = '\n\n'.join(parts)
+
+            questions.append({
+                'id': f'iot_adv_{sec_id}_{idx}',
+                'globalIndex': idx,
+                'examId': 'iot_adv',
+                'section': sec_id,
+                'sectionName': sec_name,
+                'number': idx,
+                'type': 'multiple' if is_multi else 'single',
+                'typeLabel': '複選題' if is_multi else '單選題',
+                'question': full_question,
+                'options': options,
+                'answer': ans_str,
+                'explanation': explanation,
+                'images': [],
+                'page': idx,
+            })
+
+    return questions
+
+
 def main():
     os.makedirs(os.path.join('public', 'data'), exist_ok=True)
-    questions = extract_network_management()
-    print(f"Extracted total: {len(questions)} questions.")
+    net_mgmt_path = os.path.join('public', 'data', 'net_mgmt.json')
 
-    with open(os.path.join('public', 'data', 'net_mgmt.json'), 'w', encoding='utf-8') as f:
-        json.dump(questions, f, ensure_ascii=False, indent=2)
+    if fitz is not None:
+        questions = extract_network_management()
+        print(f"Extracted total: {len(questions)} questions.")
+        with open(net_mgmt_path, 'w', encoding='utf-8') as f:
+            json.dump(questions, f, ensure_ascii=False, indent=2)
+    elif os.path.exists(net_mgmt_path):
+        print("[Notice] Missing Python dependency: pymupdf")
+        print("[Notice] Using existing pre-compiled public/data/net_mgmt.json.")
+        with open(net_mgmt_path, 'r', encoding='utf-8') as f:
+            questions = json.load(f)
+    else:
+        print("[Error] Missing required Python package: pymupdf", file=sys.stderr)
+        print("Please install it with: pip install -r requirements.txt", file=sys.stderr)
+        sys.exit(1)
 
     sections_meta = []
     for sec_id, sec_name in SECTION_DEFS.items():
@@ -222,10 +374,42 @@ def main():
             'passRate': 70,
         })
 
+    iot_adv_path = os.path.join('public', 'data', 'iot_adv.json')
+    iot_questions = extract_iot_adv()
+    if iot_questions is not None:
+        print(f"Extracted IoT advanced total: {len(iot_questions)} questions.")
+        with open(iot_adv_path, 'w', encoding='utf-8') as f:
+            json.dump(iot_questions, f, ensure_ascii=False, indent=2)
+    elif os.path.exists(iot_adv_path):
+        with open(iot_adv_path, 'r', encoding='utf-8') as f:
+            iot_questions = json.load(f)
+
+    if iot_questions:
+        iot_sections_meta = []
+        for sec_id, sec_name in IOT_SECTION_DEFS.items():
+            count = len([q for q in iot_questions if q.get('section') == sec_id])
+            iot_sections_meta.append({
+                'id': sec_id,
+                'name': f'{sec_name} ({count}題)',
+                'count': count,
+            })
+        exams_meta.append({
+            'id': 'iot_adv',
+            'title': '物聯網智慧應用及技術',
+            'subTitle': f'進階 100 題案例詳解 (共 {len(iot_questions)} 題)',
+            'description': '完整收錄「物聯網智慧應用及技術｜進階 100 題案例詳解」五大領域 20 個實務案例（70 題單選、30 題複選），內含數據表格與詳細解析，涵蓋感測與控制、資料與通訊、網路與識別、能源與交通、營運與決策。',
+            'badge': '物聯網進階',
+            'color': 'emerald',
+            'totalQuestions': len(iot_questions),
+            'sections': iot_sections_meta,
+            'defaultTimeMinutes': 60,
+            'passRate': 70,
+        })
+
     with open(os.path.join('public', 'data', 'exams_meta.json'), 'w', encoding='utf-8') as f:
         json.dump(exams_meta, f, ensure_ascii=False, indent=2)
 
-    print("Saved public/data/net_mgmt.json and public/data/exams_meta.json successfully!")
+    print("Saved question banks and public/data/exams_meta.json successfully!")
 
 
 if __name__ == '__main__':
