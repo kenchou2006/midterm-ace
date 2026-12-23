@@ -22,6 +22,27 @@ const parseTableCells = (line: string): string[] =>
   line.trim().slice(1, -1).split('|').map(c => c.trim());
 
 /**
+ * Renders inline backtick code spans (`...`) within a plain text string.
+ */
+const renderInlineCode = (text: string, keyPrefix: string): React.ReactNode => {
+  if (!text.includes('`')) return text;
+  const segments = text.split(/(`[^`\n]+`)/g);
+  return segments.map((seg, idx) => {
+    if (seg.startsWith('`') && seg.endsWith('`') && seg.length > 2) {
+      return (
+        <code
+          key={`${keyPrefix}-ic-${idx}`}
+          className="px-1.5 py-0.5 mx-0.5 rounded bg-slate-500/10 dark:bg-slate-400/15 border border-slate-500/20 dark:border-slate-400/25 font-mono text-[0.9em]"
+        >
+          {seg.slice(1, -1)}
+        </code>
+      );
+    }
+    return <React.Fragment key={`${keyPrefix}-it-${idx}`}>{seg}</React.Fragment>;
+  });
+};
+
+/**
  * Renders prose blocks containing optional Markdown tables alongside plain text.
  */
 const renderProseWithTables = (block: string, keyPrefix: string): React.ReactNode => {
@@ -35,7 +56,7 @@ const renderProseWithTables = (block: string, keyPrefix: string): React.ReactNod
     if (joined) {
       nodes.push(
         <div key={`${keyPrefix}-t-${nodes.length}`} className="whitespace-pre-wrap">
-          {joined}
+          {renderInlineCode(joined, `${keyPrefix}-t-${nodes.length}`)}
         </div>
       );
     }
@@ -70,7 +91,7 @@ const renderProseWithTables = (block: string, keyPrefix: string): React.ReactNod
                     key={cIdx}
                     className="px-3 py-2 font-bold text-slate-700 dark:text-slate-200 whitespace-nowrap border-r last:border-r-0 border-slate-200/80 dark:border-slate-700/80"
                   >
-                    {cell}
+                    {renderInlineCode(cell, `${keyPrefix}-th-${cIdx}`)}
                   </th>
                 ))}
               </tr>
@@ -90,7 +111,7 @@ const renderProseWithTables = (block: string, keyPrefix: string): React.ReactNod
                           : 'text-slate-700 dark:text-slate-300'
                       }`}
                     >
-                      {row[cIdx] ?? ''}
+                      {renderInlineCode(row[cIdx] ?? '', `${keyPrefix}-td-${rIdx}-${cIdx}`)}
                     </td>
                   ))}
                 </tr>
@@ -110,9 +131,9 @@ const renderProseWithTables = (block: string, keyPrefix: string): React.ReactNod
 };
 
 /**
- * Renders question or option text, converting fenced code blocks (```...```)
- * and Markdown tables into styled responsive blocks while preserving whitespace
- * in regular prose.
+ * Renders question or option text, converting fenced code blocks (```...```),
+ * inline code spans (`...`), and Markdown tables into styled responsive blocks
+ * while preserving whitespace in regular prose.
  */
 export const FormattedText: React.FC<FormattedTextProps> = ({
   text,
@@ -121,9 +142,18 @@ export const FormattedText: React.FC<FormattedTextProps> = ({
 }) => {
   const hasCode = text.includes('```');
   const hasPipe = text.includes('|');
+  const hasInlineCode = text.includes('`');
 
-  if (!hasCode && !hasPipe) {
+  if (!hasCode && !hasPipe && !hasInlineCode) {
     return <span className={`whitespace-pre-wrap ${className}`}>{text}</span>;
+  }
+
+  if (!hasCode && !hasPipe && hasInlineCode) {
+    return (
+      <span className={`whitespace-pre-wrap ${className}`}>
+        {renderInlineCode(text, 'inline')}
+      </span>
+    );
   }
 
   const parts = hasCode ? text.split(/(```[\s\S]*?```)/g) : [text];
@@ -151,7 +181,7 @@ export const FormattedText: React.FC<FormattedTextProps> = ({
         if (!trimmed.includes('|')) {
           return (
             <div key={idx} className="whitespace-pre-wrap">
-              {trimmed}
+              {renderInlineCode(trimmed, `p-${idx}`)}
             </div>
           );
         }

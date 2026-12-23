@@ -97,5 +97,28 @@
     ],
     "defaultTimeMinutes": 60,
     "passRate": 70
+  },
+  {
+    "id": "infosec",
+    "title": "資訊安全導論",
+    "subTitle": "115-1 平時考 1、2 完整題庫 (共 100 題)",
+    "description": "完整收錄致理科技大學「資訊安全導論」115-1 平時考1（資訊安全管理概論）與平時考2（資訊安全技術概論）單選題庫，涵蓋 C.I.A. 三要素、ISO/IEC 27001、風險管理與個資法、網路防禦、加解密與滲透測試實務。",
+    "badge": "資訊安全導論",
+    "color": "violet",
+    "totalQuestions": 100,
+    "sections": [
+      {
+        "id": 1,
+        "name": "平時考1：資訊安全管理概論 (50題)",
+        "count": 50
+      },
+      {
+        "id": 2,
+        "name": "平時考2：資訊安全技術概論 (50題)",
+        "count": 50
+      }
+    ],
+    "defaultTimeMinutes": 60,
+    "passRate": 70
   }
 ]

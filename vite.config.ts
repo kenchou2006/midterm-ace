@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'node:fs'
 import path from 'node:path'
 
-const APP_VERSION = '2.4.0'
+const APP_VERSION = '2.5.0'
 const BUILD_TIME = Date.now()
 
 function versionPlugin() {
@@ -16,9 +16,9 @@ function versionPlugin() {
         buildTime: BUILD_TIME,
         buildDate: new Date().toLocaleString('zh-TW', { timeZone: 'Asia/Taipei' }),
         features: [
-          '新增「物聯網智慧應用及技術」進階 100 題案例詳解題庫（含五大領域單複選與完整解析）',
-          '題目支援響應式 Markdown 數據表格排版，手機與桌面皆清晰易讀',
-          '收錄「網路管理實務 (1110112)」完整 308 題庫與「進階Python程式設計」87 題庫',
+          '新增「資訊安全導論」115-1 平時考 1、2 共 100 題完整題庫（管理概論與技術概論）',
+          '題目與選項支援行內程式碼（`code`）高亮排版，IP、指令與數據更清晰易讀',
+          '收錄「網路管理實務」(308題)、「進階Python程式設計」(87題) 與「物聯網智慧應用及技術」(100題)',
           '先看題目題號浮動目錄視窗與自動版本更新檢查'
         ]
       }
@@ -51,7 +51,7 @@ export default defineConfig({
       manifest: {
         name: 'MidtermAce | 期中證照模擬測驗與刷題系統',
         short_name: 'MidtermAce',
-        description: '支援 網路管理實務、進階Python程式設計 與 物聯網智慧應用及技術 之全功能離線模擬測驗與刷題系統',
+        description: '支援 網路管理實務、進階Python程式設計、物聯網智慧應用及技術 與 資訊安全導論 之全功能離線模擬測驗與刷題系統',
         theme_color: '#2563eb',
         background_color: '#f8fafc',
         display: 'standalone',
