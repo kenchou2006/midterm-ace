@@ -50,7 +50,7 @@ export const StudyBrowseView: React.FC<StudyBrowseViewProps> = ({
   rawToeicWords,
   bookmarks,
   onToggleBookmark,
-  initialExamId = 'net_mgmt',
+  initialExamId = 'adv_python',
   onStartQuizWithExam,
   onOpenImage,
   isHeaderVisible = true

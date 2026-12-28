@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'node:fs'
 import path from 'node:path'
 
-const APP_VERSION = '2.6.0'
+const APP_VERSION = '2.7.0'
 const BUILD_TIME = Date.now()
 
 function versionPlugin() {
@@ -16,9 +16,9 @@ function versionPlugin() {
         buildTime: BUILD_TIME,
         buildDate: new Date().toLocaleString('zh-TW', { timeZone: 'Asia/Taipei' }),
         features: [
-          '新增「資料庫管理系統」HW10 共 27 題題庫（SQL DDL、資料型態與關聯性限制）',
+          '移除「網路管理實務」題庫',
           '題目與選項支援行內程式碼（`code`）高亮排版，IP、指令與數據更清晰易讀',
-          '收錄「網路管理實務」(308題)、「進階Python程式設計」(87題) 與「物聯網智慧應用及技術」(100題)',
+          '收錄「進階Python程式設計」(87題)、「物聯網智慧應用及技術」(100題)、「資訊安全導論」(100題) 與「資料庫管理系統」(27題)',
           '先看題目題號浮動目錄視窗與自動版本更新檢查'
         ]
       }
@@ -51,7 +51,7 @@ export default defineConfig({
       manifest: {
         name: 'MidtermAce | 期中證照模擬測驗與刷題系統',
         short_name: 'MidtermAce',
-        description: '支援 網路管理實務、進階Python程式設計、物聯網智慧應用及技術 與 資訊安全導論 之全功能離線模擬測驗與刷題系統',
+        description: '支援 進階Python程式設計、物聯網智慧應用及技術、資訊安全導論 與 資料庫管理系統 之全功能離線模擬測驗與刷題系統',
         theme_color: '#2563eb',
         background_color: '#f8fafc',
         display: 'standalone',
