@@ -1,0 +1,901 @@
+[
+  {
+    "id": "dbms_1_1",
+    "globalIndex": 1,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 1,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "如果想利用SQL DDL語法建立一個名稱為Chihlee的資料表，下列語法何者正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "CREATE TABLE Chihlee (…)"
+      },
+      {
+        "key": "B",
+        "text": "ALTER DATABASE Chihlee (…)"
+      },
+      {
+        "key": "C",
+        "text": "DROP DATABASE Chihlee (…)"
+      },
+      {
+        "key": "D",
+        "text": "CREATE DATABASE Chihlee (…)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "建立資料表使用 CREATE TABLE；CREATE DATABASE 是建立資料庫。",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "dbms_1_2",
+    "globalIndex": 2,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 2,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若我們要在資料庫中新增一個欄位來儲存同學的姓名(可能有造字)，則應該要將資料類型設定為何種類型較適合？",
+    "options": [
+      {
+        "key": "A",
+        "text": "char"
+      },
+      {
+        "key": "B",
+        "text": "varchar"
+      },
+      {
+        "key": "C",
+        "text": "nvarchar"
+      },
+      {
+        "key": "D",
+        "text": "int"
+      }
+    ],
+    "answer": "C",
+    "explanation": "nvarchar 採 Unicode 編碼，可儲存造字與各國文字。",
+    "images": [],
+    "page": 1
+  },
+  {
+    "id": "dbms_1_3",
+    "globalIndex": 3,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 3,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若我們要在資料庫中新增一個欄位來儲存同學的身分證號(如：A123456789)，則應該要將資料類型設定為何種類型較適合？",
+    "options": [
+      {
+        "key": "A",
+        "text": "char"
+      },
+      {
+        "key": "B",
+        "text": "int"
+      },
+      {
+        "key": "C",
+        "text": "float"
+      },
+      {
+        "key": "D",
+        "text": "datetime"
+      }
+    ],
+    "answer": "A",
+    "explanation": "身分證號長度固定且含英文字母，適合用 char。",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "dbms_1_4",
+    "globalIndex": 4,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 4,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若我們要在資料庫中新增一個欄位來儲存同學的電話號碼(如：02-22576167)，則應該要將資料類型設定為何種類型較適合？",
+    "options": [
+      {
+        "key": "A",
+        "text": "char"
+      },
+      {
+        "key": "B",
+        "text": "int"
+      },
+      {
+        "key": "C",
+        "text": "float"
+      },
+      {
+        "key": "D",
+        "text": "datetime"
+      }
+    ],
+    "answer": "A",
+    "explanation": "電話號碼含連字號與開頭 0，應以字元型態儲存。",
+    "images": [],
+    "page": 2
+  },
+  {
+    "id": "dbms_1_5",
+    "globalIndex": 5,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 5,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若我們要在資料庫中新增一個欄位來儲存同學的出生年月日(如：1985-01-01)，則應該要將資料類型設定為何種類型較適合？",
+    "options": [
+      {
+        "key": "A",
+        "text": "char"
+      },
+      {
+        "key": "B",
+        "text": "int"
+      },
+      {
+        "key": "C",
+        "text": "float"
+      },
+      {
+        "key": "D",
+        "text": "date"
+      }
+    ],
+    "answer": "D",
+    "explanation": "日期資料使用 date 型態。",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "dbms_1_6",
+    "globalIndex": 6,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 6,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若我們要在資料庫中新增一個欄位來儲存同學的成績(如：90.50)，則應該要將資料類型設定為何種類型較適合？",
+    "options": [
+      {
+        "key": "A",
+        "text": "int"
+      },
+      {
+        "key": "B",
+        "text": "tinyint"
+      },
+      {
+        "key": "C",
+        "text": "money"
+      },
+      {
+        "key": "D",
+        "text": "numeric"
+      }
+    ],
+    "answer": "D",
+    "explanation": "含小數的精確數值使用 numeric（decimal）。",
+    "images": [],
+    "page": 3
+  },
+  {
+    "id": "dbms_1_7",
+    "globalIndex": 7,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 7,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若我們要在資料庫中新增一個欄位來儲存同學的學費金額(如：23,570)，允許使用者輸入資料時能以每三位數加上一個逗號的方式輸入，則應該要將資料類型設定為何種類型較適合？",
+    "options": [
+      {
+        "key": "A",
+        "text": "int"
+      },
+      {
+        "key": "B",
+        "text": "tinyint"
+      },
+      {
+        "key": "C",
+        "text": "money"
+      },
+      {
+        "key": "D",
+        "text": "numeric"
+      }
+    ],
+    "answer": "C",
+    "explanation": "money 型態允許以千分位逗號輸入貨幣金額。",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "dbms_1_8",
+    "globalIndex": 8,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 8,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "如果數字資料的範圍介於 -100 到 100 之間，則選擇數字類型中哪一種類型較適合？",
+    "options": [
+      {
+        "key": "A",
+        "text": "char"
+      },
+      {
+        "key": "B",
+        "text": "int"
+      },
+      {
+        "key": "C",
+        "text": "float"
+      },
+      {
+        "key": "D",
+        "text": "datetime"
+      }
+    ],
+    "answer": "B",
+    "explanation": "整數範圍且含負數，選項中以 int 最適合（char 為字元、datetime 為日期時間、float 為浮點數）。",
+    "images": [],
+    "page": 4
+  },
+  {
+    "id": "dbms_1_9",
+    "globalIndex": 9,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 9,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若希望輸入資料行(欄位)資料時，系統可以有預設值，我們可以在資料行屬性中何處做設定？",
+    "options": [
+      {
+        "key": "A",
+        "text": "允許NULL"
+      },
+      {
+        "key": "B",
+        "text": "長度"
+      },
+      {
+        "key": "C",
+        "text": "資料類型"
+      },
+      {
+        "key": "D",
+        "text": "預設值或繫結"
+      }
+    ],
+    "answer": "D",
+    "explanation": "在資料行屬性的「預設值或繫結」設定預設值。",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "dbms_1_10",
+    "globalIndex": 10,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 10,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "若希望輸入資料行(欄位)資料時，系統的預設值為輸入資料的當天日期，我們可以在資料行屬性中設定甚麼？",
+    "options": [
+      {
+        "key": "A",
+        "text": "DATE()"
+      },
+      {
+        "key": "B",
+        "text": "getday()"
+      },
+      {
+        "key": "C",
+        "text": "getdate()"
+      },
+      {
+        "key": "D",
+        "text": "getnow()"
+      }
+    ],
+    "answer": "C",
+    "explanation": "SQL Server 以 getdate() 取得目前日期時間。",
+    "images": [],
+    "page": 5
+  },
+  {
+    "id": "dbms_1_11",
+    "globalIndex": 11,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 11,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在建立資料表之間的關聯性時，我們會設定關聯性限制，即設定【外部索引鍵關聯性】視窗中【INSERT及UPDATE規格】下的【刪除規格】及【更新規格】，如果想設定在刪除(更新)資料的時，必須先刪除(更新)子資料表的資料，再刪父資料表的資料，應該設定為哪個選項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "沒有動作(NO ACTION)"
+      },
+      {
+        "key": "B",
+        "text": "重疊顯示(CASCADE)"
+      },
+      {
+        "key": "C",
+        "text": "設定為Null(SET NULL)"
+      },
+      {
+        "key": "D",
+        "text": "設定為預設值(SET DEFAULT)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "NO ACTION 會拒絕違反參考完整性的操作，須先處理子資料表。",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "dbms_1_12",
+    "globalIndex": 12,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 12,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在建立資料表之間的關聯性時，我們會設定關聯性限制，即設定【外部索引鍵關聯性】視窗中【INSERT及UPDATE規格】下的【刪除規格】及【更新規格】，若是希望刪除(更新)主索引鍵資料表(父資料表)的某個key值時，外部索引鍵資料表(子資料表)的key值也會一併被刪除(更新)應該設定為哪個選項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "沒有動作(NO ACTION)"
+      },
+      {
+        "key": "B",
+        "text": "重疊顯示(CASCADE)"
+      },
+      {
+        "key": "C",
+        "text": "設定為Null(SET NULL)"
+      },
+      {
+        "key": "D",
+        "text": "設定為預設值(SET DEFAULT)"
+      }
+    ],
+    "answer": "B",
+    "explanation": "CASCADE 為串聯刪除／更新。",
+    "images": [],
+    "page": 6
+  },
+  {
+    "id": "dbms_1_13",
+    "globalIndex": 13,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 13,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在建立資料表之間的關聯性時，我們會設定關聯性限制，即設定【外部索引鍵關聯性】視窗中【INSERT及UPDATE規格】下的【刪除規格】及【更新規格】，若是希望主索引鍵資料表(父資料表)的key值被刪除(更新)時，在外部索引鍵資料表(子資料表)的資料行不要一併被刪除(更新)，只要將該資料行的外部索引鍵設定為Null值，應該設定為哪個選項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "沒有動作(NO ACTION)"
+      },
+      {
+        "key": "B",
+        "text": "重疊顯示(CASCADE)"
+      },
+      {
+        "key": "C",
+        "text": "設定為Null(SET NULL)"
+      },
+      {
+        "key": "D",
+        "text": "設定為預設值(SET DEFAULT)"
+      }
+    ],
+    "answer": "C",
+    "explanation": "SET NULL 會把子資料表的外部索引鍵設為 NULL。",
+    "images": [],
+    "page": 7
+  },
+  {
+    "id": "dbms_1_14",
+    "globalIndex": 14,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 14,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "在建立資料表之間的關聯性時，我們會設定關聯性限制，即設定【外部索引鍵關聯性】視窗中【INSERT及UPDATE規格】下的【刪除規格】及【更新規格】，若是希望主索引鍵資料表(父資料表)的key值被刪除(更新)時，在外部索引鍵資料表(子資料表)的資料行不要一併被刪除(更新)，只要將該資料行的外部索引鍵設定為預設值，應該設定為哪個選項？",
+    "options": [
+      {
+        "key": "A",
+        "text": "沒有動作(NO ACTION)"
+      },
+      {
+        "key": "B",
+        "text": "重疊顯示(CASCADE)"
+      },
+      {
+        "key": "C",
+        "text": "設定為Null(SET NULL)"
+      },
+      {
+        "key": "D",
+        "text": "設定為預設值(SET DEFAULT)"
+      }
+    ],
+    "answer": "D",
+    "explanation": "SET DEFAULT 會把子資料表的外部索引鍵設為預設值。",
+    "images": [],
+    "page": 7
+  },
+  {
+    "id": "dbms_1_15",
+    "globalIndex": 15,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 15,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "利用【資料庫圖表】建立資料表關聯性時，下列哪個方法可以加入其他資料表？",
+    "options": [
+      {
+        "key": "A",
+        "text": "利用工具列上的【加入資料表】鈕"
+      },
+      {
+        "key": "B",
+        "text": "利用功能表上的【資料庫圖表】\\【加入資料表】選項"
+      },
+      {
+        "key": "C",
+        "text": "利用滑鼠在空白處按下右鍵，點選【加入資料表】選項"
+      },
+      {
+        "key": "D",
+        "text": "以上皆可"
+      }
+    ],
+    "answer": "D",
+    "explanation": "三種方式皆可加入資料表。",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "dbms_1_16",
+    "globalIndex": 16,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 16,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "建立資料表時，資料行定義(Column Definition)部分，可以是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "基本資料行定義"
+      },
+      {
+        "key": "B",
+        "text": "其他資料行導出"
+      },
+      {
+        "key": "C",
+        "text": "透過計算導出"
+      },
+      {
+        "key": "D",
+        "text": "以上皆是"
+      }
+    ],
+    "answer": "D",
+    "explanation": "資料行可為基本定義、由其他資料行導出或計算資料行。",
+    "images": [],
+    "page": 8
+  },
+  {
+    "id": "dbms_1_17",
+    "globalIndex": 17,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 17,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "建立資料表時，假如資料庫名稱為myDB，要建立的資料表為myTable，於建立資料表的語法中，資料表名稱表示方式下列何者正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "myDB.dbo.myTable"
+      },
+      {
+        "key": "B",
+        "text": "dbo.myTable"
+      },
+      {
+        "key": "C",
+        "text": "myTable"
+      },
+      {
+        "key": "D",
+        "text": "以上皆是"
+      }
+    ],
+    "answer": "D",
+    "explanation": "完整、省略資料庫名稱、僅資料表名稱的寫法皆正確。",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "dbms_1_18",
+    "globalIndex": 18,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 18,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "關於計算欄位(Computed Columns)的敘述，下列何者錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "是一種沒有儲存值的資料表欄位"
+      },
+      {
+        "key": "B",
+        "text": "它的值可能是使用同一筆記錄中，其他欄位建立的運算式計算而來"
+      },
+      {
+        "key": "C",
+        "text": "它可以指定DEFAULT、NOT NULL、NULL等欄位屬性和條件約束"
+      },
+      {
+        "key": "D",
+        "text": "它沒有真正儲存資料，而是從其他欄位計算出，所以是一種虛擬欄位"
+      }
+    ],
+    "answer": "C",
+    "explanation": "計算欄位的值由運算式決定，不能指定 DEFAULT 等條件。",
+    "images": [],
+    "page": 9
+  },
+  {
+    "id": "dbms_1_19",
+    "globalIndex": 19,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 19,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "建立資料表時，關於條件限制(Constraints)，的敘述，下列何者錯誤？",
+    "options": [
+      {
+        "key": "A",
+        "text": "可以定義欄位的檢查規則，檢查輸入資料是否允許存入資料表欄位"
+      },
+      {
+        "key": "B",
+        "text": "若主索引鍵(Primary Key)是由多個資料行所組成，限制條件可以在資料行定義中描述"
+      },
+      {
+        "key": "C",
+        "text": "針對單一欄位值的條件限制為資料行層級條件限制(Column-Constraints)"
+      },
+      {
+        "key": "D",
+        "text": "針對多個欄位值的條件限制為資料表層級條件限制(Table-Constraints)"
+      }
+    ],
+    "answer": "B",
+    "explanation": "多個資料行組成的主索引鍵須在資料表層級定義。",
+    "images": [],
+    "page": 10
+  },
+  {
+    "id": "dbms_1_20",
+    "globalIndex": 20,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 20,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "使用DDL的CREATE TABLE敘述來建立資料表時，必須先做資料庫切換動作，假如資料庫為myDB，切換資料庫語法何者正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "USE myDB"
+      },
+      {
+        "key": "B",
+        "text": "CALL myDB"
+      },
+      {
+        "key": "C",
+        "text": "Change myDB"
+      },
+      {
+        "key": "D",
+        "text": "TURN myDB"
+      }
+    ],
+    "answer": "A",
+    "explanation": "切換資料庫使用 USE。",
+    "images": [],
+    "page": 10
+  },
+  {
+    "id": "dbms_1_21",
+    "globalIndex": 21,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 21,
+    "type": "multiple",
+    "typeLabel": "複選題",
+    "question": "您正在開發一個SQL陳述式以建立資料表。請問哪兩個SQL關鍵字用於CREATE TABLE陳述式？(請選擇2個答案。)",
+    "options": [
+      {
+        "key": "A",
+        "text": "INSERT INTO"
+      },
+      {
+        "key": "B",
+        "text": "ORDER BY"
+      },
+      {
+        "key": "C",
+        "text": "PRIMARY KEY"
+      },
+      {
+        "key": "D",
+        "text": "CONSTRAINT"
+      }
+    ],
+    "answer": "CD",
+    "explanation": "INSERT INTO 與 ORDER BY 分別用於新增與排序資料。",
+    "images": [],
+    "page": 11
+  },
+  {
+    "id": "dbms_1_22",
+    "globalIndex": 22,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 22,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "有一個資料庫資料表儲存了學校出勤率的相關資訊。您的資料集定義如下:\n\n| StudentName | GradeLevel | DaysAbsent |\n| --- | --- | --- |\n| John | 12 | 2.5 |\n| Holly | 12 | 0 |\n| David | 12 | 3 |\n\n您有下列需求:\n\n- StudentName必須包含字元字串。\n- GradeLevel必須是整數。\n- DaysAbsent可以在小數點後面包含一位數字。\n\n可使用的資料型態是：\n(A)BIT　(B)DECIMAL　(C)VARCHAR　(D)DATETIME　(E)INT　(F)CHAR\n\nStudentName、GradeLevel及DaysAbsent的資料型態為何？",
+    "options": [
+      {
+        "key": "A",
+        "text": "C、E、B"
+      },
+      {
+        "key": "B",
+        "text": "C、B、E"
+      },
+      {
+        "key": "C",
+        "text": "F、E、B"
+      },
+      {
+        "key": "D",
+        "text": "A、B、B"
+      }
+    ],
+    "answer": "A",
+    "explanation": "姓名長度不定用 VARCHAR、年級用 INT、缺席天數含小數用 DECIMAL。",
+    "images": [],
+    "page": 11
+  },
+  {
+    "id": "dbms_1_23",
+    "globalIndex": 23,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 23,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "您刪除了Order資料表中的資料列。OrderItem資料表中的對應資料列也被自動刪除了。",
+    "options": [
+      {
+        "key": "A",
+        "text": "繼承法刪除(Inherited Delete)"
+      },
+      {
+        "key": "B",
+        "text": "函式法刪除(Functional Delete)"
+      },
+      {
+        "key": "C",
+        "text": "瀑布法刪除(Waterfall Delete)"
+      },
+      {
+        "key": "D",
+        "text": "串聯刪除(Cascade Delete)"
+      },
+      {
+        "key": "E",
+        "text": "骨牌法刪除(Domino Delete)"
+      }
+    ],
+    "answer": "D",
+    "explanation": "此為串聯刪除 (Cascade Delete)。",
+    "images": [],
+    "page": 12
+  },
+  {
+    "id": "dbms_1_24",
+    "globalIndex": 24,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 24,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "您刪除了Order資料表中的資料列。OrderItem資料表中的對應資料列也被自動刪除了。\n這是下列其中一種程序的範例：",
+    "options": [
+      {
+        "key": "A",
+        "text": "瀑布法刪除(Waterfall Delete)"
+      },
+      {
+        "key": "B",
+        "text": "骨牌法刪除(Domino Delete)"
+      },
+      {
+        "key": "C",
+        "text": "函式法刪除(Functional Delete)"
+      },
+      {
+        "key": "D",
+        "text": "繼承法刪除(Inherited Delete)"
+      },
+      {
+        "key": "E",
+        "text": "串聯刪除(Cascade Delete)"
+      }
+    ],
+    "answer": "E",
+    "explanation": "此為串聯刪除 (Cascade Delete)。",
+    "images": [],
+    "page": 12
+  },
+  {
+    "id": "dbms_1_25",
+    "globalIndex": 25,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 25,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "您正在建立一個名為Student的資料庫物件來儲存以下資料：\n\n| ID | Name | Age |\n| --- | --- | --- |\n| 1 | Rene | 18 |\n| 2 | Tia | 22 |\n| 3 | Oliver | 25 |\n\n請問您應該使用哪一個語法來建立物件？",
+    "options": [
+      {
+        "key": "A",
+        "text": "CREATE TABLE Student (ID INT, Name VARCHAR (100), Age INT)"
+      },
+      {
+        "key": "B",
+        "text": "CREATE TABLE (ID INT, Name VARCHAR (100), Age INT)"
+      },
+      {
+        "key": "C",
+        "text": "CREATE Student (ID INT, Name VARCHAR (100), Age INT)"
+      },
+      {
+        "key": "D",
+        "text": "CREATE (TABLE Student ID INT, Name VARCHAR (100), Age INT)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "正確語法為 CREATE TABLE 資料表名稱 (欄位定義…)。",
+    "images": [],
+    "page": 13
+  },
+  {
+    "id": "dbms_1_26",
+    "globalIndex": 26,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 26,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "您在某間咖啡廳工作。公司要求您設定網站來儲存購物費用。\n您需要建議公司在資料庫資料表中使用某種資料類型，以便根據收費金額執行財務函式。\n請問您應該建議使用哪一種資料類型？",
+    "options": [
+      {
+        "key": "A",
+        "text": "bit"
+      },
+      {
+        "key": "B",
+        "text": "decimal"
+      },
+      {
+        "key": "C",
+        "text": "binary"
+      },
+      {
+        "key": "D",
+        "text": "varchar"
+      }
+    ],
+    "answer": "B",
+    "explanation": "金額需精確數值運算，使用 decimal。",
+    "images": [],
+    "page": 13
+  },
+  {
+    "id": "dbms_1_27",
+    "globalIndex": 27,
+    "examId": "dbms",
+    "section": 1,
+    "sectionName": "HW10：SQL DDL、資料型態與關聯性限制",
+    "number": 27,
+    "type": "single",
+    "typeLabel": "單選題",
+    "question": "請問關聯式資料庫會使用哪一項功能來確保輸入資料行中的資料正確？",
+    "options": [
+      {
+        "key": "A",
+        "text": "屬性"
+      },
+      {
+        "key": "B",
+        "text": "主索引鍵"
+      },
+      {
+        "key": "C",
+        "text": "條件約束"
+      },
+      {
+        "key": "D",
+        "text": "索引"
+      }
+    ],
+    "answer": "C",
+    "explanation": "條件約束 (Constraint) 用來確保資料的正確性。",
+    "images": [],
+    "page": 14
+  }
+]

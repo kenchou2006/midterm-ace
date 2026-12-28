@@ -120,5 +120,23 @@
     ],
     "defaultTimeMinutes": 60,
     "passRate": 70
+  },
+  {
+    "id": "dbms",
+    "title": "資料庫管理系統",
+    "subTitle": "HW10 完整題庫 (共 27 題)",
+    "description": "收錄「資料庫管理系統（上）」HW10 單選與複選題庫，涵蓋 SQL DDL、資料型態選擇、預設值、外部索引鍵關聯性限制（CASCADE / SET NULL）與條件約束。",
+    "badge": "資料庫管理系統",
+    "color": "rose",
+    "totalQuestions": 27,
+    "sections": [
+      {
+        "id": 1,
+        "name": "HW10：SQL DDL、資料型態與關聯性限制 (27題)",
+        "count": 27
+      }
+    ],
+    "defaultTimeMinutes": 30,
+    "passRate": 60
   }
 ]
