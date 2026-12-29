@@ -427,6 +427,37 @@ def main():
             'passRate': 60,
         })
 
+    toeic_test1_path = os.path.join('public', 'data', 'toeic_test1.json')
+    if os.path.exists(toeic_test1_path):
+        with open(toeic_test1_path, 'r', encoding='utf-8') as f:
+            toeic_questions = json.load(f)
+        toeic_sec_defs = {
+            1: 'Part 5：句子填空',
+            2: 'Part 6：段落填空',
+            3: 'Part 7：單篇閱讀',
+            4: 'Part 7：多篇閱讀',
+        }
+        toeic_sections_meta = []
+        for sec_id, sec_name in toeic_sec_defs.items():
+            count = len([q for q in toeic_questions if q.get('section') == sec_id])
+            toeic_sections_meta.append({
+                'id': sec_id,
+                'name': f'{sec_name} ({count}題)',
+                'count': count,
+            })
+        exams_meta.append({
+            'id': 'toeic_test1',
+            'title': 'NEW TOEIC 模擬測驗 (I)',
+            'subTitle': f'Test 1 Reading 精選題庫 (共 {len(toeic_questions)} 題)',
+            'description': '收錄「NEW TOEIC 模擬測驗 (I)」Test 1 Reading 精選 30 題單選題與詳解，涵蓋 Part 5 句子填空、Part 6 段落填空、Part 7 單篇閱讀與多篇閱讀。',
+            'badge': 'TOEIC 閱讀',
+            'color': 'cyan',
+            'totalQuestions': len(toeic_questions),
+            'sections': toeic_sections_meta,
+            'defaultTimeMinutes': 35,
+            'passRate': 70,
+        })
+
     with open(os.path.join('public', 'data', 'exams_meta.json'), 'w', encoding='utf-8') as f:
         json.dump(exams_meta, f, ensure_ascii=False, indent=2)
 
