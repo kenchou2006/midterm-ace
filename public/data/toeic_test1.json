@@ -272,7 +272,7 @@
     "number": 135,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Internal Job Posting — Research Coordinator]\nContext: The HR department posted an internal opening for a Research Coordinator responsible for organizing R&D materials.\n\n135. The job involves sorting, cataloging, and filing all data [135] by the R&D staff.",
+    "question": "135. Choose the best answer for blank [135] in the notice below.",
     "options": [
       {
         "key": "A",
@@ -293,7 +293,9 @@
     ],
     "answer": "A",
     "explanation": "資料是「被研發人員蒐集的」，原限定關係子句 `that is collected by the R&D staff` 省略 `that is` 後，保留過去分詞 `collected` 修飾 `data`。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p6_135_138.jpg"
+    ],
     "page": 2
   },
   {
@@ -305,7 +307,7 @@
     "number": 136,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Internal Job Posting — Research Coordinator]\nContext: The HR notice outlines the reporting structure for whoever is hired for the R&D role.\n\n136. The successful [136] will report to the Head of R&D.",
+    "question": "136. Choose the best answer for blank [136] in the notice below.",
     "options": [
       {
         "key": "A",
@@ -326,7 +328,9 @@
     ],
     "answer": "D",
     "explanation": "徵才公告語境中，「錄取的應徵者／候選人」為 `candidate`。(A) 學生、(B) 成員、(C) 病患。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p6_135_138.jpg"
+    ],
     "page": 2
   },
   {
@@ -338,7 +342,7 @@
     "number": 137,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Internal Job Posting — Research Coordinator]\nContext: The previous sentence states that the full job description and employment forms are available in the \"employment\" folder on the company network. The following sentence states that if no suitable internal applicants apply, the position will be advertised publicly 10 days later.\n\n137. Which sentence best fits in blank [137]?",
+    "question": "137. Choose the best sentence for blank [137] in the notice below.",
     "options": [
       {
         "key": "A",
@@ -359,7 +363,9 @@
     ],
     "answer": "B",
     "explanation": "前句提及應徵相關表格位置，此句承接說明「應徵文件最遲須於週五上網繳交」，與前後文語意最連貫。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p6_135_138.jpg"
+    ],
     "page": 2
   },
   {
@@ -371,7 +377,7 @@
     "number": 138,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Internal Job Posting — Research Coordinator]\nContext: HR explains what will happen if no internal staff qualify for the opening.\n\n138. If no suitable applicants [138] the position, it will be advertised publicly 10 days later.",
+    "question": "138. Choose the best answer for blank [138] in the notice below.",
     "options": [
       {
         "key": "A",
@@ -392,7 +398,9 @@
     ],
     "answer": "B",
     "explanation": "`apply for sth` 意為「應徵（職位）／申請某物」。其他選項：`fill up`（填滿）、`accede to`（同意）、`stick with`（堅持／繼續使用）。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p6_135_138.jpg"
+    ],
     "page": 2
   },
   {
@@ -404,7 +412,7 @@
     "number": 139,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Email — Proposed Presentation]\nContext: Samantha emails Terry regarding a recent review of the company's IT infrastructure by an outside consulting firm.\n\n139. Over the past several days, Cloud Stream IT Consultants [139] an intensive analysis of the company's server and database.",
+    "question": "139. Choose the best answer for blank [139] in the email below.",
     "options": [
       {
         "key": "A",
@@ -425,7 +433,9 @@
     ],
     "answer": "B",
     "explanation": "時間副詞片語 `Over the past several days`（過去這幾天）常搭配現在完成式；主詞 `Cloud Stream IT Consultants` 為複數，故選 `have performed`。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p6_139_142.jpg"
+    ],
     "page": 2
   },
   {
@@ -437,7 +447,7 @@
     "number": 140,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Email — Proposed Presentation]\nContext: The email gives the time and location for the consulting team leader's upcoming presentation.\n\n140. A proposed presentation by the team leader from Cloud Stream will [140] in the conference room on Wednesday at 1:30 PM.",
+    "question": "140. Choose the best answer for blank [140] in the email below.",
     "options": [
       {
         "key": "A",
@@ -458,7 +468,9 @@
     ],
     "answer": "D",
     "explanation": "`take place` 意為「舉行；發生」。其他選項：`cut corners`（馬虎行事／偷工減料）、`make sense`（合理）、`take action`（採取行動）。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p6_139_142.jpg"
+    ],
     "page": 2
   },
   {
@@ -470,7 +482,7 @@
     "number": 141,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Email — Proposed Presentation]\nContext: The previous sentence notes that besides the entire IT department, the Sales Manager and Chief Accountant should attend. The following sentence says, \"If you are not available, you can send a representative on your behalf.\"\n\n141. Which sentence best fits in blank [141]?",
+    "question": "141. Choose the best sentence for blank [141] in the email below.",
     "options": [
       {
         "key": "A",
@@ -491,7 +503,9 @@
     ],
     "answer": "C",
     "explanation": "前句說明建議出席名單，後句說明不克出席時的替代做法，因此空格應填入邀請並詢問對方能否參與的「Let me know if you can join us.」。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p6_139_142.jpg"
+    ],
     "page": 2
   },
   {
@@ -503,7 +517,7 @@
     "number": 142,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Email — Proposed Presentation]\nContext: The sender offers an option in case the recipient cannot attend the meeting personally.\n\n142. If you are not available, you can send a representative [142] your behalf.",
+    "question": "142. Choose the best answer for blank [142] in the email below.",
     "options": [
       {
         "key": "A",
@@ -524,7 +538,9 @@
     ],
     "answer": "D",
     "explanation": "固定片語 `on one's behalf`（= on behalf of sb），意為「代表某人；為了某人的利益」，故選介系詞 `on`。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p6_139_142.jpg"
+    ],
     "page": 2
   },
   {
@@ -536,7 +552,7 @@
     "number": 153,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Email — Reply to Book Inquiry]\nFrom: Jackie Wang, Customer Service Representative, Preston Publishing\nTo: Tom McIntyre\n\nSummary: Ms. Wang replies to Mr. McIntyre's inquiry about children's English learning books, listing unit prices ($8.99–$13.25) along with a standard 10% teacher discount and additional bulk-order discounts (10% off for 10+ copies, 15% off for 50+, 20% off for 100+), as well as estimated shipping times.\n\n153. Why is Ms. Wang writing the email?",
+    "question": "153. Why is Ms. Wang writing the email?",
     "options": [
       {
         "key": "A",
@@ -557,7 +573,9 @@
     ],
     "answer": "A",
     "explanation": "信中回應對方先前詢問的書單並附上每本價格與折扣資訊，主要目的是提供報價（price quotation）。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_153_154.jpg"
+    ],
     "page": 3
   },
   {
@@ -569,7 +587,7 @@
     "number": 154,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Email — Reply to Book Inquiry]\nFrom: Jackie Wang, Preston Publishing | To: Tom McIntyre\n\n| Title | Unit Price |\n| --- | --- |\n| English Basics | $12.50 |\n| Fun with English | $8.99 |\n| Grammar and Spelling | $13.25 |\n| Soar with English | $12.99 |\n\nShipping Note: Standard delivery takes 3 to 5 business days for all titles except \"Soar with English,\" which requires 1 week to 10 days.\n\n154. What is indicated about Soar with English?",
+    "question": "154. What is indicated about Soar with English?",
     "options": [
       {
         "key": "A",
@@ -590,7 +608,9 @@
     ],
     "answer": "C",
     "explanation": "一般書籍送貨需 3–5 個工作天，但《Soar with English》例外需 1 週至 10 天，故運送時間較長（takes longer to deliver）。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_153_154.jpg"
+    ],
     "page": 3
   },
   {
@@ -602,7 +622,7 @@
     "number": 155,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[News Article — Airline Workforce Reduction]\nSummary: Superior Thai Airways, a major carrier in Thailand, announced plans to cut more than 100 jobs in March—affecting flight attendants, pilots, and administrative staff—and to reduce flight frequency on certain routes, though no routes have been canceled so far.\n\n155. What action will Superior Thai Airways take?",
+    "question": "155. What action will Superior Thai Airways take?",
     "options": [
       {
         "key": "A",
@@ -623,7 +643,9 @@
     ],
     "answer": "B",
     "explanation": "報導開頭指出該公司將於 3 月裁撤逾百名員工，選項 (B) `dismiss staff members` 與文中 `lay off employees` 為同義替換。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_155_157.jpg"
+    ],
     "page": 3
   },
   {
@@ -635,7 +657,7 @@
     "number": 156,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[News Article — Airline Workforce Reduction]\nSummary: A senior vice president attributed the layoffs to a sharp drop in international passenger numbers this year, while noting that domestic travel within Thailand has remained steady.\n\n156. What is suggested about air travel within Thailand?",
+    "question": "156. What is suggested about air travel within Thailand?",
     "options": [
       {
         "key": "A",
@@ -656,7 +678,9 @@
     ],
     "answer": "D",
     "explanation": "文中提到國內旅運維持平穩（remained steady），表示乘客數並未下滑，故選 (D)。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_155_157.jpg"
+    ],
     "page": 3
   },
   {
@@ -668,7 +692,7 @@
     "number": 157,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[News Article — Airline Workforce Reduction]\nSummary: In an official statement, the senior vice president emphasized that affected employees will receive severance packages in excess of what is required by Thai labor law.\n\n157. What is reported about money paid to laid-off employees?",
+    "question": "157. What is reported about money paid to laid-off employees?",
     "options": [
       {
         "key": "A",
@@ -689,7 +713,9 @@
     ],
     "answer": "A",
     "explanation": "文中 `in excess of what is required by Thai labor law` 意即資遣費將「高於法定標準」，對應 (A)。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_155_157.jpg"
+    ],
     "page": 3
   },
   {
@@ -701,7 +727,7 @@
     "number": 172,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Business Letter — Publishing Submission Reply]\nFrom: Samuel Coolidge, Assistant Submissions Coordinator, Asylum Publications\nTo: Fanny Winkler\n\nSummary: Mr. Coolidge thanks Ms. Winkler for recently writing to ask about contributing articles to the travel magazine \"Away and Beyond,\" and explains the competitive selection process and submission rules.\n\n172. Why did Mr. Coolidge send the letter to Ms. Winkler?",
+    "question": "172. Why did Mr. Coolidge send the letter to Ms. Winkler?",
     "options": [
       {
         "key": "A",
@@ -722,7 +748,9 @@
     ],
     "answer": "A",
     "explanation": "信件開頭即感謝對方近期聯繫詢問撰稿事宜，並回覆投稿方法與規則，故選 (A) 回覆她的詢問。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_172_175.jpg"
+    ],
     "page": 3
   },
   {
@@ -734,7 +762,7 @@
     "number": 173,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Business Letter — Publishing Submission Reply]\nSummary: In the second paragraph, Mr. Coolidge notes that he has enclosed the magazine's mailing address, the email address of the Editor-in-Chief's personal assistant, and the magazine's general submission guidelines.\n\n173. What did Mr. Coolidge send with the letter?",
+    "question": "173. What did Mr. Coolidge send with the letter?",
     "options": [
       {
         "key": "A",
@@ -755,7 +783,9 @@
     ],
     "answer": "D",
     "explanation": "隨信附上的聯絡方式與徵稿原則皆為協助自由作家投稿的實用資訊（helpful information for writers），故選 (D)。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_172_175.jpg"
+    ],
     "page": 3
   },
   {
@@ -767,7 +797,7 @@
     "number": 174,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Business Letter — Publishing Submission Reply]\nExcerpt: \"You should become familiar with the magazine's policies. To that end, I have enclosed...\"\n\n174. The phrase \"To that end\" in paragraph 2, line 1, is closest in meaning to",
+    "question": "174. The phrase \"To that end\" in paragraph 2, line 1, is closest in meaning to",
     "options": [
       {
         "key": "A",
@@ -788,7 +818,9 @@
     ],
     "answer": "A",
     "explanation": "`To that end` 意為「為了該目的／為此」，與 `For that reason`（因此／為此緣故）語意最接近。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_172_175.jpg"
+    ],
     "page": 3
   },
   {
@@ -800,7 +832,7 @@
     "number": 175,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Business Letter — Publishing Submission Reply]\nPosition Reference:\n- [1] Immediately after noting that competition among writers is intense.\n- [2] Immediately after introducing Jill Fairmont as the Editor-in-Chief.\n- [3] Immediately after listing the enclosed mailing address, email, and guidelines.\n- [4] Immediately after stating that while email inquiries are welcome, emails with attachments are not accepted due to virus concerns.\n\n175. In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"This regulation includes all writing samples and any unidentified files.\"",
+    "question": "175. In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"This regulation includes all writing samples and any unidentified files.\"",
     "options": [
       {
         "key": "A",
@@ -821,7 +853,9 @@
     ],
     "answer": "D",
     "explanation": "[4] 前句剛提到因防毒考量「不接受附帶檔案的郵件」，插入句進一步界定「這項規定（This regulation）包含所有作品樣本及不明檔案」，語意延續最自然。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_172_175.jpg"
+    ],
     "page": 3
   },
   {
@@ -833,7 +867,7 @@
     "number": 186,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Multiple Passages — Central Asia FutureTechnology Expo]\n| Time | Event |\n| --- | --- |\n| Friday, 8 PM | Keynote lecture on the future by Roy Hartwell |\n| Saturday, 2 PM | 3D printing expert builds a drone live with audience assistance |\n| Saturday, 7 PM | MIT Prof. Lin shares 24 cutting-edge coding techniques |\n| Sunday, 2 PM | Encore lecture by Roy Hartwell |\n| Sunday, 7 PM | Debate on longevity technology with Charles Burton and physicians |\n\n186. When will an activity with audience participation take place?",
+    "question": "186. When will an activity with audience participation take place?",
     "options": [
       {
         "key": "A",
@@ -854,7 +888,11 @@
     ],
     "answer": "B",
     "explanation": "活動表第二欄指出，週六下午 2 點的無人機活動會有觀眾一同參與協助（With help from the audience），故選 (B)。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_186_190_schedule.jpg",
+      "images/toeic_test1/p7_186_190_email.jpg",
+      "images/toeic_test1/p7_186_190_feedback.jpg"
+    ],
     "page": 4
   },
   {
@@ -866,7 +904,7 @@
     "number": 187,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Multiple Passages — Central Asia FutureTechnology Expo]\nEmail (Aug. 18, Sabrina to Rhonda): Sabrina informs Rhonda that speaker Roy Hartwell just called about a possible scheduling conflict on Sunday. Although not yet finalized, Sabrina recommends arranging a film crew to record his Friday evening talk so it can be screened on Sunday afternoon as a backup.\n\n187. What is the purpose of the email?",
+    "question": "187. What is the purpose of the email?",
     "options": [
       {
         "key": "A",
@@ -887,7 +925,11 @@
     ],
     "answer": "D",
     "explanation": "郵件主旨在於提前揭露講者可能因行程衝突缺席週日場次的潛在問題（bring to light a potential problem），並提出應變方案。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_186_190_schedule.jpg",
+      "images/toeic_test1/p7_186_190_email.jpg",
+      "images/toeic_test1/p7_186_190_feedback.jpg"
+    ],
     "page": 4
   },
   {
@@ -899,7 +941,7 @@
     "number": 188,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Multiple Passages — Central Asia FutureTechnology Expo]\nAttendee Feedback Form (Bill West): Bill West writes that he attended with three colleagues, noting that they have visited this technology expo for five consecutive years and all agree this year's edition was the best yet.\n\n188. What is implied about the expo?",
+    "question": "188. What is implied about the expo?",
     "options": [
       {
         "key": "A",
@@ -920,7 +962,11 @@
     ],
     "answer": "B",
     "explanation": "由「連續五年參加（for the past five years running）」可推知該科技展為定期重複舉辦的活動（recurring event）。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_186_190_schedule.jpg",
+      "images/toeic_test1/p7_186_190_email.jpg",
+      "images/toeic_test1/p7_186_190_feedback.jpg"
+    ],
     "page": 4
   },
   {
@@ -932,7 +978,7 @@
     "number": 189,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Multiple Passages — Central Asia FutureTechnology Expo]\nCross-Passage Notes:\n- Feedback Form: Bill West states that he learned a great deal at Professor Lin's session and looks forward to applying it right away.\n- Expo Schedule: Saturday, 7 PM — MIT Professor Lin reveals 24 cutting-edge coding techniques.\n\n189. What did Bill West say he learned?",
+    "question": "189. What did Bill West say he learned?",
     "options": [
       {
         "key": "A",
@@ -953,7 +999,11 @@
     ],
     "answer": "C",
     "explanation": "對照意見表（林教授的講座）與活動表（林教授教授尖端程式編碼技巧），可知他學到的是程式設計技巧（programming techniques）。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_186_190_schedule.jpg",
+      "images/toeic_test1/p7_186_190_email.jpg",
+      "images/toeic_test1/p7_186_190_feedback.jpg"
+    ],
     "page": 4
   },
   {
@@ -965,7 +1015,7 @@
     "number": 190,
     "type": "single",
     "typeLabel": "單選題",
-    "question": "[Multiple Passages — Central Asia FutureTechnology Expo]\nCross-Passage Notes:\n- Expo Schedule: Sunday, 2 PM was originally scheduled as an encore lecture by Roy Hartwell.\n- Internal Email: If Hartwell cannot make Sunday, organizers plan to play a recording of his Friday night lecture on a large screen.\n- Feedback Form: Bill West mentions he attended on Sunday and did not get to see Roy Hartwell in person.\n\n190. What took place at 2 PM on Sunday?",
+    "question": "190. What took place at 2 PM on Sunday?",
     "options": [
       {
         "key": "A",
@@ -986,7 +1036,11 @@
     ],
     "answer": "A",
     "explanation": "結合三份文件可知 Roy Hartwell 週日確實未到場，主辦單位啟用了郵件中的應變計畫，改以大螢幕播放週五演講錄影（a video presentation）。",
-    "images": [],
+    "images": [
+      "images/toeic_test1/p7_186_190_schedule.jpg",
+      "images/toeic_test1/p7_186_190_email.jpg",
+      "images/toeic_test1/p7_186_190_feedback.jpg"
+    ],
     "page": 4
   }
 ]
