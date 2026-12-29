@@ -100,5 +100,38 @@
     ],
     "defaultTimeMinutes": 30,
     "passRate": 60
+  },
+  {
+    "id": "toeic_test1",
+    "title": "NEW TOEIC 模擬測驗 (I)",
+    "subTitle": "Test 1 Reading 精選題庫 (共 30 題)",
+    "description": "收錄「NEW TOEIC 模擬測驗 (I)」Test 1 Reading 精選 30 題單選題與詳解，涵蓋 Part 5 句子填空、Part 6 段落填空、Part 7 單篇閱讀與多篇閱讀。",
+    "badge": "TOEIC 閱讀",
+    "color": "cyan",
+    "totalQuestions": 30,
+    "sections": [
+      {
+        "id": 1,
+        "name": "Part 5：句子填空 (8題)",
+        "count": 8
+      },
+      {
+        "id": 2,
+        "name": "Part 6：段落填空 (8題)",
+        "count": 8
+      },
+      {
+        "id": 3,
+        "name": "Part 7：單篇閱讀 (9題)",
+        "count": 9
+      },
+      {
+        "id": 4,
+        "name": "Part 7：多篇閱讀 (5題)",
+        "count": 5
+      }
+    ],
+    "defaultTimeMinutes": 35,
+    "passRate": 70
   }
 ]
