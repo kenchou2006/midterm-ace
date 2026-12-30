@@ -4,7 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'node:fs'
 import path from 'node:path'
 
-const APP_VERSION = '2.7.0'
+const APP_VERSION = '2.8.0'
 const BUILD_TIME = Date.now()
 
 function versionPlugin() {
@@ -16,9 +16,9 @@ function versionPlugin() {
         buildTime: BUILD_TIME,
         buildDate: new Date().toLocaleString('zh-TW', { timeZone: 'Asia/Taipei' }),
         features: [
-          '移除「網路管理實務」題庫',
+          '更新「資料庫管理系統」為 115-1 期末考試選擇題完整題庫 (共 64 題)',
           '題目與選項支援行內程式碼（`code`）高亮排版，IP、指令與數據更清晰易讀',
-          '收錄「進階Python程式設計」(87題)、「物聯網智慧應用及技術」(100題)、「資訊安全導論」(100題) 與「資料庫管理系統」(27題)',
+          '收錄「進階Python程式設計」(87題)、「物聯網智慧應用及技術」(100題)、「資訊安全導論」(100題) 與「資料庫管理系統」(64題)',
           '先看題目題號浮動目錄視窗與自動版本更新檢查'
         ]
       }

@@ -407,23 +407,23 @@ def main():
 
     dbms_path = os.path.join('public', 'data', 'dbms.json')
     if os.path.exists(dbms_path):
-        # 資料庫管理系統 HW10：題目與答案為手動建檔 (原檔 HTML 無解答)，直接讀取現有 JSON
+        # 資料庫管理系統 115-1 期末考試選擇題：直接讀取現有 JSON
         with open(dbms_path, 'r', encoding='utf-8') as f:
             dbms_questions = json.load(f)
         exams_meta.append({
             'id': 'dbms',
             'title': '資料庫管理系統',
-            'subTitle': f'HW10 完整題庫 (共 {len(dbms_questions)} 題)',
-            'description': '收錄「資料庫管理系統（上）」HW10 單選與複選題庫，涵蓋 SQL DDL、資料型態選擇、預設值、外部索引鍵關聯性限制（CASCADE / SET NULL）與條件約束。',
+            'subTitle': f'115-1 期末考試選擇題完整題庫 (共 {len(dbms_questions)} 題)',
+            'description': '完整收錄「資料庫管理系統」115-1 期末考試選擇題題庫（63 題單選、1 題複選），涵蓋 SQL DDL（資料庫與資料表建立、修改、刪除、檔案群組）、資料型態選擇、預設值、外部索引鍵關聯性限制、條件約束與 SQL DML（SELECT 查詢、WHERE 篩選、ORDER BY 排序與 DISTINCT）。',
             'badge': '資料庫管理系統',
             'color': 'rose',
             'totalQuestions': len(dbms_questions),
             'sections': [{
                 'id': 1,
-                'name': f'HW10：SQL DDL、資料型態與關聯性限制 ({len(dbms_questions)}題)',
+                'name': f'115-1 期末考試選擇題 ({len(dbms_questions)}題)',
                 'count': len(dbms_questions),
             }],
-            'defaultTimeMinutes': 30,
+            'defaultTimeMinutes': 60,
             'passRate': 60,
         })
 

@@ -86,19 +86,19 @@
   {
     "id": "dbms",
     "title": "資料庫管理系統",
-    "subTitle": "HW10 完整題庫 (共 27 題)",
-    "description": "收錄「資料庫管理系統（上）」HW10 單選與複選題庫，涵蓋 SQL DDL、資料型態選擇、預設值、外部索引鍵關聯性限制（CASCADE / SET NULL）與條件約束。",
+    "subTitle": "115-1 期末考試選擇題完整題庫 (共 64 題)",
+    "description": "完整收錄「資料庫管理系統」115-1 期末考試選擇題題庫（63 題單選、1 題複選），涵蓋 SQL DDL（資料庫與資料表建立、修改、刪除、檔案群組）、資料型態選擇、預設值、外部索引鍵關聯性限制、條件約束與 SQL DML（SELECT 查詢、WHERE 篩選、ORDER BY 排序與 DISTINCT）。",
     "badge": "資料庫管理系統",
     "color": "rose",
-    "totalQuestions": 27,
+    "totalQuestions": 64,
     "sections": [
       {
         "id": 1,
-        "name": "HW10：SQL DDL、資料型態與關聯性限制 (27題)",
-        "count": 27
+        "name": "115-1 期末考試選擇題 (64題)",
+        "count": 64
       }
     ],
-    "defaultTimeMinutes": 30,
+    "defaultTimeMinutes": 60,
     "passRate": 60
   },
   {
